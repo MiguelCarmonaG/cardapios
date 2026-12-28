@@ -133,8 +133,9 @@ footer{text-align:center;font-size:13px;line-height:1.6;opacity:.85;padding:26px
 .locked li span{flex:1;font-weight:700}
 .locked li small{font-size:12px}
 @media(min-width:600px){body{padding:0 0 0}.cover{height:260px}}
-</style></head><body>
+.modo{display:flex;justify-content:center;gap:6px;padding:4px 12px;font-size:13px;border-bottom:1px solid rgba(0,0,0,.08)}.modo a{color:inherit;text-decoration:none;opacity:.6;padding:6px 10px}.modo a+a{border-left:1px solid rgba(0,0,0,.2)}.modo a.on{opacity:1;font-weight:800}</style></head><body>
 <div class="demo">Demonstração. Pratos e preços tirados do cardápio público do restaurante.</div>
+<div class="modo"><a href="menu.html" class="on" aria-current="page">Na mesa</a><a href="delivery.html">Delivery</a></div>
 <header class="hero"><div class="cover" style="background-image:url(&quot;fotos/foto3.jpg&quot;)"></div>
 <div class="brand"><div class="logo">L</div><div class="bt"><h1>Lenharetto</h1><p>Carnes e peixes na brasa · Santa Cecília</p></div></div>
 <div class="info"><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Seg a Qui 11h–16h e 18h–23h · Sex 11h–16h e 18h–23h45 · Sáb 11h–23h45 · Dom 11h–23h</span><span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Alameda Barros, 755 · Santa Cecília, São Paulo</span></div>
@@ -146,7 +147,7 @@ footer{text-align:center;font-size:13px;line-height:1.6;opacity:.85;padding:26px
 
 <footer><b>Lenharetto</b><br>Alameda Barros, 755 · Santa Cecília, São Paulo<br>Seg a Qui 11h–16h e 18h–23h · Sex 11h–16h e 18h–23h45 · Sáb 11h–23h45 · Dom 11h–23h<br>(11) 94149-1346
 <br><span class="leg">Preços em reais. Fotos dos pratos em breve.</span></footer>
-<button class="bag" id="bag" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span id="bagn">0 itens</span><b id="bagt"></b><em>Ver pedido</em></button>
+<button class="bag" id="bag" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1.6 1.6 0 0 1-1.6 1.4H7.8a1.6 1.6 0 0 1-1.6-1.4z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span id="bagn">0 itens</span><b id="bagt"></b><em>Ver minha lista</em></button>
 <div class="toast" id="toast" role="status"></div>
 <div class="shade" id="shade"></div>
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shn">
@@ -156,20 +157,18 @@ footer{text-align:center;font-size:13px;line-height:1.6;opacity:.85;padding:26px
   <div class="shb"><span class="badge" id="shs" hidden><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4l-5.3 3 1.2-6L3.4 9.3l6-.7z"/></svg><span id="shsl"></span></span><small class="shc" id="shc"></small><h3 id="shn"></h3>
   <div class="tags" id="sht"></div><h4 id="shdl">Descrição e ingredientes</h4><p id="shd"></p>
   <div class="buy"><span class="pr big" id="shp"></span><div class="qty"><button id="qm" aria-label="Menos">−</button><span id="qv">1</span><button id="qp" aria-label="Mais">+</button></div></div>
-  <button class="cta" id="add">Adicionar ao pedido</button>
-  <a class="cta wa" id="shwa" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Pedir pelo WhatsApp</a></div>
+  <button class="cta" id="add">Adicionar à minha lista</button></div>
 </div>
 <div class="sheet" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartt">
   <button class="x" data-close aria-label="Fechar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grab"></div>
-  <div class="shb"><h3 id="cartt">Seu pedido</h3><ul id="cartl"></ul>
+  <div class="shb"><h3 id="cartt">Minha lista</h3><ul id="cartl"></ul>
   <div class="tot"><span>Total</span><b id="cartv"></b></div><p class="obs" id="cartobs"></p>
-  <a class="cta wa" id="cartwa" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Enviar pedido pelo WhatsApp</a>
-  <p class="obs" id="cartsemwa" hidden>Mostre esta tela ao atendente para fazer o pedido.</p>
-  <button class="lnk" id="cartclr">Esvaziar pedido</button></div>
+  <p class="obs">Mostre esta tela ao garçom para fazer o pedido.</p>
+  <button class="lnk" id="cartclr">Esvaziar lista</button></div>
 </div>
 <script>
 (()=>{
-const WA="5511941491346",WATXT="Ol\u00e1! Vi o card\u00e1pio digital e gostaria de fazer um pedido",KEY='pedido-'+"lenharetto-santa-cecilia";
+const KEY='mesa-'+"lenharetto-santa-cecilia";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fmt=v=>(Math.round(v*100)%100?v.toFixed(2).replace('.',','):String(Math.round(v)));
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -193,23 +192,20 @@ function open(s){openS&&openS.classList.remove('on');openS=s;s.classList.add('on
 function close(){if(!openS)return;openS.classList.remove('on');shade.classList.remove('on');document.body.classList.remove('lock');openS=null;
  const u=new URL(location);if(u.searchParams.has('item')){u.searchParams.delete('item');history.replaceState(null,'',u)}}
 shade.onclick=close;$$('[data-close]').forEach(b=>b.onclick=close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
-const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
-const base=WATXT.replace(/[.!:\s]+$/,'');
 function showItem(c){cur=c;qty=1;const d=c.dataset;
  $('#shimg').innerHTML=d.f?'<img src="'+d.f+'" alt="">':c.querySelector('.th').innerHTML.replace('class="ph"','class="ph big"').replace('</svg></div>','</svg><span>foto do prato em breve</span></div>');
  $('#shn').textContent=d.n;$('#shc').textContent=d.cat;$('#shs').hidden=!d.sug;$('#shsl').textContent=d.sug||'';
  $('#shd').textContent=d.d||'Pergunte ao atendente sobre o preparo e os ingredientes.';
  $('#sht').innerHTML=c.querySelector('.row').innerHTML.replace(/<span class="pr">.*?<\/span>/,'');
  $('#shp').textContent=d.p||'';upd();
- $('#shwa').hidden=!WA;open(sh);
+ open(sh);
  const u=new URL(location);u.searchParams.set('item',d.id);history.replaceState(null,'',u)}
 function upd(){$('#qv').textContent=qty;const v=parseFloat(cur.dataset.pv);
- $('#add').textContent='Adicionar ao pedido'+(isNaN(v)?'':' · '+fmt(v*qty));
- if(WA)$('#shwa').href=waLink(base+':\n\n'+qty+'x '+cur.dataset.n+' ('+cur.dataset.cat+')'+(isNaN(v)?'':' (R$ '+fmt(v*qty)+')'))}
+ $('#add').textContent='Adicionar à minha lista'+(isNaN(v)?'':' · '+fmt(v*qty));}
 $('#qm').onclick=()=>{if(qty>1){qty--;upd()}};$('#qp').onclick=()=>{qty++;upd()};
 $$('.card').forEach(c=>c.addEventListener('click',()=>showItem(c)));
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)}
-$('#add').onclick=()=>{const d=cur.dataset;const it=cart[d.id]||{n:d.n,c:d.cat,pv:d.pv===''?null:parseFloat(d.pv),q:0};it.q+=qty;cart[d.id]=it;save();renderBag();close();toast(qty+'× '+d.n+' no pedido')};
+$('#add').onclick=()=>{const d=cur.dataset;const it=cart[d.id]||{n:d.n,c:d.cat,pv:d.pv===''?null:parseFloat(d.pv),q:0};it.q+=qty;cart[d.id]=it;save();renderBag();close();toast(qty+'× '+d.n+' na lista')};
 // ---------- sacola ----------
 function totals(){let n=0,v=0,sem=0;for(const k in cart){const it=cart[k];n+=it.q;if(it.pv==null)sem++;else v+=it.pv*it.q}return{n,v,sem}}
 function renderBag(){for(const k in cart)if(!cardOf(k))delete cart[k];const t=totals();const b=$('#bag');b.hidden=!t.n;
@@ -220,10 +216,7 @@ function renderCart(){const l=$('#cartl');l.innerHTML='';const t=totals();
   li.querySelector('b').textContent=it.n;if(it.c){const s=document.createElement('small');s.textContent=it.c;li.querySelector('b').appendChild(s)}const [m,p]=li.querySelectorAll('button');
   m.onclick=()=>{it.q--;if(it.q<=0)delete cart[k];save();renderBag();if(!totals().n)close();else renderCart()};
   p.onclick=()=>{it.q++;save();renderBag();renderCart()};l.appendChild(li)}
- $('#cartv').textContent=fmt(t.v);$('#cartobs').textContent=t.sem?'+ '+t.sem+' item(ns) com preço a consultar.':'';
- const linhas=Object.values(cart).map(it=>it.q+'x '+it.n+(it.c?' ('+it.c+')':'')+(it.pv==null?'':' — R$ '+fmt(it.pv*it.q)));
- const msg=base+':\n\n'+linhas.join('\n')+'\n\nTotal: R$ '+fmt(t.v)+(t.sem?' (+ itens a consultar)':'');
- $('#cartwa').hidden=!WA;$('#cartsemwa').hidden=!!WA;if(WA)$('#cartwa').href=waLink(msg)}
+ $('#cartv').textContent=fmt(t.v);$('#cartobs').textContent=t.sem?'+ '+t.sem+' item(ns) com preço a consultar.':'';}
 $('#bag').onclick=()=>{renderCart();open(cartS)};
 $('#cartclr').onclick=()=>{cart={};save();renderBag();close()};
 renderBag();
