@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dobra · onde está pegando? · fisioterapia e estética</title>
+<meta name="description" content="Toque onde incomoda, role pelas especialidades de fisioterapia e estética da Dobra e marque seu horário pelo WhatsApp.">
+<meta name="theme-color" content="#f0502e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%228%22 fill=%22%23f0502e%22/%3E%3Cpath d=%22M5 3v10h2a5 5 0 0 0 0-10z%22 fill=%22%23fff4e2%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17211f;--cream:#fff4e2;--top:104px;--f:'Bricolage Grotesque','Trebuchet MS',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;scroll-padding-top:var(--mc-bar,0px);background:var(--ink);-webkit-text-size-adjust:100%}
+body{font-family:var(--f);color:var(--ink);background:var(--cream)}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.top{position:fixed;z-index:30;left:0;right:0;top:var(--mc-bar,0px);padding:10px 14px 0;pointer-events:none}
+.top>*{pointer-events:auto}
+.top.solido{background:#17221f;padding-bottom:10px;pointer-events:auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{font-size:31px;font-weight:800;font-stretch:80%;letter-spacing:-.04em;text-decoration:none;background:var(--ink);color:var(--cream);padding:0 14px 4px;border-radius:999px 999px 999px 4px;line-height:1.25}
+.agbtn{height:40px;padding:0 18px;border-radius:999px;background:var(--cream);border:2px solid var(--ink);color:var(--ink);font-weight:700}
+.chips{display:flex;gap:6px;margin-top:10px}
+.chips button{height:34px;padding:0 14px;border-radius:999px;border:2px solid var(--ink);background:var(--cream);font-weight:600;font-size:14px}
+.chips button[aria-current="true"]{background:var(--ink);color:var(--cream)}
+.post{position:relative;height:calc(100vh - var(--mc-bar,0px));height:calc(100svh - var(--mc-bar,0px));min-height:560px;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;background:var(--bg);color:var(--tx);padding:var(--top) 0 0;overflow:hidden}
+.art{flex:1;min-height:0;position:relative}
+.art svg{position:absolute;inset:6px 0 0;width:100%;height:calc(100% - 6px)}
+.cap{padding:8px 18px calc(22px + env(safe-area-inset-bottom))}
+.post h2{font-size:clamp(42px,12.4vw,56px);font-weight:800;font-stretch:78%;letter-spacing:-.025em;line-height:.9;margin-bottom:10px;text-wrap:balance}
+.para{font-size:16px;line-height:1.35;max-width:36ch;margin-bottom:12px}
+.facts{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;list-style:none}
+.facts li{border:1.5px solid currentColor;border-radius:999px;padding:4px 11px;font-size:13.5px;font-weight:600}
+.go{display:flex;align-items:center;justify-content:space-between;width:100%;max-width:420px;height:56px;padding:0 8px 0 22px;border-radius:999px;background:var(--btn);color:var(--btx);font-size:18px;font-weight:700}
+.go i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--btx);color:var(--btn);display:grid;place-items:center;font-size:21px}
+.go:active{transform:scale(.98)}
+/* capa */
+.cover{--bg:#f0502e;--tx:#17211f}
+.cover .cap{padding-bottom:14px}
+.cover h1{font-size:clamp(58px,18.5vw,84px);font-weight:800;font-stretch:76%;letter-spacing:-.035em;line-height:.85;color:var(--cream);padding:12px 18px 0}
+.cover p{font-size:15.5px;line-height:1.35;padding:8px 18px 0;font-weight:500;max-width:36ch}
+.map{flex:1;min-height:0;display:flex;justify-content:center;padding:4px 0 0}
+.map .box{position:relative;height:100%;max-height:520px;aspect-ratio:300/400;max-width:100%}
+.map svg{width:100%;height:100%}
+.pin{position:absolute;display:flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 5px;border-radius:999px;background:var(--cream);border:2px solid var(--ink);font-weight:700;font-size:13.5px;white-space:nowrap;transform:translateY(-50%)}
+.pin::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--ink);box-shadow:inset 0 0 0 4px var(--ink),inset 0 0 0 10px #f0502e}
+.pin.r{flex-direction:row-reverse;padding:0 5px 0 12px}
+.hint{font-size:13px;font-weight:700;text-align:center;padding:6px 0 calc(12px + env(safe-area-inset-bottom))}
+/* fim */
+.end{height:auto;min-height:calc(100svh - var(--mc-bar,0px));--bg:#17211f;--tx:#fff4e2;padding:calc(var(--top) + 14px) 18px 50px}
+.end h2{margin-bottom:18px}
+.team{list-style:none;border-top:1px solid rgba(255,244,226,.25);max-width:620px}
+.team li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,244,226,.25)}
+.team span{width:46px;height:46px;flex:none;border-radius:50% 50% 50% 6px;display:grid;place-items:center;background:var(--c);color:var(--ink);font-weight:800;font-size:20px}
+.team b{display:block;font-size:19px}.team small{font-size:13.5px;opacity:.8}
+.info{display:grid;gap:14px;margin:22px 0;font-size:15px;line-height:1.45;max-width:620px}
+.info b{display:block;color:#ffb648}
+.end .go{--btn:#f0502e;--btx:#17211f}
+.fine{font-size:12.5px;opacity:.75;line-height:1.55;margin-top:22px;max-width:620px}
+/* folha */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(10,16,15,.6);opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:41;left:0;right:0;bottom:0;margin:auto;width:min(100%,480px);height:min(600px,calc(100svh - var(--mc-bar,0px) - 16px));background:var(--cream);color:var(--ink);border-radius:28px 28px 0 0;display:flex;flex-direction:column;transform:translateY(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility 0s .3s}
+.sheet.on{transform:none;visibility:visible;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.sh{display:flex;align-items:center;gap:8px;padding:14px 16px 8px}
+.sh button{width:38px;height:38px;border-radius:50%;border:2px solid var(--ink);font-weight:700}
+.sh #back[disabled]{visibility:hidden}
+.dots{flex:1;display:flex;gap:4px}
+.dots i{height:8px;flex:1;border-radius:9px;background:#e3d6bf}
+.dots i.ok{background:#f0502e}
+.body{flex:1;overflow-y:auto;padding:4px 18px 22px;overscroll-behavior:contain}
+.tela{display:none}.tela.on{display:block}
+.body h3{font-size:34px;font-weight:800;font-stretch:80%;line-height:.95;margin:8px 0 14px}
+.res{font-size:13.5px;font-weight:600;color:#6b5a3c;min-height:20px}
+.list{display:grid;gap:8px}
+.op{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;width:100%;padding:13px 16px;border:2px solid var(--ink);border-radius:16px;background:#fff}
+.op b{font-size:17px;line-height:1.15}.op span{font-size:13px;color:#555;text-align:right}
+.op[aria-pressed="true"]{background:var(--ink);color:var(--cream)}.op[aria-pressed="true"] span{color:#ffb648}
+.op:disabled{opacity:.35;cursor:not-allowed}
+.days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.days .op{display:block;text-align:center;padding:10px 4px}
+.days b{display:block;font-size:28px}.days small,.days em{display:block;font-size:12px;font-style:normal}
+.hours{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.hours .op{justify-content:center;padding:10px 0;border-radius:999px;font-weight:700}
+.hours .op:disabled{text-decoration:line-through}
+.body label{display:block;font-weight:700;margin-bottom:6px}
+.body input{width:100%;padding:13px 16px;border:2px solid var(--ink);border-radius:16px;background:#fff}
+.msg{margin:14px 0;padding:14px 16px;background:#dcefc9;border-radius:16px 16px 4px 16px;font-size:15px;line-height:1.4}
+.wa{display:flex;justify-content:center;align-items:center;height:56px;border-radius:999px;background:#f0502e;font-weight:800;font-size:18px;text-decoration:none}
+.wa[aria-disabled="true"]{background:#d9ceb8;color:#5b5140}
+.note{font-size:12.5px;color:#6b5a3c;margin-top:10px}
+@media(min-width:900px){
+  :root{--top:84px}
+  .top{display:flex;align-items:center;gap:24px;padding:18px 40px 0}
+  .bar{display:contents}.chips{margin:0}.agbtn{order:3;margin-left:auto}
+  .post{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:100%;column-gap:20px}
+  .post .art{grid-column:2;grid-row:1;margin:0 30px 30px 0}
+  .post .cap{grid-column:1;grid-row:1;align-self:center;padding:0 0 30px max(40px,calc(50vw - 600px))}
+  .post h2{font-size:clamp(68px,7.4vw,112px);margin-bottom:20px}
+  .para{font-size:20px}.facts li{font-size:15px}
+  .cover{display:grid;grid-template-rows:1fr auto auto}
+  .cover .intro{grid-column:1;grid-row:1;align-self:center;padding-left:max(22px,calc(50vw - 618px))}
+  .cover h1{font-size:clamp(100px,11vw,164px)}
+  .cover p{font-size:20px;padding-top:20px}
+  .cover .map{grid-column:2;grid-row:1/3;padding:0 0 20px}
+  .cover .map .box{max-height:640px}
+  .cover .hint{grid-column:1/-1;grid-row:3}
+  .end{display:block;padding-left:max(40px,calc(50vw - 600px))}
+  .sheet{top:0;margin:auto;border-radius:28px;bottom:0;height:min(640px,calc(100svh - 90px));transform:translateY(110vh)}
+  .sheet.on{transform:translateY(calc(var(--mc-bar,0px)/2))}
+}
+@media(max-height:700px) and (max-width:899px){.para{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para clínicas de fisioterapia e estética</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20cl%C3%ADnica%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="top">
+  <div class="bar"><a class="logo" href="#capa" aria-label="Dobra, voltar ao início">dobra</a><button class="agbtn" type="button" data-ag="">Agendar</button></div>
+  <nav class="chips" aria-label="Categorias">
+    <button type="button" data-go="capa" data-cat="" aria-current="true">Início</button>
+    <button type="button" data-go="c-orto" data-cat="fisio" aria-current="false">Fisioterapia</button>
+    <button type="button" data-go="c-drenagem" data-cat="estetica" aria-current="false">Estética</button>
+  </nav>
+</header>
+<main id="feed">
+  <section class="post cover" id="capa" data-cat="">
+    <div class="intro">
+      <h1>Onde está pegando?</h1>
+      <p>Toque no ponto do boneco e veja por onde começar. Fisioterapia e estética na Vila Mariana, com hora marcada.</p>
+    </div>
+    <div class="map"><div class="box" id="box"></div></div>
+    <div class="hint">↓ ou role para ver todas as especialidades</div>
+  </section>
+</main>
+<div class="scrim" id="scrim"></div>
+<section class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Agendamento">
+  <div class="sh"><button type="button" id="back" aria-label="Voltar um passo">←</button><div class="dots" id="dots"><i></i><i></i><i></i><i></i></div><button type="button" id="close" aria-label="Fechar">×</button></div>
+  <div class="body" id="body">
+    <p class="res" id="res"></p>
+    <div class="tela" data-t="0"><h3>O que vamos cuidar?</h3><div class="list" id="ag-serv"></div></div>
+    <div class="tela" data-t="1"><h3>Com quem?</h3><div class="list" id="ag-prof"></div></div>
+    <div class="tela" data-t="2"><h3>Que dia?</h3><div class="days" id="ag-dia"></div></div>
+    <div class="tela" data-t="3"><h3>Que horas?</h3><div class="hours" id="ag-hora"></div></div>
+    <div class="tela" data-t="4"><h3>É só enviar.</h3><label for="ag-nome">Seu nome (opcional)</label><input id="ag-nome" maxlength="40" autocomplete="given-name">
+      <p class="msg" id="ag-msg"></p><a class="wa" id="ag-btn" href="#" target="_blank" rel="noopener" aria-disabled="true"><span id="ag-btxt"></span></a>
+      <p class="note">A mensagem abre escrita no seu WhatsApp. A recepção confirma o horário por lá.</p></div>
+  </div>
+</section>
+<script>
+/* Motor de agendamento (MC Studio). Serviço → profissional → dia → horário → mensagem pronta no WhatsApp.
+   Uso: const ag = Agenda({serv, prof, horas, feriados, el:{...}, tpl:{...}, msg:fn});  Sem dependências. */
+function Agenda(o){
+  const WHATS = o.whatsapp || '';
+  const DIAS=['domingo','segunda','terça','quarta','quinta','sexta','sábado'], DC=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+  const pad=n=>String(n).padStart(2,'0'), iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`, md=d=>`${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+  const hm=m=>`${Math.floor(m/60)}h${m%60?pad(m%60):''}`;
+  const dur=m=>m>=60?`${Math.floor(m/60)}h${m%60?pad(m%60):''}`:`${m} min`;
+  const brl=v=>`R$ ${v}`;
+  const fmtDia=d=>`${DIAS[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+  const naDia=d=>`${[0,6].includes(d.getDay())?'no':'na'} ${fmtDia(d)}`;
+  function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+  const $=s=>typeof s==='string'?document.querySelector(s):s;
+  const E=o.el, T=o.tpl||{}, S=o.serv, P=o.prof, H=o.horas, F=o.feriados||[];
+  const st={sel:new Set(o.pre||[]), prof:null, dia:null, hora:null};
+  const hoje=new Date(); hoje.setHours(0,0,0,0);
+  const dias=[]; for(let i=0;dias.length<(o.nDias||10)&&i<21;i++){const d=new Date(hoje);d.setDate(hoje.getDate()+i);if(H[d.getDay()])dias.push(d);}
+  const fer=d=>F.includes(md(d));
+  const serv=id=>S.find(s=>s.id===id), prof=id=>P.find(p=>p.id===id);
+  function total(){let min=0,preco=0;const ids=[...st.sel];ids.forEach(id=>{const s=serv(id);min+=s.min;preco+=s.preco;});
+    let desc=0; (o.combos||[]).forEach(c=>{if(c.ids.every(i=>st.sel.has(i)))desc+=c.desconto;}); return {ids,min,preco:preco-desc,desc};}
+  const fazTudo=p=>[...st.sel].every(id=>!p.faz||p.faz.includes(id));
+  const ocup=(p,d,t)=>hash(p+iso(d)+t)%100<(o.lotacao||34);
+  function slots(d){ if(fer(d))return[]; const [ab,fe]=H[d.getDay()]; const need=Math.max(30,Math.ceil(total().min/30)*30); const agora=Date.now(); const out=[];
+    for(let t=ab;t+need<=fe;t+=30){const dt=new Date(d);dt.setHours(0,t,0,0);const passado=dt.getTime()<agora+30*60000;
+      const livre=p=>{for(let k=t;k<t+need;k+=30){if(ocup(p,d,k))return false}return true};
+      const cands=P.filter(fazTudo).map(p=>p.id); const quem=st.prof==='any'?cands.filter(livre):(st.prof&&livre(st.prof)?[st.prof]:[]);
+      out.push({t,livre:!passado&&quem.length>0,passado,quem});}
+    return out; }
+  const def={
+    serv:(s,on)=>`<button type="button" class="op" data-s="${s.id}" aria-pressed="${on}"><b>${s.nome}</b><span>${brl(s.preco)} · ${dur(s.min)}</span></button>`,
+    prof:(p,on,dis)=>`<button type="button" class="op" data-p="${p.id}" aria-pressed="${on}" ${dis?'disabled':''}><b>${p.nome}</b><span>${p.sp||''}</span></button>`,
+    dia:(d,i,x,on)=>`<button type="button" class="op dia" data-d="${i}" aria-pressed="${on}" ${x.dis?'disabled':''} aria-label="${fmtDia(d)}${x.fer?', feriado':''}"><small>${x.rot}</small><b>${pad(d.getDate())}</b><em>${x.em}</em></button>`,
+    hora:(s,on)=>`<button type="button" class="op hora" data-h="${s.t}" aria-pressed="${on}" ${s.livre?'':'disabled'} aria-label="${hm(s.t)}${s.livre?'':(s.passado?', encerrado':', ocupado')}">${hm(s.t)}</button>`,
+  };
+  const tp=k=>T[k]||def[k];
+  function render(){
+    if(st.prof&&st.prof!=='any'&&!fazTudo(prof(st.prof))){st.prof=null;}
+    if(st.dia!==null&&st.prof&&st.sel.size){const ss=slots(dias[st.dia]);if(!ss.some(x=>x.livre)){st.dia=null;st.hora=null}else if(st.hora!==null&&!ss.find(x=>x.t===st.hora&&x.livre))st.hora=null;}
+    if(!st.sel.size)st.hora=null;
+    if(E.serv) $(E.serv).innerHTML=S.filter(s=>!s.oculto).map(s=>tp('serv')(s,st.sel.has(s.id),{dur,brl})).join('');
+    if(E.prof){const ops=[...P.map(p=>({...p,ok:fazTudo(p)})),{id:'any',nome:o.tantoFaz||'Tanto faz',sp:'quem estiver livre',ini:'·',ok:true}];
+      $(E.prof).innerHTML=ops.map(p=>tp('prof')(p,st.prof===p.id,!p.ok)).join('');}
+    if(E.dia){$(E.dia).innerHTML=dias.map((d,i)=>{const f=fer(d);const ss=(st.prof&&st.sel.size&&!f)?slots(d):[];const n=ss.filter(x=>x.livre).length;
+      const am=new Date(hoje);am.setDate(hoje.getDate()+1);
+      const rot=iso(d)===iso(hoje)?'Hoje':iso(d)===iso(am)?'Amanhã':DC[d.getDay()];
+      const em=f?'feriado':(st.prof&&st.sel.size?(n?`${n} livres`:(ss.length&&ss.every(x=>x.passado)?'encerrado':'lotado')):'');
+      return tp('dia')(d,i,{fer:f,n,rot,em,dis:f||(st.prof&&st.sel.size&&!n),dc:DC[d.getDay()],dn:DIAS[d.getDay()]},st.dia===i);}).join('');}
+    if(E.hora){ if(st.dia===null){$(E.hora).innerHTML=`<p class="ag-vazio">${o.txtSemDia||'Escolha o dia para ver os horários livres.'}</p>`;}
+      else{const ss=slots(dias[st.dia]); $(E.hora).innerHTML=ss.length?ss.map(s=>tp('hora')(s,st.hora===s.t,hm)).join(''):'<p class="ag-vazio">Sem horários neste dia.</p>';}}
+    upd();
+  }
+  function quemNoHorario(){if(st.prof!=='any'||st.hora===null)return null;const s=slots(dias[st.dia]).find(x=>x.t===st.hora);return s&&s.quem.length?prof(s.quem[0]).nome:null;}
+  function pronto(){return st.sel.size>0&&!!st.prof&&st.dia!==null&&st.hora!==null;}
+  function info(){const t=total();return {...t, nomes:t.ids.map(id=>serv(id).nome), prof:st.prof?(st.prof==='any'?null:prof(st.prof)):null, any:st.prof==='any', livre:quemNoHorario(),
+    dia:st.dia!==null?dias[st.dia]:null, hora:st.hora, nome:E.nome?$(E.nome).value.trim():'', fmtDia, naDia, hm, dur, brl, pronto:pronto(), st};}
+  function upd(){
+    const i=info(); const passo=!st.sel.size?0:!st.prof?1:st.dia===null?2:st.hora===null?3:4;
+    if(o.onChange) o.onChange(i,passo);
+    if(E.msg) $(E.msg).textContent=i.pronto?o.msg(i):(o.txtFalta||'Escolha serviço, profissional, dia e horário.');
+    if(E.btn){const b=$(E.btn); if(i.pronto){b.href=`https://wa.me/${WHATS}?text=${encodeURIComponent(o.msg(i))}`;b.setAttribute('aria-disabled','false');}
+      else{b.href='#';b.setAttribute('aria-disabled','true');} if(E.btnTxt) $(E.btnTxt).textContent=i.pronto?(o.txtBtn||'Enviar no WhatsApp'):(['Escolha o serviço','Escolha o profissional','Escolha o dia','Escolha o horário'][passo]);}
+  }
+  const on=(sel,ev,fn)=>{const el=$(sel); if(el) el.addEventListener(ev,fn);};
+  on(E.serv,'click',e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s;
+    if(o.unico){st.sel=new Set(st.sel.has(id)?[]:[id]);}else{st.sel.has(id)?st.sel.delete(id):st.sel.add(id);} render(); o.depois&&o.depois('serv');});
+  on(E.prof,'click',e=>{const b=e.target.closest('[data-p]');if(!b||b.disabled)return;st.prof=b.dataset.p;render();o.depois&&o.depois('prof');});
+  on(E.dia,'click',e=>{const b=e.target.closest('[data-d]');if(!b||b.disabled)return;st.dia=+b.dataset.d;st.hora=null;render();o.depois&&o.depois('dia');});
+  on(E.hora,'click',e=>{const b=e.target.closest('[data-h]');if(!b||b.disabled)return;st.hora=+b.dataset.h;render();o.depois&&o.depois('hora');});
+  on(E.nome,'input',upd);
+  on(E.btn,'click',e=>{if($(E.btn).getAttribute('aria-disabled')==='true'){e.preventDefault();o.falta&&o.falta(info());}});
+  render();
+  return {st, render, info, total, dias, hm, dur, brl, fmtDia,
+    set(ids){st.sel=new Set(ids);render();}, toggle(id){st.sel.has(id)?st.sel.delete(id):st.sel.add(id);render();},
+    status(){const now=new Date(),d=now.getDay(),m=now.getHours()*60+now.getMinutes();const r=F.includes(md(now))?null:H[d];const aberto=!!(r&&m>=r[0]&&m<r[1]);let txt='';
+      if(aberto)txt=`Fecha às ${hm(r[1])}`;else for(let k=0;k<8;k++){const dd=new Date(now);dd.setDate(now.getDate()+k);const rr=H[dd.getDay()];if(!rr||F.includes(md(dd)))continue;if(k===0&&m>=rr[0])continue;txt=`Abre ${k===0?'hoje':k===1?'amanhã':DIAS[dd.getDay()]} às ${hm(rr[0])}`;break;}
+      return {aberto,txt,hoje:d};},
+    horario(ord=[1,2,3,4,5,6,0]){return ord.map(i=>({i,nome:DIAS[i],h:H[i]?`${hm(H[i][0])} – ${hm(H[i][1])}`:null}));}
+  };
+}
+
+const WHATSAPP='';
+const K='#17211f', C='#fff4e2';
+const SERV=[
+ {id:'orto',cat:'fisio',nome:'Joelho, ombro e companhia',curto:'Fisioterapia ortopédica',min:50,preco:220,para:'Dores articulares e musculares, entorses e tendinites. Começa com avaliação e um plano explicado.',bg:'#1f6f5c',tx:C,btn:'#ffb648',btx:K,art:'joelho'},
+ {id:'rpg',cat:'fisio',nome:'Postura no prumo',curto:'RPG',min:60,preco:240,para:'RPG para quem passa o dia sentado e sente o pescoço e a lombar reclamando.',bg:'#ffb648',tx:K,btn:K,btx:C,art:'coluna'},
+ {id:'posop',cat:'fisio',nome:'Depois da cirurgia',curto:'Reabilitação pós-operatória',min:50,preco:220,para:'Reabilitação de joelho, ombro ou coluna, com liberação médica e no ritmo indicado para o seu caso.',bg:'#f6c6c0',tx:K,btn:'#1f6f5c',btx:C,art:'angulo'},
+ {id:'pilates',cat:'fisio',nome:'Pilates clínico',curto:'Pilates clínico',min:55,preco:140,para:'Força, mobilidade e controle em grupos de até três pessoas, com fisioterapeuta junto.',bg:'#2c4bb1',tx:C,btn:'#f6c6c0',btx:K,art:'reformer'},
+ {id:'drenagem',cat:'estetica',nome:'Pernas pesadas',curto:'Drenagem linfática',min:60,preco:190,para:'Drenagem linfática manual, suave e ritmada, para a sensação de inchaço. Também no pós-operatório.',bg:'#bfe3d8',tx:K,btn:K,btx:C,art:'pernas'},
+ {id:'limpeza',cat:'estetica',nome:'Pele respirando',curto:'Limpeza de pele',min:75,preco:230,para:'Higienização, extração cuidadosa e máscara escolhida de acordo com a sua pele.',bg:'#f08aa0',tx:K,btn:C,btx:K,art:'rosto'},
+ {id:'modeladora',cat:'estetica',nome:'Massagem modeladora',curto:'Massagem modeladora',min:50,preco:200,para:'Manobras firmes, rolo de madeira e um tempo só seu. A pressão é combinada com você.',bg:'#8a2d3b',tx:C,btn:'#ffb648',btx:K,art:'rolo'},
+ {id:'radio',cat:'estetica',nome:'Radio\u00ADfrequência',curto:'Radiofrequência',min:40,preco:180,para:'Aquecimento controlado da pele de rosto ou corpo. Antes, ficha de avaliação e contraindicações.',bg:'#e9d758',tx:K,btn:K,btx:C,art:'ondas'},
+];
+const PROF=[
+ {id:'nina',nome:'Nina Prado',sp:'ortopedia e RPG',faz:['orto','rpg','posop'],c:'#ffb648'},
+ {id:'otto',nome:'Otto Farias',sp:'pós-operatório e pilates',faz:['orto','posop','pilates'],c:'#bfe3d8'},
+ {id:'bia',nome:'Bia Rezende',sp:'dermatofuncional',faz:['drenagem','limpeza','modeladora','radio'],c:'#f08aa0'},
+ {id:'lia',nome:'Lia Tanaka',sp:'pilates, RPG e drenagem',faz:['rpg','pilates','drenagem','modeladora'],c:'#f6c6c0'},
+];
+const HORAS={0:null,1:[480,1200],2:[480,1200],3:[480,1200],4:[480,1200],5:[480,1140],6:[480,780]};
+/* ilustrações */
+const s=(inner)=>`<svg viewBox="0 0 400 340" aria-hidden="true" preserveAspectRatio="xMidYMid meet">${inner}</svg>`;
+const L=`stroke="${K}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"`;
+const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+const ART={
+ joelho:()=>s(`<circle cx="214" cy="170" r="156" fill="#ffb648"/><circle cx="214" cy="170" r="104" fill="#f0502e"/>
+  <g ${L} fill="${C}"><path d="M150 4l48-6 22 112c30 4 42 30 30 48-9 14-28 8-38 4-12 12-36 20-50 2-14-20-2-44 18-52z"/>
+  <path d="M168 196c20-12 40-4 50-2 16-8 40-4 42 14 1 13-12 22-24 28l42 108-46 12-44-116c-22-6-36-30-20-44z"/>
+  <ellipse cx="266" cy="170" rx="20" ry="30" transform="rotate(-18 266 170)"/></g>
+  <path d="M96 250C50 205 48 130 90 86" fill="none" ${L} stroke-dasharray="2 16"/><path d="M68 88l26-8 2 28" fill="none" ${L}/>`),
+ coluna:()=>s(`<circle cx="200" cy="176" r="150" fill="#f0502e"/><path d="M118 0v292" ${L} stroke-width="3"/><path d="M118 288l18 26-18 24-18-24z" fill="${K}"/>
+  ${rep(11,i=>{const y=14+i*28,x=222+Math.sin(i/10*Math.PI*2)*30,w=50+i*3;return `<g transform="translate(${x} ${y}) rotate(${-Math.cos(i/10*Math.PI*2)*14})"><rect x="${-w/2}" y="0" width="${w}" height="21" rx="9" fill="${C}" ${L}/><path d="M${w/2} 6q24 -2 26 12q-14 6-26-2" fill="${C}" ${L}/></g>`})}
+  <path d="M132 40h38M132 180h38" ${L} stroke-dasharray="3 12"/>`),
+ angulo:()=>s(`<path d="M40 290a170 170 0 0 1 340 0z" fill="${C}" ${L}/><path d="M210 290L330 170a170 170 0 0 1 50 120z" fill="#ffb648" ${L}/>
+  ${rep(19,i=>{const a=Math.PI-i*Math.PI/18,r=i%3?152:138;return `<path d="M${210+170*Math.cos(a)} ${290-170*Math.sin(a)}L${210+r*Math.cos(a)} ${290-r*Math.sin(a)}" ${L} stroke-width="3"/>`})}
+  <g ${L}><rect x="192" y="80" width="36" height="228" rx="18" fill="#f0502e" transform="rotate(38 210 290)"/><rect x="28" y="272" width="208" height="36" rx="18" fill="#1f6f5c"/><circle cx="210" cy="290" r="22" fill="${C}"/><circle cx="210" cy="290" r="5" fill="${K}"/></g>
+  <path d="M84 120q40-62 112-70" fill="none" ${L}/><path d="M176 34l24 15-22 19" fill="none" ${L}/>`),
+ reformer:()=>s(`<circle cx="274" cy="112" r="92" fill="#ffb648"/><g ${L}>
+  <rect x="16" y="232" width="368" height="24" rx="12" fill="${C}"/><path d="M38 256l-8 52M362 256l8 52M60 308H6M340 308h54" fill="none"/>
+  <rect x="120" y="198" width="156" height="34" rx="12" fill="#f0502e"/><rect x="128" y="170" width="24" height="28" rx="10" fill="${C}"/><rect x="178" y="170" width="24" height="28" rx="10" fill="${C}"/>
+  <path d="M352 232V96q0-22-24-22h-18" fill="none" stroke-width="12"/><path d="M352 232V96q0-22-24-22h-18" fill="none" stroke="${C}" stroke-width="4"/>
+  <path d="M276 215l10-9 10 18 10-18 10 18 10-18 10 18 10-9h16" fill="none"/>
+  <path d="M310 80C230 90 140 40 84 104" fill="none" stroke-width="3"/><circle cx="76" cy="124" r="22" fill="none" stroke="${C}" stroke-width="10"/><path d="M44 232V158h34" fill="none" stroke-width="10"/></g>`),
+ pernas:()=>s(`<circle cx="200" cy="170" r="154" fill="${C}"/><g ${L} fill="#f6c6c0">
+  <path d="M128 0h66c4 70 8 110-8 170-8 34-14 70-10 108l-2 26c-4 26-30 30-56 28-30-2-42-26-14-36l22-20c6-40-2-60-10-102C106 122 122 70 128 0z"/>
+  <path d="M226 0h62c6 70 22 122 10 174-8 42-16 62-12 100l22 22c28 10 18 36-12 36-28 2-52-2-56-28l-2-26c4-38-2-74-10-108-14-58-8-100-2-170z"/></g>
+  <g fill="none" stroke="#1f6f5c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M64 290q-22-36 0-72t0-72 0-64M338 290q22-36 0-72t0-72 0-64"/><path d="M48 98l16-20 18 18M320 98l18-20 16 18"/></g>
+  <g fill="#2c4bb1"><path d="M200 130q22 34 0 42-22-8 0-42zM200 196q18 28 0 35-18-7 0-35zM200 254q14 22 0 28-14-6 0-28z"/></g>`),
+ rosto:()=>s(`<circle cx="200" cy="170" r="160" fill="${C}"/><g ${L}>
+  <path d="M112 134c0-60 36-96 88-96s88 36 88 96v34c0 80-48 130-88 130s-88-50-88-130z" fill="#f4b98f"/>
+  <path d="M112 134c-4-84 40-118 88-118s92 34 88 118c-20-38-50-50-88-50s-68 12-88 50z" fill="#2c4bb1"/>
+  <path d="M234 22c22-30 66-26 62 2-2 18-30 30-52 26" fill="#2c4bb1"/>
+  <path d="M135 190c22-14 40-6 46 8 6 20-6 44-28 40s-26-30-18-48zM265 190c-22-14-40-6-46 8-6 20 6 44 28 40s26-30 18-48z" fill="#bfe3d8"/>
+  <circle cx="158" cy="156" r="27" fill="#9ccc65"/><circle cx="242" cy="156" r="27" fill="#9ccc65"/>
+  <path d="M176 258q24 18 48 0" fill="none"/><path d="M200 176v34q0 8-10 6" fill="none"/></g>
+  <g fill="#e9f3c4">${[158,242].map(x=>rep(6,i=>`<ellipse cx="${x+13*Math.cos(i)}" cy="${156+13*Math.sin(i)}" rx="4" ry="2.5" transform="rotate(${i*57} ${x+13*Math.cos(i)} ${156+13*Math.sin(i)})"/>`)).join('')}</g>
+  <path d="M46 70q4 24 28 28-24 4-28 28-4-24-28-28 24-4 28-28zM350 230q3 18 21 21-18 3-21 21-3-18-21-21 18-3 21-21z" fill="${K}"/>`),
+ rolo:()=>s(`<circle cx="200" cy="170" r="154" fill="#f6c6c0"/>
+  <g fill="none" stroke="#f0502e" stroke-width="12" stroke-linecap="round"><path d="M22 214c60-46 110 40 178 2s110-40 178-8"/><path d="M40 260c56-40 104 34 164 4s100-32 156-6"/><path d="M84 302c40-22 80 20 128 2s74-18 104-6"/></g>
+  <g transform="rotate(-20 200 120)" ${L}><path d="M96 118H52M304 118h44" stroke-width="16"/><rect x="4" y="96" width="60" height="44" rx="22" fill="#c98a4b"/><rect x="336" y="96" width="60" height="44" rx="22" fill="#c98a4b"/>
+  ${rep(5,i=>`<ellipse cx="${116+i*42}" cy="118" rx="22" ry="54" fill="#e0a867"/><path d="M${108+i*42} 84q-8 34 0 68" fill="none" stroke-width="3"/>`)}</g>`),
+ ondas:()=>s(`<circle cx="200" cy="150" r="146" fill="${C}"/><g fill="none" stroke="#f0502e" stroke-width="11" stroke-linecap="round">${rep(3,i=>{const r=88+i*28;return `<path d="M${200-r*.94} ${170-r*.34}A${r} ${r} 0 0 0 ${200-r} 170M${200+r*.94} ${170-r*.34}A${r} ${r} 0 0 1 ${200+r} 170"/>`})}</g>
+  <g ${L}><path d="M168 134L232 24q12-20 34-8t10 34l-64 108z" fill="#2c4bb1"/><path d="M272 16q40-30 90 0" fill="none"/>
+  <ellipse cx="200" cy="170" rx="58" ry="28" fill="${C}" transform="rotate(8 200 170)"/><path d="M164 132l52 30" fill="none"/></g>
+  <path d="M10 196h132q58 30 116 0h132v40H10z" fill="#f4b98f" ${L}/><path d="M10 236h380v40H10z" fill="#f08aa0" ${L}/><path d="M10 276h380v40H10z" fill="#f0502e" ${L}/>`),
+};
+/* capa: boneco articulado */
+const seg=(x1,y1,x2,y2,w)=>`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${K}" stroke-width="${w+8}" stroke-linecap="round"/><path d="M${x1} ${y1}L${x2} ${y2}" stroke="${C}" stroke-width="${w}" stroke-linecap="round"/>`;
+const jt=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#ffb648" stroke="${K}" stroke-width="4"/>`;
+const PINS=[['Rosto','limpeza',150,38,'r',0],['Pescoço e postura','rpg',150,84,'',0],['Ombro','orto',108,110,'r',0],['Lombar','pilates',150,188,'',0],['Contorno','modeladora',132,158,'r',0],['Joelho','orto',184,296,'',0],['Pernas pesadas','drenagem',112,338,'r',0],['Pós-cirurgia','posop',195,246,'',0]];
+document.querySelector('#box').innerHTML=`<svg viewBox="0 0 300 400" aria-hidden="true"><circle cx="150" cy="190" r="140" fill="#ffb648"/>
+ ${seg(108,110,80,170,22)}${seg(80,170,66,232,17)}${seg(192,110,224,162,22)}${seg(224,162,256,118,17)}
+ ${seg(128,232,116,300,28)}${seg(116,300,108,372,20)}${seg(172,232,184,296,28)}${seg(184,296,196,372,20)}
+ <path d="M108 104Q150 86 192 104L176 174Q150 186 124 174Z" fill="${C}" stroke="${K}" stroke-width="4"/>${seg(150,180,150,192,20)}
+ <path d="M122 204Q150 192 178 204L182 232Q150 252 118 232Z" fill="${C}" stroke="${K}" stroke-width="4"/>
+ ${seg(150,72,150,90,14)}<ellipse cx="150" cy="42" rx="27" ry="33" fill="${C}" stroke="${K}" stroke-width="4"/>
+ ${[[108,110,13],[192,110,13],[80,170,10],[224,162,10],[66,236,9],[258,114,9],[128,234,12],[172,234,12],[116,300,12],[184,296,12],[108,374,9],[196,374,9]].map(a=>jt(...a)).join('')}</svg>`+
+ PINS.map(([n,id,x,y,side])=>`<button type="button" class="pin ${side}" data-go="c-${id}" style="top:${y/4}%;${side?`right:${(300-x)/3-3}%`:`left:${x/3-3}%`}">${n}</button>`).join('');
+/* feed */
+const brl=v=>'R$ '+v;
+document.querySelector('#feed').insertAdjacentHTML('beforeend',SERV.map(x=>`<article class="post" id="c-${x.id}" data-cat="${x.cat}" style="--bg:${x.bg};--tx:${x.tx};--btn:${x.btn};--btx:${x.btx}" aria-label="${x.curto}">
+ <div class="art">${ART[x.art]()}</div>
+ <div class="cap"><h2>${x.nome}</h2><ul class="facts"><li>${x.curto===x.nome.replace('\u00AD','')?(x.cat==='fisio'?'Fisioterapia':'Estética'):x.curto}</li><li>${x.min} min</li><li>${brl(x.preco)} a sessão</li></ul>
+ <p class="para">${x.para}</p><button type="button" class="go" data-ag="${x.id}">Marcar horário <i aria-hidden="true">→</i></button></div></article>`).join('')+
+ `<section class="post end" id="fim" data-cat=""><h2>Quem atende você</h2><ul class="team">${PROF.map(p=>`<li><span style="--c:${p.c}" aria-hidden="true">${p.nome[0]}</span><div><b>${p.nome}</b><small>${p.sp} · CREFITO 0000-F (exemplo)</small></div></li>`).join('')}</ul>
+ <div class="info"><p><b>Onde</b>Rua Exemplo da Dobradiça, 85 · Vila Mariana, São Paulo (endereço fictício)</p><p><b>Quando</b>Segunda a quinta, 8h às 20h · sexta, 8h às 19h · sábado, 8h às 13h</p><p><b>Reembolso</b>Atendimento particular com nota fiscal. A cobertura depende do seu plano.</p></div>
+ <button type="button" class="go" data-ag="">Marcar horário <i aria-hidden="true">→</i></button>
+ <p class="fine">Dobra é uma clínica fictícia: nomes, registros, preços e endereço são exemplos. Ilustrações desenhadas para este site. Os atendimentos dependem de avaliação e não há promessa de resultado.<br><a href="https://wa.me/?text=Oi%2C%20Dobra!%20Quero%20tirar%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Tirar dúvida no WhatsApp</a> · <a href="../">Ver outros estilos</a></p></section>`);
+/* folha em passos */
+const $=q=>document.querySelector(q);
+let tela=0;
+function vai(n){tela=n;document.querySelectorAll('.tela').forEach(t=>t.classList.toggle('on',+t.dataset.t===n));$('#back').disabled=!n;
+ $('#dots').querySelectorAll('i').forEach((d,i)=>d.classList.toggle('ok',i<n));$('#body').scrollTop=0;}
+const ag=Agenda({whatsapp:WHATSAPP,serv:SERV,prof:PROF,horas:HORAS,feriados:['01-01','12-25'],unico:true,nDias:12,tantoFaz:'Tanto faz',
+ el:{serv:'#ag-serv',prof:'#ag-prof',dia:'#ag-dia',hora:'#ag-hora',nome:'#ag-nome',msg:'#ag-msg',btn:'#ag-btn',btnTxt:'#ag-btxt'},
+ tpl:{serv:(x,on)=>`<button type="button" class="op" data-s="${x.id}" aria-pressed="${on}"><b>${x.curto}</b><span>${x.min} min<br>${brl(x.preco)}</span></button>`,
+  prof:(p,on,dis)=>`<button type="button" class="op" data-p="${p.id}" aria-pressed="${on}" ${dis?'disabled':''}><b>${p.nome}</b><span>${dis?'não atende este':p.sp}</span></button>`},
+ msg:i=>`Oi, Dobra! Quero marcar ${SERV.find(x=>x.id===i.ids[0]).curto} (${i.dur(i.min)}, ${brl(i.preco)}) ${i.any?(i.livre?`com quem estiver livre (${i.livre})`:'com quem estiver livre'):`com ${i.prof.nome}`}, ${i.fmtDia(i.dia)}, às ${i.hm(i.hora)}.${i.nome?` Meu nome é ${i.nome}.`:''}`,
+ txtBtn:'Enviar no WhatsApp',
+ onChange:i=>{const p=[];if(i.ids.length)p.push(SERV.find(x=>x.id===i.ids[0]).curto);if(i.prof)p.push(i.prof.nome);if(i.any)p.push('tanto faz');if(i.dia)p.push(i.fmtDia(i.dia));if(i.hora!==null)p.push(i.hm(i.hora));$('#res').textContent=p.join(' · ');},
+ depois:k=>{if(k==='serv'&&!ag.st.sel.size)return;setTimeout(()=>vai({serv:1,prof:2,dia:3,hora:4}[k]),140);}});
+let antes;
+function abre(id){ if(id)ag.set([id]); antes=document.activeElement; vai(ag.st.sel.size?1:0); $('#sheet').classList.add('on');$('#scrim').classList.add('on');setTimeout(()=>$('#close').focus(),50);}
+function fecha(){$('#sheet').classList.remove('on');$('#scrim').classList.remove('on');antes&&antes.focus&&antes.focus({preventScroll:true});}
+$('#back').onclick=()=>vai(tela-1);$('#close').onclick=fecha;$('#scrim').onclick=fecha;
+addEventListener('keydown',e=>{if(e.key==='Escape')fecha();});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-ag]');if(a)return abre(a.dataset.ag);
+ const g=e.target.closest('[data-go]');if(g)document.getElementById(g.dataset.go).scrollIntoView({behavior:'smooth'});});
+const chips=[...document.querySelectorAll('.chips button')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)chips.forEach(c=>c.setAttribute('aria-current',c.dataset.cat===en.target.dataset.cat));}),{rootMargin:'-50% 0px -49% 0px'});
+document.querySelectorAll('.post').forEach(p=>io.observe(p));
+const solida=()=>{const f=document.getElementById('fim'),t=document.querySelector('.top');if(f)t.classList.toggle('solido',f.getBoundingClientRect().top<t.getBoundingClientRect().bottom-60);};
+addEventListener('scroll',solida,{passive:true});
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

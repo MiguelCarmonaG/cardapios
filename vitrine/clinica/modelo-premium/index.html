@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nácar · corpo e pele · Jardins</title>
+<meta name="description" content="Fisioterapia e estética com agenda reservada. Escolha o atendimento e toque num horário da semana.">
+<meta name="theme-color" content="#2b1119">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%232b1119%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%224%22 fill=%22%23ead9d0%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#2b1119;--vinho2:#3a1a24;--perola:#ead9d0;--luz:#f7efea;--rosa:#c99a96;--fio:rgba(234,217,208,.22);--serif:'Bodoni Moda','Didot',serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--mc-bar,0px)}
+body{font-family:Manrope,system-ui,sans-serif;font-weight:300;background:var(--vinho);color:var(--perola);font-size:16px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+button,input{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:1.5px solid var(--luz);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05}
+h2{font-size:clamp(34px,5vw,58px)}
+.w{width:min(1120px,100% - 44px);margin-inline:auto}
+.hero{min-height:calc(100svh - var(--mc-bar,0px));display:grid;grid-template-rows:auto 1fr auto;position:relative;padding:22px 0 30px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font:400 15px Manrope,sans-serif;letter-spacing:.5em;text-transform:uppercase;text-decoration:none}
+header a.r{font-size:14px;border-bottom:1px solid var(--rosa);text-decoration:none;padding-bottom:2px}
+.concha{align-self:center;justify-self:center;width:100%;max-width:420px;min-height:0}
+.concha svg{display:block;width:100%;height:auto;max-height:46svh}
+.hero h1{font-size:clamp(52px,14.5vw,76px);letter-spacing:-.01em}
+.hero h1 em{color:var(--rosa);display:block}
+.hero p{max-width:34ch;margin-top:14px}
+@media(min-width:900px){.hero .mid{display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero h1{font-size:88px;white-space:nowrap}.concha{grid-column:2;grid-row:1/3;max-width:560px}.concha svg{max-height:76svh}.txt{grid-column:1;grid-row:1}}
+.hero .mid{display:flex;flex-direction:column;justify-content:flex-end;gap:14px}
+@media(min-width:900px){.hero .mid{display:grid;justify-content:stretch}}
+.claro{background:var(--luz);color:var(--vinho)}
+section{padding:80px 0}
+.abas{display:flex;gap:30px;margin:28px 0 10px}
+.abas button{font-family:var(--serif);font-size:clamp(28px,8vw,44px);font-style:italic;opacity:.35;border-bottom:1px solid transparent}
+.abas button[aria-selected="true"]{opacity:1;border-color:var(--vinho)}
+.idx{list-style:none;border-top:1px solid rgba(43,17,25,.2)}
+.idx li{border-bottom:1px solid rgba(43,17,25,.2)}
+.idx .t{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;text-align:left;padding:22px 0;font-family:var(--serif);font-size:clamp(25px,6.6vw,40px);line-height:1.12}
+.idx .t::after{content:"+";font:300 28px Manrope,sans-serif}
+.idx .t[aria-expanded="true"]::after{content:"−"}
+.idx .d{display:none;padding:0 0 26px;max-width:60ch}
+.idx .d.on{display:block}
+.idx .d p{margin-bottom:14px}
+.idx .d small{display:block;margin-bottom:16px;font-weight:600;font-size:14px}
+.bt{display:inline-block;border:1px solid currentColor;padding:13px 24px;font-size:14.5px;font-weight:500;text-decoration:none}
+.bt:hover{background:var(--vinho);color:var(--luz)}
+/* grade */
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0}
+.sel button{border:1px solid var(--fio);padding:9px 14px;font-size:14px;border-radius:999px}
+.sel button[aria-pressed="true"]{background:var(--perola);color:var(--vinho);border-color:var(--perola);font-weight:500}
+.quem{font-size:14px;color:var(--rosa);margin-bottom:14px}
+.sem{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:14px}
+.sem button{width:42px;height:42px;border:1px solid var(--fio);border-radius:50%}
+.sem button:disabled{opacity:.25;cursor:default}
+.grade{display:grid;grid-template-columns:repeat(var(--n),1fr);border-left:1px solid var(--fio);border-top:1px solid var(--fio)}
+.col{display:flex;flex-direction:column}
+.col h3{font:500 12.5px/1.3 Manrope,sans-serif;text-align:center;padding:10px 0;border-right:1px solid var(--fio);border-bottom:1px solid var(--fio)}
+.col h3 b{display:block;font:400 24px var(--serif)}
+.col button,.col span{height:48px;border-right:1px solid var(--fio);border-bottom:1px solid var(--fio);font-size:13.5px;display:grid;place-items:center}
+.col span{opacity:.22;font-size:12px}
+.col button:hover{background:var(--vinho2)}
+.col button[aria-pressed="true"]{background:var(--perola);color:var(--vinho);font-weight:600}
+.fim{display:grid;gap:18px;margin-top:30px;max-width:620px}
+.fim input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--rosa);padding:10px 0;border-radius:0}
+.fim input::placeholder{color:var(--rosa)}
+#msg{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.45}
+#enviar{display:block;text-align:center;padding:18px;background:var(--perola);color:var(--vinho);text-decoration:none;font-weight:600}
+#enviar[aria-disabled="true"]{background:transparent;border:1px solid var(--fio);color:var(--rosa);font-weight:400}
+.esp{display:grid;gap:34px}
+.esp img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.esp dl{border-top:1px solid rgba(43,17,25,.2);margin-top:26px}
+.esp dl div{padding:16px 0;border-bottom:1px solid rgba(43,17,25,.2)}
+.esp dt{font:italic 400 23px var(--serif)}
+@media(min-width:860px){.esp{grid-template-columns:1.1fr .9fr;gap:70px;align-items:center}.esp img{aspect-ratio:5/6}}
+footer{padding:64px 0;border-top:1px solid var(--fio);font-size:14.5px}
+footer .logo{display:block;margin-bottom:22px}
+.fine{font-size:12.5px;color:var(--rosa);margin-top:26px;max-width:70ch}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para clínicas de fisioterapia e estética</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20cl%C3%ADnica%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<div class="hero w">
+  <header><a class="logo" href="#top">Nácar</a><a class="r" href="#agenda">Reservar</a></header>
+  <div class="mid">
+    <div class="concha" id="concha" aria-hidden="true"></div>
+    <div class="txt"><h1>Corpo e pele<em>sem pressa.</em></h1><p>Fisioterapia e estética nos Jardins. Um paciente por sala, hora inteira reservada para você.</p></div>
+  </div>
+</div>
+<main id="top">
+<section class="claro" aria-labelledby="h-i"><div class="w">
+  <h2 id="h-i">Atendimentos</h2>
+  <div class="abas" role="tablist"><button type="button" role="tab" data-c="corpo" aria-selected="true">Corpo</button><button type="button" role="tab" data-c="pele" aria-selected="false">Pele</button></div>
+  <ul class="idx" id="idx"></ul>
+</div></section>
+
+<section id="agenda" aria-labelledby="h-a"><div class="w">
+  <h2 id="h-a">Sua semana</h2>
+  <p>Escolha o atendimento e toque num horário livre.</p>
+  <div class="sel" id="sel" role="group" aria-label="Atendimento"></div>
+  <p class="quem" id="quem"></p>
+  <div class="sem"><button type="button" id="ant" aria-label="Dias anteriores">←</button><span id="per"></span><button type="button" id="prox" aria-label="Próximos dias">→</button></div>
+  <div class="grade" id="grade"></div>
+  <div class="fim">
+    <input id="nome" maxlength="40" placeholder="Seu nome (opcional)" aria-label="Seu nome (opcional)" autocomplete="given-name">
+    <p id="msg" aria-live="polite"></p>
+    <a id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Toque num horário da grade</a>
+  </div>
+</div></section>
+
+<section class="claro" aria-labelledby="h-e"><div class="w esp">
+  <img src="https://images.unsplash.com/photo-1745327883290-1e9c6447b938?auto=format&fit=crop&w=1000&h=1200&q=70" alt="Sala de atendimento clara com maca, manta dobrada e estantes brancas com toalhas" loading="lazy" width="1000" height="1200">
+  <div><h2 id="h-e">A sala é sua pela hora toda.</h2>
+    <dl>
+      <div><dt>Antes</dt><dd>Avaliação individual e ficha de contraindicações. Indicações dependem dela.</dd></div>
+      <div><dt>Durante</dt><dd>A mesma profissional acompanha você do começo ao fim do plano.</dd></div>
+      <div><dt>Depois</dt><dd>Nota fiscal e relatório para pedir reembolso, conforme as regras do seu plano.</dd></div>
+    </dl>
+  </div>
+</div></section>
+</main>
+<footer><div class="w">
+  <span class="logo">Nácar</span>
+  <p>Rua Exemplo do Nácar, 40 · Jardins, São Paulo (endereço fictício)<br>Segunda a sexta, 9h às 19h · sábado, 9h às 13h</p>
+  <p><a href="https://wa.me/?text=Ol%C3%A1%2C%20N%C3%A1car.%20Gostaria%20de%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener">Falar com a recepção</a> · <a href="../">Ver outros estilos</a></p>
+  <p class="fine">Nácar é uma clínica fictícia; equipe, registros e valores são exemplos, sem promessa de resultado. Foto: <a href="https://unsplash.com/@jakubklucky" target="_blank" rel="noopener">Jakub Klucký</a> / Unsplash.</p>
+</div></footer>
+<script>
+const WHATSAPP='';
+const SERV=[
+ {id:'manual',c:'corpo',nome:'Terapia manual ortopédica',min:60,preco:320,p:'h',txt:'Para dores de coluna, ombro, quadril e joelho: avaliação, técnicas manuais e exercícios orientados.'},
+ {id:'rpg',c:'corpo',nome:'Reeducação postural',min:60,preco:300,p:'h',txt:'Trabalho de postura e respiração para quem sente o peso de longas horas na mesma posição.'},
+ {id:'pilates',c:'corpo',nome:'Pilates individual',min:60,preco:260,p:'h',txt:'Aparelhos e solo, um a um, com fisioterapeuta.'},
+ {id:'facial',c:'pele',nome:'Ritual facial',min:90,preco:390,p:'m',txt:'Higienização, extração quando indicada, máscara e massagem facial.'},
+ {id:'drenagem',c:'pele',nome:'Drenagem linfática',min:60,preco:280,p:'m',txt:'Manobras lentas para a sensação de inchaço; também no pós-operatório, com liberação médica.'},
+ {id:'radio',c:'pele',nome:'Radiofrequência facial',min:60,preco:350,p:'m',txt:'Aquecimento controlado, voltado à firmeza da pele. Exige avaliação prévia.'},
+];
+const PROF={h:'Helena Sarmento, fisioterapeuta · CREFITO 0000-F (exemplo)',m:'Marina Koga, fisioterapeuta dermatofuncional · CREFITO 0000-F (exemplo)'};
+const $=q=>document.querySelector(q);
+/* madrepérola: anéis excêntricos */
+$('#concha').innerHTML=`<svg viewBox="0 0 400 400"><defs><radialGradient id="p" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#fffaf6"/><stop offset=".45" stop-color="#e8cfc6"/><stop offset=".75" stop-color="#b9c4bd"/><stop offset="1" stop-color="#8d5f66"/></radialGradient></defs>
+ ${Array.from({length:22},(_,i)=>`<ellipse cx="${200+i*2.6}" cy="${200+i*3.4}" rx="${190-i*7}" ry="${182-i*7.2}" fill="none" stroke="#ead9d0" stroke-width=".8" opacity="${.18+i*.028}" transform="rotate(${i*4} 200 200)"/>`).join('')}
+ <circle cx="262" cy="282" r="46" fill="url(#p)"/></svg>`;
+let serv=null, pag=0, pick=null, cat='corpo';
+function idx(){$('#idx').innerHTML=SERV.filter(s=>s.c===cat).map(s=>`<li><button type="button" class="t" aria-expanded="false">${s.nome}</button><div class="d"><p>${s.txt}</p><small>${s.min} minutos · R$ ${s.preco}</small><button type="button" class="bt" data-r="${s.id}">Ver horários</button></div></li>`).join('');}
+idx();
+$('.abas').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;document.querySelectorAll('.abas button').forEach(x=>x.setAttribute('aria-selected',x===b));idx();};
+$('#idx').onclick=e=>{const t=e.target.closest('.t');if(t){const on=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',on);t.nextElementSibling.classList.toggle('on',on);return;}
+ const r=e.target.closest('[data-r]');if(r){escolhe(r.dataset.r);$('#agenda').scrollIntoView({behavior:'smooth'});}};
+/* grade semanal */
+const pad=n=>String(n).padStart(2,'0'), DS=['dom','seg','ter','qua','qui','sex','sáb'], DL=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const FER=['01-01','12-25'];
+const dias=[];for(let i=0;dias.length<18;i++){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()+i);if(d.getDay()&&!FER.includes(pad(d.getMonth()+1)+'-'+pad(d.getDate())))dias.push(d);}
+const HS=['09:00','10:30','12:00','14:00','15:30','17:00','18:00'];
+const hash=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h};
+function livre(d,h){const [a,m]=h.split(':').map(Number),t=new Date(d);t.setHours(a,m);if(t<new Date(Date.now()+36e5))return false;
+ if(d.getDay()===6&&a*60+m+serv.min>780)return false;if(a*60+m+serv.min>1140)return false;return hash(serv.p+d.toDateString()+h)%10>3;}
+const dm=d=>pad(d.getDate())+'/'+pad(d.getMonth()+1);
+function grade(){const n=innerWidth<700?4:6;pag=Math.min(pag,Math.ceil(dias.length/n)-1);const v=dias.slice(pag*n,pag*n+n);
+ $('#grade').style.setProperty('--n',n);
+ $('#grade').innerHTML=v.map(d=>`<div class="col"><h3>${DS[d.getDay()]}<b>${pad(d.getDate())}</b></h3>${HS.map(h=>livre(d,h)?`<button type="button" data-d="${dias.indexOf(d)}" data-h="${h}" aria-pressed="${!!pick&&pick.d===dias.indexOf(d)&&pick.h===h}" aria-label="${DL[d.getDay()]} ${dm(d)} às ${h}">${h}</button>`:`<span aria-hidden="true">—</span>`).join('')}</div>`).join('');
+ $('#per').textContent=`${dm(v[0])} a ${dm(v[v.length-1])}`;$('#ant').disabled=!pag;$('#prox').disabled=(pag+1)*n>=dias.length;}
+function upd(){$('#sel').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===serv.id));
+ $('#quem').textContent=`${serv.min} min · R$ ${serv.preco} · com ${PROF[serv.p]}`;
+ const a=$('#enviar');if(!pick){$('#msg').textContent='';a.href='#';a.setAttribute('aria-disabled','true');a.textContent='Toque num horário da grade';return;}
+ const d=dias[pick.d],nome=$('#nome').value.trim();
+ const m=`Olá, Nácar. ${nome?`Sou ${nome}. `:''}Gostaria de reservar ${serv.nome} (${serv.min} min, R$ ${serv.preco}) com ${PROF[serv.p].split(',')[0]}, ${DL[d.getDay()]}, ${dm(d)}, às ${pick.h}.`;
+ $('#msg').textContent=m;a.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(m)}`;a.setAttribute('aria-disabled','false');a.textContent='Enviar pelo WhatsApp';}
+function escolhe(id){serv=SERV.find(s=>s.id===id);pick=null;grade();upd();}
+$('#sel').innerHTML=SERV.map(s=>`<button type="button" data-s="${s.id}">${s.nome}</button>`).join('');
+$('#sel').onclick=e=>{const b=e.target.closest('[data-s]');if(b)escolhe(b.dataset.s);};
+$('#grade').onclick=e=>{const b=e.target.closest('[data-h]');if(!b)return;pick={d:+b.dataset.d,h:b.dataset.h};grade();upd();};
+$('#ant').onclick=()=>{pag--;grade();};$('#prox').onclick=()=>{pag++;grade();};
+$('#nome').oninput=upd;$('#enviar').onclick=e=>{if(!pick){e.preventDefault();$('#grade').scrollIntoView({behavior:'smooth',block:'center'});}};
+addEventListener('resize',grade);
+escolhe('manual');
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>
