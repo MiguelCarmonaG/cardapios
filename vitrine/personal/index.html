@@ -2,670 +2,184 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2317140f%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vértice · Treino & Nutrição — Personal trainer e nutricionista na Vila Mariana</title>
-<meta name="description" content="Personal trainer e nutricionista trabalhando juntos: avaliação física, treino presencial no seu condomínio ou estúdio, consultoria online e plano alimentar. Agende pelo WhatsApp.">
-<meta name="theme-color" content="#f4eee4">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#f4eee4; --bg2:#ebe2d3; --card:#fbf8f2;
-  --ink:#1b1814; --ink2:#2b2621; --mut:#5e564c; --line:#d9cfbf;
-  --or:#b8430f; --or-d:#9a370b; --or-l:#f6dccb;
-  --sans:"Schibsted Grotesk",system-ui,sans-serif;
-  --mono:"DM Mono",ui-monospace,monospace;
-  --r:14px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit}
-button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
-:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
-.mono{font-family:var(--mono);font-weight:500;letter-spacing:-.01em}
-.kick{display:block;font-size:.85rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--or-d);margin-bottom:14px}
-h2{font-weight:800;font-size:clamp(2.1rem,4.8vw,3.7rem);line-height:1;letter-spacing:-.035em}
-h2 i{font-weight:500;color:var(--or-d)}
+<link rel="icon" type="image/png" sizes="32x32" href="../img/logo-mc-32.png">
+<link rel="apple-touch-icon" href="../img/logo-mc-180.png">
+<title>Site para personal trainers e nutricionistas · MC Studio</title>
+<meta name="description" content="Avaliação marcada pelo WhatsApp, com o objetivo do aluno já na mensagem. Modelo navegável, personalizado com a sua marca, no ar em até 5 dias úteis.">
+<meta property="og:title" content="Site para personal trainers e nutricionistas · MC Studio">
+<meta property="og:description" content="Avaliação marcada pelo WhatsApp, com o objetivo do aluno já na mensagem. Modelo navegável, personalizado com a sua marca, no ar em até 5 dias úteis.">
+<meta property="og:image" content="https://miguelcarmonag.github.io/cardapios/vitrine/img/personal-0-base.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--ink:#17140f;--ink2:#4a443a;--muted:#5f584b;--paper:#f6f1e7;--paper2:#efe7d8;--card:#fffdf8;--line:#e2d8c5;--accent:#b93c14;--r:18px;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;font-size:16px}
+img{max-width:100%;display:block}a{color:inherit}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.brand img{width:34px;height:34px;border-radius:50%}
+.brand small{font-weight:500;color:var(--ink2);font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:600 1rem/1.1 "Schibsted Grotesk",sans-serif;border-radius:999px;padding:15px 24px;transition:background .2s, box-shadow .2s}
+.btn-wa{background:var(--ink);color:#fff;box-shadow:0 10px 24px -12px rgba(23,20,15,.6)}.btn-wa:hover{background:#000}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:11px 16px;font-size:.95rem}
+section{padding:80px 0}
+.kicker{font-size:.88rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2.serif{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.02;margin-bottom:14px}
+.sub{color:var(--ink2);max-width:52ch;font-size:1.06rem}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;font-size:.95rem;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.float{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}.float .btn{width:100%;padding:17px}
+@media (max-width:680px){section{padding:60px 0}.float{display:block}.top .btn-sm span{display:none}.brand small{display:none}}
 
-.demo{background:var(--ink);color:#efe7da;font-size:.85rem;text-align:center;padding:8px 14px}
-.demo a{color:#fff;font-weight:700;text-underline-offset:3px}
-
-header.nav{position:sticky;top:0;z-index:40;background:rgba(244,238,228,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
-.logo b{font-weight:900;font-size:1.3rem;letter-spacing:-.04em}
-.logo b span{color:var(--or)}
-.nav ul{display:flex;gap:28px;list-style:none;font-size:.95rem;font-weight:500}
-.nav ul a{text-decoration:none;color:var(--mut)}
-.nav ul a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1rem;transition:transform .2s,background .2s,box-shadow .2s,color .2s;white-space:nowrap}
-.btn-or{background:var(--or);color:#fff}
-.btn-or:hover{background:var(--or-d);transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(184,67,15,.7)}
-.btn-ink{background:var(--ink);color:var(--bg)}
-.btn-ink:hover{background:var(--ink2);transform:translateY(-2px)}
-.btn-line{border:1.5px solid var(--ink)}
-.btn-line:hover{background:var(--ink);color:var(--bg)}
-.btn .arr{transition:transform .2s}
-.btn:hover .arr{transform:translateX(4px)}
-.nav .btn{padding:10px 18px;font-size:.92rem}
-@media(max-width:860px){.nav ul{display:none}}
-
-/* hero */
-.hero{padding:56px 0 72px}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;grid-template-areas:"tag foto" "h1 foto" "txt foto";column-gap:56px;align-items:start}
-.hero .tag{grid-area:tag;display:flex;gap:10px;align-items:center;font-weight:600;color:var(--mut);font-size:1rem;margin-bottom:20px}
-.hero .tag i{width:9px;height:9px;border-radius:50%;background:var(--or)}
-.hero h1{grid-area:h1;font-weight:850;font-size:clamp(2.6rem,7vw,6.2rem);line-height:.92;letter-spacing:-.05em}
-.hero h1 i{font-weight:500;letter-spacing:-.04em;color:var(--or-d)}
-.hero .txt{grid-area:txt}
-.hero .lead{font-size:1.2rem;color:var(--mut);max-width:520px;margin:28px 0 30px}
-.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .facts{display:flex;gap:28px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
-.hero .facts div{font-size:.95rem;color:var(--mut)}
-.hero .facts b{display:block;color:var(--ink);font-size:1.05rem}
-.hero-foto{grid-area:foto;position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
-.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:38% center}
-.hero-foto .tag-foto{position:absolute;left:14px;bottom:14px;background:var(--bg);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem}
-@media(max-width:860px){
-  .hero{padding:24px 0 56px}
-  .hero-grid{grid-template-columns:1fr;grid-template-areas:"tag" "h1" "foto" "txt"}
-  .hero .tag{margin-bottom:12px;font-size:1rem}
-  .hero h1{font-size:clamp(2.4rem,11vw,3.4rem)}
-  .hero-foto{aspect-ratio:4/3;margin-top:22px}
-  .hero .lead{font-size:1.08rem;margin:22px 0 24px}
-}
-
-section{padding:96px 0}
-@media(max-width:600px){section{padding:68px 0}}
-.head{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:end;margin-bottom:48px}
-.head p{color:var(--mut);font-size:1.05rem}
-@media(max-width:800px){.head{grid-template-columns:1fr;gap:16px;margin-bottom:32px}}
-
-/* para quem — lista corrida */
-.quem-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;border-top:2px solid var(--ink)}
-.quem-list li{display:grid;grid-template-columns:190px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:baseline}
-.quem-list b{font-size:1.2rem;font-weight:800;letter-spacing:-.02em}
-.quem-list span{color:var(--mut)}
-@media(max-width:860px){.quem-list{grid-template-columns:1fr}}
-@media(max-width:520px){.quem-list li{grid-template-columns:1fr;gap:2px;padding:16px 0}}
-
-/* faixa foto */
-.banda{position:relative;min-height:520px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--ink)}
-.banda img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.banda::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,24,20,0) 30%,rgba(27,24,20,.85))}
-.banda .wrap{position:relative;z-index:1;padding:48px 0}
-.banda p{font-size:clamp(1.6rem,3.6vw,2.8rem);font-weight:700;line-height:1.1;letter-spacing:-.03em;max-width:820px}
-.banda p i{font-weight:500;color:#ffc9a6}
-@media(max-width:600px){.banda{min-height:420px}.banda img{object-position:30% 30%}}
-
-/* serviços — lista de preços */
-.precos{border-top:2px solid var(--ink)}
-.serv{display:grid;grid-template-columns:1.1fr 1.4fr 170px 190px;gap:28px;padding:30px 0;border-bottom:1px solid var(--line);align-items:center}
-.serv h3{font-size:1.45rem;font-weight:800;letter-spacing:-.025em;line-height:1.1}
-.serv .dur{display:block;margin-top:6px;color:var(--mut);font-size:.95rem}
-.serv ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 18px;color:var(--mut);font-size:1rem}
-.serv li::before{content:"— ";color:var(--or)}
-.serv .preco{font-size:1.65rem;line-height:1.05}
-.serv .preco small{display:block;font-family:var(--sans);font-size:.9rem;color:var(--mut);margin-top:4px;letter-spacing:0}
-.serv .btn{width:100%}
-.serv.combo{background:var(--ink);color:var(--bg);border-radius:var(--r);padding:34px 30px;margin-top:22px;border:0}
-.serv.combo ul,.serv.combo .dur,.serv.combo .preco small{color:#cfc5b6}
-.serv.combo li::before{color:#ff9a63}
-.serv.combo .selo{display:inline-block;background:var(--or);color:#fff;font-size:.85rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px;white-space:nowrap}
-.serv.combo .btn{background:var(--bg);color:var(--ink)}
-.serv.combo .btn:hover{background:#fff}
-@media(max-width:1000px){.serv{grid-template-columns:1fr 1fr;row-gap:14px}.serv ul{grid-column:1/-1;order:3}.serv .preco{order:2;text-align:right}.serv .btn{grid-column:1/-1;order:4}}
-@media(max-width:520px){.serv{padding:24px 0}.serv.combo{padding:26px 20px}.serv h3{font-size:1.3rem}.serv .preco{font-size:1.4rem}}
-
-/* método — linha do tempo */
-.tl{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;position:relative;padding-top:34px}
-.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--ink)}
-.tl li{position:relative}
-.tl li::before{content:"";position:absolute;top:-34px;left:0;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--ink);transition:background .25s}
-.tl li:hover::before{background:var(--or);border-color:var(--or)}
-.tl .q{display:inline-block;font-size:.92rem;color:var(--or-d);margin-bottom:8px}
-.tl h3{font-size:1.3rem;font-weight:800;letter-spacing:-.02em;margin-bottom:6px}
-.tl p{color:var(--mut)}
-@media(max-width:860px){
-  .tl{grid-template-columns:1fr;gap:30px;padding:0 0 0 38px}
-  .tl::before{left:9px;right:auto;top:6px;bottom:6px;width:2px;height:auto}
-  .tl li::before{top:4px;left:-38px}
-}
-.met-fotos{display:grid;grid-template-columns:1.4fr 1fr;gap:16px;margin-top:64px}
-.met-fotos figure{border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:16/11;background:var(--bg2)}
-.met-fotos img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
-.met-fotos figure:hover img{transform:scale(1.04)}
-.met-fotos figcaption{position:absolute;left:14px;bottom:14px;background:var(--bg);padding:7px 14px;border-radius:999px;font-weight:600;font-size:.92rem}
-@media(max-width:700px){.met-fotos{grid-template-columns:1fr;margin-top:44px}}
-
-/* dupla */
-.dupla{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.prof{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:grid;grid-template-rows:auto 1fr}
-.prof svg.arte{display:block;width:100%;height:auto;aspect-ratio:16/7}
-.prof .bio{padding:28px 30px 30px}
-.prof .papel{font-size:.95rem;font-weight:600;color:var(--or-d)}
-.prof h3{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin:2px 0 4px}
-.prof .reg{font-size:.92rem;color:var(--mut)}
-.prof p{margin-top:16px;color:#3c352d}
-.prof .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
-.prof .tags span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.9rem;font-weight:600;background:var(--bg)}
-@media(max-width:860px){.dupla{grid-template-columns:1fr}}
-@media(max-width:480px){.prof .bio{padding:22px 20px 24px}}
-
-/* agenda */
-.agenda{background:var(--bg2)}
-.ag-box{display:grid;grid-template-columns:1fr 370px;gap:24px;align-items:start}
-.ag-box>*,.step{min-width:0}
-.ag-steps{display:grid;gap:14px;min-width:0}
-.step{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
-.step:focus{outline:3px solid var(--or);outline-offset:2px}
-.step-h{display:flex;align-items:baseline;gap:12px;margin-bottom:16px;flex-wrap:wrap}
-.step-h .sn{font-family:var(--mono);color:var(--or-d);font-size:1rem}
-.step-h h3{font-size:1.2rem;font-weight:800;letter-spacing:-.02em}
-.step-h .hint{margin-left:auto;color:var(--mut);font-size:.88rem}
-.opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt{border:1.5px solid var(--line);background:var(--bg);border-radius:12px;padding:11px 15px;font-weight:600;font-size:.97rem;text-align:left;transition:border-color .15s,background .15s,transform .1s,color .15s}
-.opt:hover:not(:disabled){border-color:var(--ink)}
-.opt:active:not(:disabled){transform:scale(.97)}
-.opt small{display:block;font-weight:500;font-size:.85rem;color:var(--mut)}
-.opt[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.opt[aria-pressed="true"] small{color:#d8cebf}
-.opt:disabled{cursor:not-allowed;color:#6f675d;background:transparent;border-style:dashed}
-.opt:disabled .x{text-decoration:line-through}
-.opts.serv-o .opt{flex:1 1 210px}
-.dias{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
-.dias .opt{flex:0 0 76px;text-align:center;padding:10px 4px;scroll-snap-align:start}
-.dias .opt b{display:block;font-size:1.5rem;font-weight:800;line-height:1.15}
-.dias .opt small{font-size:.85rem}
-@media(min-width:861px){.dias{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible}.dias .opt{flex:auto}.hint-dias{display:none}}
-.horas .opt{min-width:78px;text-align:center;font-family:var(--mono)}
-.chips .opt{border-radius:999px;padding:9px 16px}
-.lbl{display:block;margin-top:18px;font-weight:600;font-size:.95rem}
-.field{display:block;width:100%;margin-top:6px;background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit}
-.field:focus{border-color:var(--ink);outline:none}
-.call-note{margin-bottom:14px;background:var(--or-l);color:#5a2507;border-radius:10px;padding:10px 14px;font-size:.97rem}
-.resumo{position:sticky;top:84px;background:var(--ink);color:var(--bg);border-radius:var(--r);padding:26px}
-.resumo h3{font-size:1.5rem;font-weight:800;letter-spacing:-.03em;margin-bottom:14px}
-.resumo dl{display:grid;margin-bottom:18px}
-.resumo dl div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid #3d362e;font-size:.97rem}
-.resumo dt{color:#c7bcac}
-.resumo dd{font-weight:700;text-align:right}
-.resumo dd.vazio{color:#a99e8e;font-weight:500}
-.resumo .btn{width:100%}
-.resumo .btn[aria-disabled="true"]{background:#4a423a;color:#d6ccbd;box-shadow:none;transform:none}
-.falta{font-size:1rem;color:#ffd9c2;margin-bottom:12px}
-.resumo .note{font-size:1rem;color:#c7bcac;margin-top:12px;text-align:center}
-@media(max-width:980px){.ag-box{grid-template-columns:1fr}.resumo{position:static}}
-@media(max-width:480px){.step{padding:20px 18px}}
-
-/* faq */
-.faq-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:56px}
-details{border-bottom:1px solid var(--line)}
-details:first-child{border-top:2px solid var(--ink)}
-summary{list-style:none;cursor:pointer;padding:22px 44px 22px 0;font-weight:700;font-size:1.12rem;position:relative}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:6px;top:50%;transform:translateY(-50%);font-size:1.6rem;font-weight:400;color:var(--or-d);transition:transform .25s}
-details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
-details p{padding:0 0 22px;color:var(--mut);max-width:640px}
-@media(max-width:860px){.faq-grid{grid-template-columns:1fr;gap:20px}}
-
-footer{background:var(--ink);color:#d9cfc0;padding:72px 0 110px;font-size:1rem}
-.f-big{font-weight:900;font-size:clamp(3rem,11vw,8.5rem);letter-spacing:-.06em;line-height:.85;color:var(--bg);margin-bottom:48px}
-.f-big span{color:#ff8a4c}
-.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
-footer h4{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:#ffb48a;margin-bottom:12px;font-weight:700}
-footer ul{list-style:none;display:grid;gap:6px}
-footer a{text-underline-offset:3px;text-decoration-color:#6d645a}
-footer a:hover{color:#fff}
-.f-bottom{border-top:1px solid #3a332c;margin-top:48px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.9rem;color:#c2b8a9}
-@media(max-width:860px){.f-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:480px){.f-grid{grid-template-columns:1fr}}
-
-.fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:50;display:none;box-shadow:0 14px 34px -10px rgba(27,24,20,.6);transition:opacity .25s,transform .25s}
-.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
-@media(max-width:860px){.fab{display:flex}}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.hero{padding:56px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.6rem);line-height:.98;margin:0 0 20px}
+.lead{font-size:clamp(1.08rem,1.5vw,1.25rem);color:var(--ink2);max-width:44ch}
+.bul{list-style:none;margin:26px 0 30px;display:grid;gap:12px;max-width:52ch}
+.bul li{display:grid;grid-template-columns:22px 1fr;gap:10px;align-items:start}
+.bul svg{color:var(--accent);margin-top:3px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.note{font-size:.95rem;color:var(--muted);margin-top:16px}
+.demo-col{position:sticky;top:84px}
+.tag-modelo{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 14px;max-width:360px;background:#ffd84d;color:#111;font-weight:700;border-radius:12px;padding:10px 14px;font-size:.95rem;text-align:center}
+.tag-modelo b{background:#111;color:#ffd84d;letter-spacing:.08em;padding:2px 8px;border-radius:4px}
+.phone{width:min(100%,360px);margin:0 auto;background:#111;border-radius:42px;padding:12px;box-shadow:0 40px 70px -40px rgba(0,0,0,.6)}
+.screen{position:relative;width:100%;aspect-ratio:390/760;border-radius:30px;overflow:hidden;background:#222}
+.screen iframe{position:absolute;left:0;top:0;width:390px;height:760px;border:0;transform-origin:0 0}
+.picker{margin:18px auto 0;max-width:360px}
+.picker .lbl{font-size:.9rem;font-weight:700;color:var(--ink2);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:9px 14px;font:600 .95rem "Schibsted Grotesk",sans-serif;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.full{display:inline-block;margin-top:12px;font-weight:600;font-size:.95rem}
+.styles{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.style{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:border-color .2s, box-shadow .2s}
+.style:hover{border-color:#bfb299;box-shadow:0 20px 40px -28px rgba(0,0,0,.4)}
+.style .shot{aspect-ratio:390/560;overflow:hidden;background:var(--paper2);position:relative}
+.style .shot img{width:100%;height:auto}
+.style .shot span{position:absolute;left:10px;top:10px;background:#ffd84d;color:#111;font-weight:800;font-size:.8rem;letter-spacing:.08em;padding:3px 8px;border-radius:4px}
+.style .body{padding:18px 20px 22px}
+.style h3{font-size:1.15rem;margin-bottom:4px}
+.style p{color:var(--ink2);font-size:1rem}
+.style .go{display:block;margin-top:10px;font-weight:700}
+.mgroup{margin-top:46px}
+.mgroup h3.serif{font-size:2rem;margin-bottom:6px}
+.change{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;margin-top:30px;border-top:1px solid var(--line)}
+.change>div{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:210px 1fr;gap:16px}
+.change dt{font-weight:700}.change dd{color:var(--ink2)}
+.price{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;margin-top:30px}
+.pcard{border-radius:var(--r);padding:32px;background:var(--card);border:1px solid var(--line)}
+.pcard.hi{background:var(--accent);color:#fff;border-color:var(--accent)}
+.pcard .lbl{font-size:.88rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.pcard .val{font-family:"Instrument Serif",serif;font-size:clamp(3rem,6vw,4.4rem);line-height:1;margin:12px 0 8px}
+.pcard ul{list-style:none;display:grid;gap:9px;margin:16px 0 24px}
+.pcard li{display:grid;grid-template-columns:22px 1fr;gap:8px}
+.pcard li svg{margin-top:3px}
+.pcard.hi .btn-wa{background:#fff;color:var(--ink)}
+.pcard h3{font-family:"Instrument Serif",serif;font-weight:400;font-size:2rem;margin:10px 0}
+.pcard p{color:var(--ink2)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);margin-top:30px}
+.step{padding:22px 26px 6px 0}.step+.step{padding-left:26px;border-left:1px solid var(--line)}
+.step .n{font-weight:700;font-size:.92rem;color:var(--accent);display:block;margin-bottom:8px}
+.step h3{font-size:1.2rem;margin-bottom:6px}.step p{color:var(--ink2)}
+.sig{background:var(--paper2);border-radius:var(--r);padding:30px;margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.sig img{width:56px;height:56px;border-radius:50%}
+.sig h3{font-size:1.2rem;margin-bottom:4px}.sig p{color:var(--ink2)}
+.final{text-align:center;padding:90px 0 100px}
+.final h2{font-size:clamp(2.3rem,5.5vw,4.2rem);line-height:1;max-width:18ch;margin:0 auto 16px}
+.final p{color:var(--ink2);max-width:46ch;margin:0 auto 28px}
+@media (max-width:980px){.hero-grid{grid-template-columns:1fr;gap:40px}.demo-col{position:static}.styles{grid-template-columns:repeat(3,1fr);gap:12px}.change{grid-template-columns:1fr}.price{grid-template-columns:1fr}}
+@media (max-width:680px){.hero{padding:36px 0 50px}.styles{grid-template-columns:1fr 1fr}.styles .style:nth-child(3){grid-column:1/-1}.change>div{grid-template-columns:1fr;gap:4px}.steps{grid-template-columns:1fr}.step,.step+.step{padding:18px 0 10px;border-left:0;border-bottom:1px solid var(--line)}.sig{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<div class="demo" role="note">Site de exemplo · personalizamos com a sua marca · <a class="vt-quero" href="https://wa.me/5511987905699?text=Oi%21%20Vi%20o%20modelo%20de%20personal/nutri%20na%20vitrine%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Quero um site assim</a> · <a href="../">Ver outros modelos</a></div>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="logo" href="#topo" aria-label="Vértice Treino e Nutrição — início">
-      <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 6h7l5 13 5-13h7L18 26h-6z" fill="#1b1814"/><circle cx="15" cy="5" r="3" fill="#b8430f"/></svg>
-      <b>vértice<span>.</span></b>
-    </a>
-    <nav aria-label="Seções"><ul>
-      <li><a href="#servicos">Serviços</a></li>
-      <li><a href="#metodo">Como funciona</a></li>
-      <li><a href="#dupla">Quem atende</a></li>
-      <li><a href="#faq">Dúvidas</a></li>
-    </ul></nav>
-    <a class="btn btn-or" href="#agendar">Agendar</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../" aria-label="MC Studio, início"><img src="../img/logo-mc-96.png" alt="" width="34" height="34"><span>MC Studio <small>· sites e cardápios</small></span></a>
+  <a class="btn btn-wa btn-sm" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Falar no WhatsApp</span></a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div>
+    <div class="kicker">Site para personal trainers e nutricionistas</div>
+    <h1 class="serif">Avaliação marcada pelo WhatsApp, com o objetivo do aluno já na mensagem.</h1>
+    <p class="lead">Pacotes, preços e o seu método numa página profissional. O aluno escolhe presencial ou online, o dia e o horário, e você recebe tudo escrito.</p>
+    <ul class="bul"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Pacotes com preço e o que inclui, sem mandar PDF por direct.</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Presencial ou online: o aluno marca a avaliação ou a chamada de alinhamento.</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Página profissional com o seu registro (CREF ou CRN) para o link da bio.</span></li></ul>
+    <div class="ctas">
+      <a class="btn btn-wa" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Quero um assim, com a minha marca</a>
+      <a class="btn btn-ghost" href="#estilos">Ver os 3 estilos</a>
+    </div>
+    <p class="note">A partir de R$290 · no ar em até 5 dias úteis · feito com ajuda de IA e revisado por uma pessoa.</p>
+    
   </div>
-</header>
-
-<main id="topo">
-<section class="hero" aria-labelledby="h1">
-  <div class="wrap hero-grid">
-    <p class="tag"><i aria-hidden="true"></i>Personal + nutricionista · Vila Mariana</p>
-    <h1 id="h1">Treino e prato <i>no mesmo</i> plano.</h1>
-    <figure class="hero-foto">
-      <img src="https://images.unsplash.com/photo-1758875569256-f37c438cac65?auto=format&fit=crop&w=1100&q=70" alt="Aluna fazendo levantamento com barra enquanto o personal trainer acompanha a postura" width="1100" height="1375" fetchpriority="high">
-      <figcaption class="tag-foto">Sessões de 50 minutos</figcaption>
-    </figure>
-    <div class="txt">
-      <p class="lead">Um personal trainer e uma nutricionista olhando para você ao mesmo tempo. Treino no seu condomínio, no estúdio ou online — e uma alimentação que cabe na sua rotina de verdade.</p>
-      <div class="ctas">
-        <a class="btn btn-or" href="#agendar">Agendar avaliação <span class="arr" aria-hidden="true">→</span></a>
-        <a class="btn btn-line" href="#servicos">Ver valores</a>
-      </div>
-      <div class="facts">
-        <div><b>Presencial ou online</b>você escolhe o formato</div>
-        <div><b>Sem fidelidade</b>pacotes mensais</div>
-      </div>
-    </div>
+  <div class="demo-col">
+    <div class="tag-modelo"><b>MODELO</b> Toque e role: é assim que o seu cliente vê.</div>
+    <div class="phone"><div class="screen" id="screen"><iframe id="frame" src="modelo-1/index.html" title="Modelo de site para personal trainers e nutricionistas" loading="eager"></iframe></div></div>
+    <div class="picker"><div class="lbl">Estilo do modelo</div><div class="chips" role="group" aria-label="Escolher estilo"><button type="button" class="chip" data-src="modelo-1/index.html" aria-pressed="true">Energia</button><button type="button" class="chip" data-src="modelo-1/index.html?estilo=esportivo" aria-pressed="false">Esportivo</button><button type="button" class="chip" data-src="modelo-1/index.html?estilo=bemestar" aria-pressed="false">Bem-estar</button></div>
+    <a class="full" id="full" href="modelo-1/index.html">Abrir em tela cheia →</a></div>
   </div>
-</section>
+</div></section>
 
-<section id="quem" style="padding-top:24px" aria-labelledby="h-quem">
-  <div class="wrap">
-    <div class="head rv">
-      <div><span class="kick">Para quem é</span><h2 id="h-quem">Para quem quer constância, não milagre.</h2></div>
-      <p>O ponto de partida é sempre uma conversa e uma avaliação. A partir daí, o plano se ajusta ao seu momento.</p>
-    </div>
-    <ul class="quem-list rv">
-      <li><b>Rotina corrida</b><span>Sessões onde você estiver: academia do prédio, estúdio parceiro ou sala de casa.</span></li>
-      <li><b>Recomeço</b><span>Ficou parado um tempo? A gente retoma com cargas progressivas.</span></li>
-      <li><b>Quem já treina</b><span>Periodização, técnica e alimentação para sair do platô.</span></li>
-      <li><b>Gestantes</b><span>Treino adaptado a cada fase, com liberação do seu obstetra.</span></li>
-      <li><b>Dor nas costas</b><span>Força e mobilidade, alinhadas com seu médico ou fisioterapeuta.</span></li>
-      <li><b>60+</b><span>Força, equilíbrio e autonomia, num ritmo seguro e sem pressa.</span></li>
-    </ul>
+<section id="estilos" style="padding-top:20px"><div class="wrap">
+  <h2 class="serif">O mesmo site, com a cara de cada casa.</h2>
+  <p class="sub">Os estilos abaixo usam o mesmo modelo, só com outras cores, letras e acabamento. O seu fica com a sua marca, as suas fotos e os seus preços.</p>
+  <div class="styles"><a class="style" href="modelo-1/index.html" data-src="modelo-1/index.html">
+        <div class="shot"><img src="../img/personal-0-base.jpg" alt="Modelo Personal + nutri, estilo Energia, no celular" loading="lazy" width="390" height="760"><span>MODELO</span></div>
+        <div class="body"><h3>Energia</h3><p>Creme e laranja-queimado.</p><span class="go">Abrir este estilo →</span></div></a><a class="style" href="modelo-1/index.html?estilo=esportivo" data-src="modelo-1/index.html?estilo=esportivo">
+        <div class="shot"><img src="../img/personal-0-esportivo.jpg" alt="Modelo Personal + nutri, estilo Esportivo, no celular" loading="lazy" width="390" height="760"><span>MODELO</span></div>
+        <div class="body"><h3>Esportivo</h3><p>Cinza-gelo e azul-cobalto.</p><span class="go">Abrir este estilo →</span></div></a><a class="style" href="modelo-1/index.html?estilo=bemestar" data-src="modelo-1/index.html?estilo=bemestar">
+        <div class="shot"><img src="../img/personal-0-bemestar.jpg" alt="Modelo Personal + nutri, estilo Bem-estar, no celular" loading="lazy" width="390" height="760"><span>MODELO</span></div>
+        <div class="body"><h3>Bem-estar</h3><p>Verde-oliva e tons de folha.</p><span class="go">Abrir este estilo →</span></div></a></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 class="serif">O que dá para mudar</h2>
+  <p class="sub">Tudo o que o seu cliente vê. Você manda as informações pelo WhatsApp e a gente monta.</p>
+  <dl class="change"><div><dt>Pacotes e preços</dt><dd>Avaliação, treino presencial, consultoria online, plano alimentar.</dd></div><div><dt>Método</dt><dd>Os passos do seu acompanhamento, com as suas palavras.</dd></div><div><dt>Agenda</dt><dd>Dias e horários de atendimento, locais e chamadas online.</dd></div><div><dt>Cores, fontes e logo</dt><dd>Do seu jeito, como nos três estilos acima.</dd></div><div><dt>Sobre você</dt><dd>Foto, formação e registro profissional.</dd></div><div><dt>Instagram, Maps e domínio</dt><dd>Link na bio, local de atendimento e, se quiser, seu endereço .com.br.</dd></div></dl>
+</div></section>
+
+<section style="padding-top:10px"><div class="wrap">
+  <h2 class="serif">Preço</h2>
+  <div class="price">
+    <div class="pcard hi"><div class="lbl">Site ou cardápio digital</div><div class="val">a partir de R$290</div>
+      <ul><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Página com a sua marca, feita para celular</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Agenda, pedido ou encomenda com mensagem pronta no seu WhatsApp</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No ar em até 5 dias úteis depois que você manda fotos e preços</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>2 rodadas de ajustes antes de publicar</span></li></ul>
+      <a class="btn btn-wa" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero o meu</a></div>
+    <div class="pcard"><div class="lbl">Outros serviços</div><h3>Sob consulta</h3>
+      <p>Domínio próprio configurado, manutenção mensal (trocar preço, foto ou horário quando precisar), relatório mensal de visitas (contador instalado na entrega), material impresso. O valor vai por escrito antes de começar.</p></div>
   </div>
-</section>
+</div></section>
 
-<div class="banda" role="img" aria-label="Personal trainer e aluna treinando com kettlebell lado a lado">
-  <img src="https://images.unsplash.com/photo-1758875570600-8daf8d2f05f3?auto=format&fit=crop&w=1800&q=70" alt="" loading="lazy" width="1800" height="1013">
-  <div class="wrap"><p>O treino vai até você. <i>No prédio, no estúdio ou na sala de casa</i> — com o equipamento por nossa conta.</p></div>
-</div>
-
-<section id="servicos" aria-labelledby="h-serv">
-  <div class="wrap">
-    <div class="head rv">
-      <div><span class="kick">Serviços e valores</span><h2 id="h-serv">Escolha por onde começar.</h2></div>
-      <p>Valores de referência. Pacotes mensais sem fidelidade: você renova quando fizer sentido.</p>
-    </div>
-    <div class="precos">
-      <article class="serv rv">
-        <div><h3>Avaliação física</h3><span class="dur mono">60–75 min</span></div>
-        <ul><li>Anamnese e histórico</li><li>Composição corporal</li><li>Testes de mobilidade e força</li><li>Metas por escrito</li></ul>
-        <p class="preco mono">R$ 180</p>
-        <a class="btn btn-ink" href="#agendar" data-serv="avaliacao">Agendar</a>
-      </article>
-      <article class="serv rv">
-        <div><h3>Treino presencial</h3><span class="dur mono">50 min · 2x por semana</span></div>
-        <ul><li>8 sessões no mês</li><li>No condomínio ou no estúdio</li><li>Equipamento incluso</li><li>Reavaliação a cada 8 semanas</li></ul>
-        <p class="preco mono">R$ 960<small>por mês · 3x: R$ 1.320</small></p>
-        <a class="btn btn-ink" href="#agendar" data-serv="presencial">Quero treinar</a>
-      </article>
-      <article class="serv rv">
-        <div><h3>Consultoria online</h3><span class="dur mono">ciclos de 4 semanas</span></div>
-        <ul><li>Treino no app, com vídeos</li><li>Correção de execução por vídeo</li><li>Dúvidas pelo WhatsApp</li><li>Começa com chamada de 20 min</li></ul>
-        <p class="preco mono">R$ 249<small>por mês</small></p>
-        <a class="btn btn-ink" href="#agendar" data-serv="online">Começar</a>
-      </article>
-      <article class="serv rv">
-        <div><h3>Plano alimentar</h3><span class="dur mono">60 min + retorno</span></div>
-        <ul><li>Consulta presencial ou online</li><li>Plano com substituições</li><li>Lista de compras e marmitas</li><li>Retorno em 30 dias</li></ul>
-        <p class="preco mono">R$ 350</p>
-        <a class="btn btn-ink" href="#agendar" data-serv="nutri">Agendar</a>
-      </article>
-      <article class="serv combo rv">
-        <div><span class="selo">Mais completo</span><h3>Treino + nutrição</h3><span class="dur mono">mensal</span></div>
-        <ul><li>Treino presencial 2x por semana</li><li>Plano alimentar com ajustes mensais</li><li>Avaliação inclusa no 1º mês</li><li>Check-in semanal</li></ul>
-        <p class="preco mono">R$ 1.290<small>por mês</small></p>
-        <a class="btn" href="#agendar" data-serv="combo">Quero o pacote <span class="arr" aria-hidden="true">→</span></a>
-      </article>
-    </div>
+<section style="padding-top:10px"><div class="wrap">
+  <h2 class="serif">Como funciona</h2>
+  <div class="steps">
+    <div class="step"><span class="n">Passo 1 · hoje</span><h3>Escolha o estilo</h3><p>Mande no WhatsApp qual estilo gostou, o nome da casa e o Instagram.</p></div>
+    <div class="step"><span class="n">Passo 2 · quando puder</span><h3>Mande fotos e preços</h3><p>Fotos, serviços ou cardápio, horários e endereço. Pode ser foto da tabela de papel.</p></div>
+    <div class="step"><span class="n">Passo 3 · até 5 dias úteis</span><h3>Aprove e entre no ar</h3><p>Você revisa o link, pede até 2 rodadas de ajustes e o site vai ao ar.</p></div>
   </div>
-</section>
+  <div class="sig"><img src="../img/logo-mc-96.png" alt="" width="56" height="56"><div><h3>Feito por Miguel, de São Paulo</h3><p>Quem responde no WhatsApp é quem faz o seu site, sem atendente nem robô no meio. Uso inteligência artificial para acelerar o rascunho, e reviso à mão cada texto, preço, horário e link. Nada de foto gerada por IA no lugar das suas.</p></div></div>
+</div></section>
 
-<section id="metodo" style="padding-top:24px" aria-labelledby="h-met">
-  <div class="wrap">
-    <div class="head rv">
-      <div><h2 id="h-met">Como funciona, <i>do primeiro oi ao ajuste fino.</i></h2></div>
-      <p>O roteiro é o mesmo para todo mundo; o conteúdo muda de pessoa para pessoa.</p>
-    </div>
-    <ol class="tl rv">
-      <li><span class="q mono">semana 1 · 15 min</span><h3>Conversa</h3><p>Rotina, histórico, gostos à mesa e o que você espera. Por vídeo ou telefone.</p></li>
-      <li><span class="q mono">semana 1 · 60–75 min</span><h3>Avaliação</h3><p>Medidas, mobilidade e força. Números para comparar, não para cobrar.</p></li>
-      <li><span class="q mono">até 5 dias depois</span><h3>Plano duplo</h3><p>Treino e alimentação montados juntos, pelos dois profissionais.</p></li>
-      <li><span class="q mono">toda semana</span><h3>Ajuste fino</h3><p>Check-in semanal e reavaliação a cada 8 semanas. O plano anda com você.</p></li>
-    </ol>
-    <div class="met-fotos">
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1758875569414-120ebc62ada3?auto=format&fit=crop&w=1000&q=70" alt="Personal trainer anotando o plano de treino ao lado da aluna" loading="lazy" width="1000" height="688"><figcaption>Plano combinado com você</figcaption></figure>
-      <figure class="rv"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=800&q=70" alt="Tigela colorida com folhas, tomate, grão-de-bico, abacate e batata-doce" loading="lazy" width="800" height="550"><figcaption>Comida de verdade</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section id="dupla" style="padding-top:24px" aria-labelledby="h-dupla">
-  <div class="wrap">
-    <div class="head rv">
-      <div><span class="kick">Quem atende</span><h2 id="h-dupla">Dois olhares, um plano só.</h2></div>
-      <p>Treino e alimentação discutidos juntos, toda semana, sobre o mesmo aluno.</p>
-    </div>
-    <div class="dupla">
-      <article class="prof rv">
-        <svg class="arte" viewBox="0 0 640 280" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="640" height="280" fill="#1b1814"/><circle cx="470" cy="300" r="210" fill="#b8430f"/><circle cx="470" cy="300" r="140" fill="#1b1814"/><circle cx="470" cy="300" r="70" fill="#f4eee4"/><path d="M40 220h180M40 190h120M40 160h60" stroke="#f4eee4" stroke-width="10" stroke-linecap="round"/></svg>
-        <div class="bio">
-          <span class="papel">Personal trainer</span>
-          <h3>Rafael Lemos</h3>
-          <span class="reg">CREF 000000-G/SP</span>
-          <p>Formado em Educação Física, com especialização em treinamento de força. Atende em condomínios da zona sul desde 2014 e gosta de treino simples, bem executado e progressivo — do aluno de 25 ao de 75 anos.</p>
-          <div class="tags"><span>Força</span><span>Mobilidade</span><span>Coluna</span><span>60+</span></div>
-        </div>
-      </article>
-      <article class="prof rv">
-        <svg class="arte" viewBox="0 0 640 280" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="640" height="280" fill="#ebe2d3"/><path d="M0 280C120 150 230 120 330 170s210 40 310-60v170z" fill="#b8430f"/><path d="M0 280c140-80 260-90 380-40s190 10 260-40v80z" fill="#1b1814"/><circle cx="150" cy="95" r="44" fill="none" stroke="#1b1814" stroke-width="10"/><circle cx="150" cy="95" r="12" fill="#b8430f"/></svg>
-        <div class="bio">
-          <span class="papel">Nutricionista</span>
-          <h3>Beatriz Toledo</h3>
-          <span class="reg">CRN-3 00000</span>
-          <p>Nutricionista com pós em nutrição esportiva e formação em nutrição comportamental. Monta planos com comida de mercado comum, pensando na marmita, no almoço fora e no fim de semana — sem lista de proibidos.</p>
-          <div class="tags"><span>Esportiva</span><span>Gestantes</span><span>Comportamental</span></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section id="agendar" class="agenda" aria-labelledby="h-ag">
-  <div class="wrap">
-    <div class="head rv">
-      <div><span class="kick">Agendamento</span><h2 id="h-ag">Escolha o serviço, o dia e a hora.</h2></div>
-      <p>Escolha as opções e a mensagem chega pronta no nosso WhatsApp. A confirmação é feita por lá.</p>
-    </div>
-    <div class="ag-box">
-      <div class="ag-steps">
-        <div class="step" id="st-serv" tabindex="-1" role="group" aria-labelledby="s1">
-          <div class="step-h"><span class="sn">1/5</span><h3 id="s1">Serviço</h3></div>
-          <div class="opts serv-o" id="o-serv"></div>
-        </div>
-        <div class="step" id="st-mod" tabindex="-1" role="group" aria-labelledby="s2">
-          <div class="step-h"><span class="sn">2/5</span><h3 id="s2">Modalidade</h3><span class="hint" id="mod-hint"></span></div>
-          <div class="opts" id="o-mod"></div>
-        </div>
-        <div class="step" id="st-dia" tabindex="-1" role="group" aria-labelledby="s3">
-          <div class="step-h"><span class="sn">3/5</span><h3 id="s3">Dia</h3><span class="hint hint-dias">deslize para ver mais →</span></div>
-          <p class="call-note" id="call-note" hidden>Na consultoria online, o primeiro passo é uma <strong>chamada de alinhamento de 20 minutos</strong> por vídeo. Escolha quando prefere conversar.</p>
-          <div class="opts dias" id="o-dia"></div>
-        </div>
-        <div class="step" id="st-hora" tabindex="-1" role="group" aria-labelledby="s4">
-          <div class="step-h"><span class="sn">4/5</span><h3 id="s4">Horário</h3><span class="hint">riscado = ocupado</span></div>
-          <div class="opts horas" id="o-hora"><p style="color:var(--mut)">Escolha um dia primeiro.</p></div>
-        </div>
-        <div class="step" role="group" aria-labelledby="s5">
-          <div class="step-h"><span class="sn">5/5</span><h3 id="s5">Objetivo</h3><span class="hint">pode marcar mais de um</span></div>
-          <div class="opts chips" id="o-obj"></div>
-          <label for="nome" class="lbl">Seu nome (opcional)</label>
-          <input id="nome" class="field" type="text" autocomplete="given-name" placeholder="Como podemos te chamar?">
-        </div>
-      </div>
-      <aside class="resumo" aria-live="polite">
-        <h3>Seu pedido</h3>
-        <dl>
-          <div><dt>Serviço</dt><dd id="r-serv" class="vazio">—</dd></div>
-          <div><dt>Modalidade</dt><dd id="r-mod" class="vazio">—</dd></div>
-          <div><dt id="r-dia-l">Dia</dt><dd id="r-dia" class="vazio">—</dd></div>
-          <div><dt>Objetivo</dt><dd id="r-obj" class="vazio">—</dd></div>
-          <div><dt>Valor</dt><dd id="r-preco" class="vazio">—</dd></div>
-        </dl>
-        <p class="falta" id="falta">Falta escolher: serviço, modalidade, dia e horário.</p>
-        <a class="btn btn-or" id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pelo WhatsApp <span class="arr" aria-hidden="true">→</span></a>
-        <p class="note">Sem pagamento agora. Confirmamos o horário pelo WhatsApp.</p>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<section id="faq" aria-labelledby="h-faq">
-  <div class="wrap faq-grid">
-    <div class="rv"><h2 id="h-faq">Perguntas frequentes.</h2></div>
-    <div class="rv">
-      <details><summary>Vocês atendem no meu condomínio?</summary><p>Atendemos condomínios e estúdios parceiros na Vila Mariana, Moema, Paraíso, Saúde e arredores, levando o equipamento portátil necessário. Para outros bairros, consulte pelo WhatsApp.</p></details>
-      <details><summary>Preciso fazer a avaliação antes de começar?</summary><p>Sim. É ela que define cargas, exercícios e o ponto de partida do plano alimentar. No pacote treino + nutrição, ela já vem inclusa no primeiro mês.</p></details>
-      <details><summary>Como funciona a consultoria online?</summary><p>Começa com uma chamada de alinhamento de 20 minutos. Depois você recebe o treino no app, com vídeos de cada exercício, e envia vídeos da execução para correção.</p></details>
-      <details><summary>Atendem gestantes e pessoas com dor nas costas?</summary><p>Sim, com liberação médica. Trabalhamos junto com o obstetra, fisioterapeuta ou médico que já acompanha você — não substituímos esse acompanhamento.</p></details>
-      <details><summary>E se eu precisar remarcar uma sessão?</summary><p>Remarcações com até 12 horas de antecedência não têm custo. Basta avisar pelo WhatsApp.</p></details>
-      <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de crédito ou débito. Pacotes mensais são pagos no início de cada ciclo.</p></details>
-    </div>
-  </div>
-</section>
+<section class="final"><div class="wrap">
+  <h2 class="serif">Quer um desses com a cara da sua casa?</h2>
+  <p>Manda uma mensagem. Respondo com as perguntas que faltam e o prazo por escrito. Sem compromisso.</p>
+  <a class="btn btn-wa" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar no WhatsApp</a>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <div class="f-big">vértice<span>.</span></div>
-    <div class="f-grid">
-      <div>
-        <h4>Onde</h4>
-        <p>Estúdio parceiro: Rua Tenente Aurélio Mota, 310 — Vila Mariana, São Paulo/SP. Atendimento também em condomínios da região.</p>
-        <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Vila+Mariana+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar →</a></p>
-      </div>
-      <div>
-        <h4>Horários</h4>
-        <ul><li>Seg a sex · 6h às 21h</li><li>Sábado · 7h às 12h</li><li>Domingos e feriados · fechado</li></ul>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li><a id="wa-footer" href="https://wa.me/?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20V%C3%A9rtice%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="#agendar">Agendar horário</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Registros</h4>
-        <ul><li>CREF 000000-G/SP</li><li>CRN-3 00000</li></ul>
-      </div>
-    </div>
-    <div class="f-bottom">
-      <span>© <span id="ano"></span> Vértice. Marca, profissionais e registros fictícios, criados para demonstração.</span>
-      <span>Fotos: <a href="https://unsplash.com/@silverkblack" target="_blank" rel="noopener">Vitaly Gariev</a> e <a href="https://unsplash.com/@annapelzer" target="_blank" rel="noopener">Anna Pelzer</a> / <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></span>
-    </div>
-  </div>
-</footer>
-
-<a class="btn btn-or fab hide" id="fab" href="#agendar">Agendar pelo WhatsApp <span class="arr" aria-hidden="true">→</span></a>
-
+<footer><div class="wrap"><span>MC Studio · sites e cardápios · Feito por Miguel, de São Paulo</span><span>Os negócios dos modelos são fictícios. <a href="../">Ver outros segmentos</a></span></div></footer>
+<div class="float"><a class="btn btn-wa" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Quero um assim</a></div>
 <script>
-const WHATSAPP = ''; // personalizar: 55 + DDD + número
-
-const SERVICOS = [
-  {id:'avaliacao', nome:'Avaliação física', desc:'R$ 180 · 60–75 min', preco:'R$ 180', mods:['presencial']},
-  {id:'presencial', nome:'Treino presencial', desc:'R$ 960/mês · 2x por semana', preco:'a partir de R$ 960/mês', mods:['presencial']},
-  {id:'online', nome:'Consultoria online', desc:'R$ 249/mês · começa com chamada', preco:'R$ 249/mês', mods:['online'], chamada:true},
-  {id:'nutri', nome:'Plano alimentar', desc:'R$ 350 · consulta + retorno', preco:'R$ 350', mods:['presencial','online']},
-  {id:'combo', nome:'Treino + nutrição', desc:'R$ 1.290/mês', preco:'R$ 1.290/mês', mods:['presencial','online']}
-];
-const MODS = {presencial:'Presencial', online:'Online (vídeo)'};
-const LOCAIS = ['No meu condomínio','No estúdio (Vila Mariana)'];
-const OBJ = ['Emagrecer','Ganhar massa','Condicionamento','Dor nas costas','Gestante','Saúde 60+','Performance'];
-const HORAS_SEMANA = ['06:00','07:00','08:00','09:00','12:00','17:00','18:00','19:00','20:00'];
-const HORAS_SAB = ['07:00','08:00','09:00','10:00','11:00'];
-const HORAS_CHAMADA = ['08:00','08:30','12:30','13:00','18:30','19:00','19:30','20:30'];
-const DSEM = ['dom','seg','ter','qua','qui','sex','sáb'];
-const DSEM_L = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
-const MESES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-
-/* feriados nacionais + São Paulo (inclui móveis, a partir da Páscoa) */
-function pascoa(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return new Date(y,mo-1,da,12);}
-function feriado(d){
-  const md = String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
-  if (['01-01','01-25','04-21','05-01','07-09','09-07','10-12','11-02','11-15','11-20','12-25'].includes(md)) return true;
-  const p = pascoa(d.getFullYear());
-  return [-48,-47,-2,60].some(o => { const x = new Date(p); x.setDate(x.getDate()+o); return x.toDateString() === d.toDateString(); });
-}
-const hFmt = h => { const [H, M] = h.split(':'); return parseInt(H,10) + 'h' + (M === '00' ? '' : M); };
-const dFmt = d => `${DSEM_L[d.getDay()]}, ${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`;
-const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
-
-const st = {serv:null, mod:null, local:null, dia:null, hora:null, obj:[]};
-const $ = s => document.querySelector(s);
-const servAtual = () => SERVICOS.find(s => s.id === st.serv);
-const ehChamada = () => !!(servAtual() && servAtual().chamada);
-
-function botao(html, pressed, onClick, disabled, label){
-  const b = document.createElement('button');
-  b.type = 'button'; b.className = 'opt'; b.innerHTML = html;
-  b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
-  if (label) b.setAttribute('aria-label', label);
-  if (disabled) b.disabled = true;
-  b.addEventListener('click', onClick);
-  return b;
-}
-function dias(){
-  const out = []; const d = new Date(); d.setHours(12,0,0,0);
-  while (out.length < 10){ d.setDate(d.getDate()+1); if (d.getDay() !== 0) out.push(new Date(d)); }
-  return out;
-}
-function ocupado(diaIso, hora){
-  let s = 7; for (const c of diaIso + hora) s = (s * 31 + c.charCodeAt(0)) >>> 0;
-  return s % 7 < 2;
-}
-function escolherServ(id){
-  const s = SERVICOS.find(x => x.id === id);
-  st.serv = id;
-  if (!s.mods.includes(st.mod)) { st.mod = s.mods.length === 1 ? s.mods[0] : null; st.local = null; }
-  st.hora = null; render();
-}
-
-function render(){
-  const sv = servAtual();
-  const os = $('#o-serv'); os.innerHTML = '';
-  SERVICOS.forEach(s => os.appendChild(botao(`${s.nome}<small>${s.desc}</small>`, st.serv === s.id, () => escolherServ(s.id))));
-
-  const om = $('#o-mod'); om.innerHTML = '';
-  $('#mod-hint').textContent = sv ? (sv.mods.length === 1 ? 'só ' + MODS[sv.mods[0]].toLowerCase() : '') : 'escolha o serviço';
-  Object.keys(MODS).forEach(m => {
-    const dis = sv ? !sv.mods.includes(m) : false;
-    om.appendChild(botao(`<span class="x">${MODS[m]}</span>`, st.mod === m, () => { st.mod = m; if (m !== 'presencial') st.local = null; render(); }, dis));
-  });
-  if (st.mod === 'presencial'){
-    const w = document.createElement('div'); w.className = 'opts'; w.style.cssText = 'margin-top:10px;width:100%';
-    LOCAIS.forEach(l => w.appendChild(botao(l, st.local === l, () => { st.local = l; render(); })));
-    om.appendChild(w);
-  }
-
-  const cham = ehChamada();
-  $('#call-note').hidden = !cham;
-  $('#s3').textContent = cham ? 'Dia da chamada (20 min)' : 'Dia';
-  $('#s4').textContent = cham ? 'Horário da chamada' : 'Horário';
-
-  const od = $('#o-dia'); od.innerHTML = '';
-  dias().forEach(d => {
-    const fer = feriado(d);
-    const b = botao(`<small>${DSEM[d.getDay()]}</small><b>${d.getDate()}</b><small>${fer ? 'feriado' : MESES[d.getMonth()]}</small>`, st.dia === iso(d),
-      () => { st.dia = iso(d); st.hora = null; render(); }, fer, dFmt(d) + (fer ? ' — feriado, fechado' : ''));
-    od.appendChild(b);
-  });
-
-  const oh = $('#o-hora');
-  if (st.dia){
-    oh.innerHTML = '';
-    const d = new Date(st.dia + 'T12:00:00');
-    const lista = cham ? HORAS_CHAMADA : (d.getDay() === 6 ? HORAS_SAB : HORAS_SEMANA);
-    if (st.hora && !lista.includes(st.hora)) st.hora = null;
-    lista.forEach(h => {
-      const oc = ocupado(st.dia, h);
-      oh.appendChild(botao(`<span class="x">${hFmt(h)}</span>`, st.hora === h, () => { st.hora = h; render(); }, oc, hFmt(h) + (oc ? ' (ocupado)' : '')));
-    });
-  }
-
-  const oo = $('#o-obj'); oo.innerHTML = '';
-  OBJ.forEach(o => oo.appendChild(botao(o, st.obj.includes(o), () => {
-    st.obj = st.obj.includes(o) ? st.obj.filter(x => x !== o) : [...st.obj, o]; render();
-  })));
-  resumo();
-}
-
-function setR(id, v){ const el = $(id); el.textContent = v || '—'; el.classList.toggle('vazio', !v); }
-
-function mensagem(){
-  const sv = servAtual();
-  const d = st.dia ? new Date(st.dia + 'T12:00:00') : null;
-  const nome = $('#nome').value.trim();
-  const quando = `${d ? dFmt(d) : '-'}, às ${st.hora ? hFmt(st.hora) : '-'}`;
-  let m = `Olá! ${nome ? 'Sou ' + nome + ' e v' : 'V'}im pelo site da Vértice. Quero agendar:\n`;
-  m += `• Serviço: ${sv ? sv.nome : '-'}\n`;
-  m += `• Modalidade: ${st.mod ? MODS[st.mod] + (st.local ? ' – ' + st.local.toLowerCase() : '') : '-'}\n`;
-  m += ehChamada() ? `• Chamada de alinhamento (20 min): ${quando}\n` : `• Dia: ${quando}\n`;
-  if (st.obj.length) m += `• Objetivo: ${st.obj.join(', ').toLowerCase()}\n`;
-  m += `Esse horário está disponível?`;
-  return m;
-}
-function faltando(){
-  const f = [];
-  if (!st.serv) f.push(['serviço', '#st-serv']);
-  if (!st.mod) f.push(['modalidade', '#st-mod']);
-  if (st.mod === 'presencial' && !st.local) f.push(['local', '#st-mod']);
-  if (!st.dia) f.push(['dia', '#st-dia']);
-  if (!st.hora) f.push(['horário', '#st-hora']);
-  return f;
-}
-function resumo(){
-  const sv = servAtual();
-  const d = st.dia ? new Date(st.dia + 'T12:00:00') : null;
-  setR('#r-serv', sv && sv.nome);
-  setR('#r-mod', st.mod && (MODS[st.mod] + (st.local ? ' · ' + st.local.replace(/^No (meu )?/, '') : '')));
-  $('#r-dia-l').textContent = ehChamada() ? 'Chamada' : 'Dia e hora';
-  setR('#r-dia', d && (dFmt(d) + (st.hora ? ', ' + hFmt(st.hora) : '')));
-  setR('#r-obj', st.obj.join(', '));
-  setR('#r-preco', sv && sv.preco);
-  const f = faltando();
-  const btn = $('#enviar');
-  btn.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensagem())}`;
-  $('#falta').hidden = !f.length;
-  $('#falta').textContent = 'Falta escolher: ' + f.map(x => x[0]).join(', ') + '.';
-  if (f.length) btn.setAttribute('aria-disabled', 'true'); else btn.removeAttribute('aria-disabled');
-}
-$('#enviar').addEventListener('click', e => {
-  const f = faltando();
-  if (f.length){
-    e.preventDefault();
-    const alvo = $(f[0][1]);
-    alvo.scrollIntoView({behavior:'smooth', block:'center'});
-    alvo.focus({preventScroll:true});
-  }
-});
-
-$('#nome').addEventListener('input', resumo);
-document.querySelectorAll('[data-serv]').forEach(a => a.addEventListener('click', () => escolherServ(a.dataset.serv)));
-$('#wa-footer').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá! Vim pelo site da Vértice e quero saber mais sobre os atendimentos.')}`;
-$('#ano').textContent = new Date().getFullYear();
-
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
-
-const fab = $('#fab'); const vis = {hero:true, ag:false, ft:false};
-const upd = () => fab.classList.toggle('hide', vis.hero || vis.ag || vis.ft);
-new IntersectionObserver(es => es.forEach(e => { vis.hero = e.isIntersecting; upd(); })).observe($('.hero'));
-new IntersectionObserver(es => es.forEach(e => { vis.ag = e.isIntersecting; upd(); })).observe($('#agendar'));
-new IntersectionObserver(es => es.forEach(e => { vis.ft = e.isIntersecting; upd(); })).observe($('footer'));
-
-render();
+(function(){
+  var sc=document.getElementById('screen'),fr=document.getElementById('frame'),full=document.getElementById('full');
+  function fit(){fr.style.transform='scale('+(sc.clientWidth/390)+')';fr.style.height=(sc.clientHeight*390/sc.clientWidth)+'px';}
+  fit();addEventListener('resize',fit);
+  function pick(src){fr.src=src;full.href=src;document.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.src===src);});}
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){pick(c.dataset.src);});});
+  document.querySelectorAll('.style').forEach(function(a){a.addEventListener('click',function(ev){if(matchMedia('(min-width:981px)').matches){ev.preventDefault();pick(a.dataset.src);scrollTo({top:0,behavior:'smooth'});}});});
+})();
 </script>
 </body>
 </html>

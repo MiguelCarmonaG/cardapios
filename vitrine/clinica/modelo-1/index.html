@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2317140f%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alvéa — Fisioterapia & Estética em Moema</title>
+<meta name="description" content="Clínica de fisioterapia e estética em Moema: fisioterapia ortopédica, RPG, pós-operatório, pilates clínico, drenagem linfática, limpeza de pele e mais. Nota fiscal para reembolso. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#12434a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..500;1,6..72,300..400&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fcfbf9; --stone:#f2eee8; --stone2:#e8e2d9;
+  --pet:#12434a; --pet2:#1d5a62; --pet-l:#e3ecec;
+  --nude:#ecd8cc; --nude-l:#f6ebe4; --rose:#8a4f3f;
+  --ink:#1b2526; --mut:#525d5e; --line:#e2dcd3;
+  --serif:"Newsreader",Georgia,serif;
+  --sans:"Figtree",system-ui,sans-serif;
+  --r:10px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:2.5px solid var(--rose);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.08}
+h2{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+.over{display:block;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--rose);margin-bottom:14px}
+.lead{color:var(--mut);font-size:1.1rem;max-width:560px}
+
+.demo{background:var(--stone);color:var(--ink);font-size:.85rem;text-align:center;padding:8px 14px;border-bottom:1px solid var(--line)}
+.demo a{font-weight:700;color:var(--pet);text-underline-offset:3px}
+
+header.nav{position:sticky;top:0;z-index:40;background:rgba(252,251,249,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .t{font-family:var(--serif);font-size:1.75rem;line-height:1;color:var(--pet);letter-spacing:-.02em}
+.logo .s{font-size:.85rem;color:var(--mut);border-left:1px solid var(--line);padding-left:10px;line-height:1.25}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:.95rem;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--mut)}
+.nav ul a:hover{color:var(--pet)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 24px;border-radius:var(--r);font-weight:600;font-size:1rem;text-decoration:none;transition:background .25s,transform .25s,box-shadow .25s,color .25s;white-space:nowrap}
+.btn-pet{background:var(--pet);color:#fff}
+.btn-pet:hover{background:var(--pet2);transform:translateY(-1px);box-shadow:0 12px 26px -14px rgba(18,67,74,.7)}
+.btn-ghost{color:var(--pet);border:1px solid #b9c9c9}
+.btn-ghost:hover{border-color:var(--pet);background:var(--pet-l)}
+.nav .btn{padding:10px 18px;font-size:.92rem}
+@media(max-width:900px){.nav ul{display:none}.logo .s{display:none}}
+
+/* hero */
+.hero{padding:56px 0 0}
+.hero-top{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:end;margin-bottom:40px}
+.hero h1{font-size:clamp(2.6rem,6vw,5.2rem);font-weight:300;line-height:1}
+.hero h1 em{font-style:italic;color:var(--pet2)}
+.hero .ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.hero-img{position:relative;border-radius:var(--r) var(--r) 0 0;overflow:hidden;aspect-ratio:21/8;background:var(--stone)}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.reemb-band{background:var(--pet);color:#fff;border-radius:0 0 var(--r) var(--r);display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;padding:22px 28px}
+.reemb-band .ic{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center}
+.reemb-band p{font-size:1.02rem;color:#dbe7e6}
+.reemb-band strong{color:#fff;font-size:1.1rem;display:block}
+.reemb-band a{color:#fff;font-weight:600;text-underline-offset:4px;white-space:nowrap}
+@media(max-width:900px){
+  .hero{padding-top:28px}
+  .hero-top{grid-template-columns:1fr;gap:16px;margin-bottom:24px}
+  .hero h1{font-size:clamp(2.4rem,10.5vw,3.2rem)}
+  .hero-img{aspect-ratio:4/3}
+  .hero .ctas .btn{padding:13px 15px;font-size:.97rem}
+  .reemb-band{grid-template-columns:auto 1fr;padding:18px 18px}
+  .reemb-band a{grid-column:1/-1}
+}
+
+section{padding:100px 0}
+@media(max-width:600px){section{padding:68px 0}}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}
+@media(max-width:800px){.head{grid-template-columns:1fr;gap:14px;margin-bottom:28px}}
+
+/* tratamentos — lista */
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.filtro{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.97rem;color:var(--ink);transition:all .2s}
+.filtro:hover{border-color:var(--pet)}
+.filtro span{color:var(--mut);font-weight:500;margin-left:4px}
+.filtro[aria-pressed="true"]{background:var(--pet);border-color:var(--pet);color:#fff}
+.filtro[aria-pressed="true"] span{color:#d6e5e4}
+@media(max-width:480px){.filtros{flex-wrap:nowrap;gap:6px}.filtro{padding:9px 13px;font-size:.92rem}}
+.lista{border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start;border-bottom:1px solid var(--line);padding:4px 0;animation:fade .4s ease both}
+.row[hidden]{display:none}
+@keyframes fade{from{opacity:0}}
+.row details summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 120px 190px 24px;gap:16px;align-items:baseline;padding:18px 0}
+.row details summary::-webkit-details-marker{display:none}
+.row .nm{font-family:var(--serif);font-size:1.5rem;line-height:1.15}
+.row .cat{display:block;font-family:var(--sans);font-size:.85rem;font-weight:600;color:var(--pet2);letter-spacing:.02em;margin-top:2px}
+.row[data-cat="estetica"] .cat{color:var(--rose)}
+.row .du,.row .pr{font-size:1rem;color:var(--mut)}
+.row .pr b{color:var(--ink);font-weight:600}
+.row .pr .sob{color:var(--rose);font-weight:600}
+.row .meta{display:contents}
+.row .chev{width:20px;height:20px;transition:transform .25s;align-self:center}
+.row details[open] .chev{transform:rotate(180deg)}
+.row .det{padding:0 0 20px;color:var(--mut);max-width:640px}
+.row .det strong{color:var(--ink)}
+.row .ag{margin-top:14px;padding:9px 16px;font-size:.95rem}
+@media(max-width:760px){
+  .row{grid-template-columns:1fr}
+  .row details summary{grid-template-columns:1fr 24px;gap:4px 12px;padding:16px 0}
+  .row .meta{display:flex;flex-wrap:wrap;gap:2px 10px;grid-column:1}
+  .row .du,.row .pr{font-size:1rem}
+  .row .du::after{content:" ·";color:var(--mut)}
+  .row .chev{grid-column:2;grid-row:1}
+  .row .nm{font-size:1.35rem}
+  .row .meta-m{display:flex;gap:6px}
+}
+.lista-nota{margin-top:18px;color:var(--mut);font-size:1rem}
+
+/* reembolso */
+.reemb{background:var(--pet);color:#e2ecea}
+.reemb .over{color:var(--nude)}
+.reemb h2{color:#fff}
+.reemb-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.reemb p.big{font-size:1.15rem;margin-top:18px;color:#d3e1df}
+.cobertura{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.cobertura div{border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:16px}
+.cobertura b{display:block;color:#fff;font-weight:600}
+.cobertura span{font-size:.97rem;color:#cfdedc}
+.passos-r{list-style:none;counter-reset:c}
+.passos-r li{counter-increment:c;display:grid;grid-template-columns:64px 1fr;gap:18px;padding:24px 0;border-top:1px solid rgba(255,255,255,.18)}
+.passos-r li:last-child{border-bottom:1px solid rgba(255,255,255,.18)}
+.passos-r li::before{content:counter(c,decimal-leading-zero);font-family:var(--serif);font-size:2.6rem;line-height:1;color:var(--nude);font-weight:300}
+.passos-r b{display:block;color:#fff;font-size:1.15rem;font-weight:600;margin-bottom:4px}
+.passos-r span{color:#cfdedc}
+.reemb .btn{margin-top:28px;background:#fff;color:var(--pet)}
+.reemb .btn:hover{background:var(--nude-l)}
+@media(max-width:860px){.reemb-grid{grid-template-columns:1fr;gap:36px}.cobertura{grid-template-columns:1fr}}
+
+/* equipe */
+.eq-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pessoa{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.pessoa svg{display:block;width:100%;height:auto;aspect-ratio:4/3}
+.pessoa .in{padding:20px 20px 22px}
+.pessoa h3{font-size:1.45rem}
+.pessoa .esp{color:var(--pet2);font-weight:600;font-size:1rem;margin-top:2px}
+.pessoa .reg{display:block;font-size:.9rem;color:var(--mut);margin-top:2px}
+.pessoa p{margin-top:12px;color:var(--mut);font-size:1rem}
+@media(max-width:1000px){.eq-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.eq-grid{grid-template-columns:1fr}.pessoa{display:grid;grid-template-columns:110px 1fr}.pessoa svg{height:100%;aspect-ratio:auto}.pessoa .in{padding:16px}}
+
+/* estrutura */
+.est{background:var(--stone)}
+.est-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}
+.est-grid figure{border-radius:var(--r);overflow:hidden;background:var(--stone2);position:relative}
+.est-grid figure.a{aspect-ratio:3/2;grid-row:span 2}
+.est-grid figure.b{aspect-ratio:4/3}
+.est-grid img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.est-grid figure:hover img{transform:scale(1.03)}
+.est-grid figcaption{position:absolute;left:12px;bottom:12px;background:rgba(252,251,249,.94);padding:6px 12px;border-radius:6px;font-size:.92rem;font-weight:600;color:var(--pet)}
+.est-items{background:#fff;border-radius:var(--r);padding:22px;display:grid;gap:12px}
+.est-items div{display:flex;gap:12px;align-items:baseline;font-size:1rem;color:var(--mut)}
+.est-items b{color:var(--ink);font-weight:600;min-width:110px}
+@media(max-width:800px){.est-grid{grid-template-columns:1fr}.est-grid figure.a{grid-row:auto}}
+
+/* agenda */
+.ag-box{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+.ag-box>*{min-width:0}
+.passos{display:grid;gap:12px;min-width:0}
+.passo{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px 22px 24px;min-width:0}
+.passo:focus{outline:2.5px solid var(--rose);outline-offset:2px}
+.passo-h{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.passo-h .n{font-family:var(--serif);font-size:1.35rem;color:var(--rose)}
+.passo-h h3{font-size:1.45rem}
+.passo-h .h{margin-left:auto;font-size:.9rem;color:var(--mut)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:11px 14px;font-size:.97rem;font-weight:600;text-align:left;transition:border-color .15s,background .15s,color .15s,transform .1s}
+.opt:hover:not(:disabled){border-color:var(--pet2)}
+.opt:active:not(:disabled){transform:scale(.97)}
+.opt small{display:block;font-weight:500;font-size:.85rem;color:var(--mut)}
+.opt[aria-pressed="true"]{background:var(--pet);border-color:var(--pet);color:#fff}
+.opt[aria-pressed="true"] small{color:#d6e5e4}
+.opt:disabled{cursor:not-allowed;color:#6b7374;background:transparent;border-style:dashed}
+.opt:disabled .x{text-decoration:line-through}
+.grupo-t{width:100%;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:var(--mut);margin:6px 0 2px}
+.grupo-t:first-child{margin-top:0}
+.dias{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory}
+.dias .opt{flex:0 0 74px;text-align:center;padding:10px 4px;scroll-snap-align:start}
+.dias .opt b{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:400;line-height:1.15;font-variant-numeric:lining-nums}
+.dias .opt small{font-size:.85rem}
+@media(min-width:901px){.dias{display:grid;grid-template-columns:repeat(5,1fr);overflow:visible}.dias .opt{flex:auto}.hint-dias{display:none}}
+.periodos{margin-bottom:12px}
+.periodos .opt{flex:1 1 0;text-align:center}
+.horas .opt{min-width:72px;text-align:center}
+.vazio-msg{font-size:1rem;color:var(--mut)}
+.lbl{display:block;font-size:.95rem;font-weight:600;color:var(--ink)}
+.field{width:100%;margin-top:6px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:12px 14px;font:inherit}
+.field:focus{outline:none;border-color:var(--pet)}
+.resumo{position:sticky;top:88px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--pet);border-radius:var(--r);padding:26px}
+.resumo h3{font-size:1.8rem}
+.resumo dl{display:grid;margin:14px 0 18px}
+.resumo dl div{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.resumo dt{color:var(--mut)}
+.resumo dd{font-weight:600;text-align:right}
+.resumo dd.v{color:#6b7374;font-weight:500}
+.resumo .btn{width:100%}
+.resumo .btn[aria-disabled="true"]{background:var(--stone2);color:#4d5556;box-shadow:none;transform:none}
+.falta{font-size:1rem;background:var(--nude-l);color:#6b3a2d;border-radius:8px;padding:9px 12px;margin-bottom:12px}
+.resumo .nt{font-size:1rem;color:var(--mut);text-align:center;margin-top:12px}
+@media(max-width:980px){.ag-box{grid-template-columns:1fr}.resumo{position:static}}
+@media(max-width:480px){.passo{padding:18px 16px 20px}}
+
+/* faq */
+.faq{background:var(--stone)}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.faq details{border-bottom:1px solid var(--stone2)}
+.faq details:first-child{border-top:1px solid var(--ink)}
+.faq summary{list-style:none;cursor:pointer;padding:20px 44px 20px 0;font-family:var(--serif);font-size:1.4rem;line-height:1.25;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before,.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:16px;height:1.5px;background:var(--pet);transition:transform .3s}
+.faq summary::after{transform:rotate(90deg)}
+.faq details[open] summary::after{transform:rotate(0)}
+.faq details p{padding:0 0 22px;color:var(--mut);max-width:620px}
+@media(max-width:860px){.faq-grid{grid-template-columns:1fr;gap:20px}.faq summary{font-size:1.25rem}}
+
+footer{background:var(--ink);color:#cfd8d8;padding:72px 0 110px;font-size:1rem}
+.f-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:36px}
+footer .logo .t{color:#fff;font-size:2.3rem}
+footer h4{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--nude);margin-bottom:12px;font-weight:600}
+footer ul{list-style:none;display:grid;gap:6px}
+footer a{text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35)}
+footer a:hover{color:#fff}
+.f-bot{border-top:1px solid rgba(255,255,255,.14);margin-top:48px;padding-top:22px;display:grid;gap:8px;font-size:.92rem;color:#b9c4c4}
+@media(max-width:860px){.f-top{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.f-top{grid-template-columns:1fr}}
+
+.fab{position:fixed;left:16px;right:16px;bottom:14px;z-index:50;display:none;box-shadow:0 16px 36px -14px rgba(18,67,74,.7);transition:opacity .25s,transform .25s}
+.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}
+@media(max-width:900px){.fab{display:flex}}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.row{animation:none}html{scroll-behavior:auto}}
+</style>
+<!--mc-estilo--><script>(function(){var E={"moderna": {"f": "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Nunito+Sans:wght@400;600;700;800&display=swap", "c": "--bg:#f8fafb;--stone:#edf2f5;--stone2:#dfe7ec;--pet:#1b4f8a;--pet2:#2563a8;--pet-l:#e2ecf7;--nude:#d9e6f2;--nude-l:#eef4fa;--rose:#2f5f8e;--ink:#14202b;--mut:#4b5b69;--line:#dbe3ea;--serif:\"Source Serif 4\",Georgia,serif;--sans:\"Nunito Sans\",system-ui,sans-serif;"}, "estetica": {"f": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Jost:wght@400;500;600;700&display=swap", "c": "--bg:#fbf8f6;--stone:#f3ece8;--stone2:#e9dfd9;--pet:#5a2e3d;--pet2:#73404f;--pet-l:#f1e4e8;--nude:#ead4cc;--nude-l:#f6ece7;--rose:#8a4f3f;--ink:#2a1f22;--mut:#5a4d51;--line:#e6dbd5;--serif:\"Cormorant Garamond\",Georgia,serif;--sans:\"Jost\",system-ui,sans-serif;"}};var k=new URLSearchParams(location.search).get('estilo');var v=E[k];if(!v)return;var l=document.createElement('link');l.rel='stylesheet';l.href=v.f;document.head.appendChild(l);var st=document.createElement('style');st.textContent=':root{'+v.c+'}';document.head.appendChild(st);})();</script><!--/mc-estilo-->
+</head>
+<body>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para clínicas de fisioterapia e estética</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20cl%C3%ADnica%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Alvéa Fisioterapia e Estética — início">
+      <svg width="32" height="30" viewBox="0 0 32 30" aria-hidden="true"><circle cx="20" cy="15" r="10" fill="#e2c3b3"/><circle cx="12" cy="15" r="10" fill="none" stroke="#12434a" stroke-width="2.2"/><path d="M16 5.8a10 10 0 0 1 0 18.4 10 10 0 0 1 0-18.4z" fill="#12434a"/></svg>
+      <span class="t">alvéa</span><span class="s">fisioterapia<br>& estética</span>
+    </a>
+    <nav aria-label="Seções"><ul>
+      <li><a href="#tratamentos">Tratamentos</a></li>
+      <li><a href="#reembolso">Reembolso</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#estrutura">Estrutura</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+    </ul></nav>
+    <a class="btn btn-pet" href="#agendar">Agendar</a>
+  </div>
+</header>
+
+<main id="topo">
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="hero-top">
+      <h1 id="h1">Fisioterapia e estética, <em>com tempo para ouvir você.</em></h1>
+      <div>
+        <p class="lead">Avaliação individual, sessões de 50 a 60 minutos e uma equipe que explica cada etapa — em Moema, perto do metrô.</p>
+        <div class="ctas">
+          <a class="btn btn-pet" href="#agendar">Agendar avaliação</a>
+          <a class="btn btn-ghost" href="#tratamentos">Ver tratamentos</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="https://images.unsplash.com/photo-1645005512968-0c1fe99f0093?auto=format&fit=crop&w=1600&h=610&q=70" alt="Fisioterapeuta posicionando as mãos no ombro de uma paciente durante a sessão" width="1600" height="610" fetchpriority="high"></div>
+    <div class="reemb-band">
+      <span class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h5"/></svg></span>
+      <p><strong>Nota fiscal e relatório para reembolso</strong>Atendimento particular: você paga a sessão e pede o reembolso ao seu plano.</p>
+      <a href="#reembolso">Como funciona →</a>
+    </div>
+  </div>
+</section>
+
+<section id="tratamentos" aria-labelledby="h-trat">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="over">Tratamentos</span><h2 id="h-trat">Cada plano começa com uma avaliação.</h2></div>
+      <p class="lead">Valores de referência por sessão. Toque em um tratamento para ver para quem ele é indicado.</p>
+    </div>
+    <div class="filtros" role="group" aria-label="Filtrar tratamentos">
+      <button class="filtro" type="button" data-f="todos" aria-pressed="true">Todos <span>8</span></button>
+      <button class="filtro" type="button" data-f="fisio" aria-pressed="false">Fisioterapia <span>4</span></button>
+      <button class="filtro" type="button" data-f="estetica" aria-pressed="false">Estética <span>4</span></button>
+    </div>
+    <div class="lista" id="lista" aria-live="polite"></div>
+    <p class="lista-nota">“Sob avaliação”: o valor depende do caso e é informado depois da primeira consulta.</p>
+  </div>
+</section>
+
+<section id="reembolso" class="reemb" aria-labelledby="h-reemb">
+  <div class="wrap reemb-grid">
+    <div class="rv">
+      <span class="over">Convênios e reembolso</span>
+      <h2 id="h-reemb">Atendimento particular, reembolso sem dor de cabeça.</h2>
+      <p class="big">Emitimos nota fiscal e relatório fisioterapêutico em todo pacote, já no formato que os planos costumam pedir. Você solicita pelo app do convênio e recebe conforme as regras do seu contrato.</p>
+      <div class="cobertura">
+        <div><b>Fisioterapia</b><span>Ortopédica, RPG, pós-operatório e pilates clínico costumam ter reembolso.</span></div>
+        <div><b>Estética</b><span>Em geral não tem cobertura dos planos de saúde.</span></div>
+      </div>
+      <a class="btn" href="#agendar">Agendar avaliação</a>
+    </div>
+    <ol class="passos-r rv">
+      <li><span><b>Pedido médico</b>Se o seu plano exigir, traga o pedido de fisioterapia na primeira sessão.</span></li>
+      <li><span><b>Nota e relatório</b>Entregamos nota fiscal e relatório com CID, número de sessões e registro da fisioterapeuta.</span></li>
+      <li><span><b>Solicitação ao plano</b>Você envia os documentos pelo app do convênio. Se tiver dúvida, a recepção ajuda a preencher.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="equipe" aria-labelledby="h-eq">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 id="h-eq">Quem vai cuidar de você.</h2>
+      <p class="lead">Fisioterapeutas com formação complementar em cada área. Você é atendido pela mesma profissional do início ao fim do tratamento.</p>
+    </div>
+    <div class="eq-grid">
+      <article class="pessoa rv">
+        <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#e3ecec"/><circle cx="290" cy="110" r="120" fill="#12434a"/><circle cx="150" cy="230" r="90" fill="#ecd8cc" style="mix-blend-mode:multiply"/></svg>
+        <div class="in"><h3>Dra. Teresa Albuquerque</h3><p class="esp">Ortopedia e RPG</p><span class="reg">CREFITO-3 000000-F</span><p>Especialista em fisioterapia traumato-ortopédica, com formação em RPG. Atende dores de coluna, ombro e joelho há 15 anos.</p></div>
+      </article>
+      <article class="pessoa rv">
+        <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#f6ebe4"/><rect x="60" y="40" width="160" height="220" rx="80" fill="#12434a"/><rect x="180" y="80" width="160" height="180" rx="80" fill="#8a4f3f" opacity=".85"/></svg>
+        <div class="in"><h3>Dr. Caio Mendes</h3><p class="esp">Pós-operatório</p><span class="reg">CREFITO-3 000000-F</span><p>Reabilitação após cirurgias de joelho, ombro e coluna, em contato direto com a equipe do seu cirurgião.</p></div>
+      </article>
+      <article class="pessoa rv">
+        <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#12434a"/><path d="M0 220Q100 120 200 200T400 170V300H0z" fill="#1d5a62"/><path d="M0 260Q120 190 220 240T400 220V300H0z" fill="#ecd8cc"/><circle cx="300" cy="80" r="34" fill="#ecd8cc"/></svg>
+        <div class="in"><h3>Júlia Ventura</h3><p class="esp">Pilates clínico</p><span class="reg">CREFITO-3 000000-F</span><p>Conduz as turmas de até 3 pessoas, com foco em postura, estabilidade e retorno seguro à atividade física.</p></div>
+      </article>
+      <article class="pessoa rv">
+        <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#ecd8cc"/><circle cx="200" cy="150" r="110" fill="none" stroke="#8a4f3f" stroke-width="14"/><circle cx="200" cy="150" r="64" fill="#fcfbf9"/><circle cx="200" cy="150" r="22" fill="#12434a"/></svg>
+        <div class="in"><h3>Luana Sato</h3><p class="esp">Dermatofuncional</p><span class="reg">CREFITO-3 000000-F</span><p>Fisioterapeuta dermatofuncional: drenagem, cuidados com a pele e acompanhamento no pós-operatório estético.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="estrutura" class="est" aria-labelledby="h-est">
+  <div class="wrap">
+    <div class="head rv">
+      <h2 id="h-est">Salas individuais, luz natural e porta fechada.</h2>
+      <p class="lead">Cada atendimento acontece numa sala só sua, com materiais higienizados a cada sessão.</p>
+    </div>
+    <div class="est-grid">
+      <figure class="a rv"><img src="https://images.unsplash.com/photo-1745327883290-1e9c6447b938?auto=format&fit=crop&w=1200&q=70" alt="Sala de atendimento clara com maca coberta por lençol branco e estante com toalhas" loading="lazy" width="1200" height="800"><figcaption>Sala de atendimento</figcaption></figure>
+      <figure class="b rv"><img src="https://images.unsplash.com/photo-1757689314932-bec6e9c39e51?auto=format&fit=crop&w=800&q=70" alt="Mãos fazendo massagem suave no antebraço de uma pessoa" loading="lazy" width="800" height="600"><figcaption>Terapias manuais</figcaption></figure>
+      <div class="est-items rv">
+        <div><b>4 salas</b>individuais, com maca elétrica</div>
+        <div><b>Pilates</b>estúdio com reformer e cadillac</div>
+        <div><b>Acessível</b>térreo, sem degraus</div>
+        <div><b>Recepção</b>wi-fi e café para acompanhantes</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="agendar" aria-labelledby="h-ag">
+  <div class="wrap">
+    <div class="head rv">
+      <div><span class="over">Agendamento</span><h2 id="h-ag">Escolha com calma. A recepção confirma.</h2></div>
+      <p class="lead">Selecione o tratamento, a profissional e o melhor horário. A mensagem segue pronta para o nosso WhatsApp.</p>
+    </div>
+    <div class="ag-box">
+      <div class="passos">
+        <div class="passo" id="p1" tabindex="-1" role="group" aria-labelledby="t1">
+          <div class="passo-h"><span class="n">1.</span><h3 id="t1">Tratamento</h3></div>
+          <div class="opts" id="o-trat"></div>
+        </div>
+        <div class="passo" id="p2" tabindex="-1" role="group" aria-labelledby="t2">
+          <div class="passo-h"><span class="n">2.</span><h3 id="t2">Profissional</h3></div>
+          <div class="opts" id="o-prof"><p class="vazio-msg">Escolha o tratamento para ver quem atende.</p></div>
+        </div>
+        <div class="passo" id="p3" tabindex="-1" role="group" aria-labelledby="t3">
+          <div class="passo-h"><span class="n">3.</span><h3 id="t3">Dia</h3><span class="h hint-dias">deslize para ver mais →</span></div>
+          <div class="opts dias" id="o-dia"></div>
+        </div>
+        <div class="passo" id="p4" tabindex="-1" role="group" aria-labelledby="t4">
+          <div class="passo-h"><span class="n">4.</span><h3 id="t4">Horário</h3><span class="h">riscado = ocupado</span></div>
+          <div class="opts periodos" id="o-per"></div>
+          <div class="opts horas" id="o-hora"><p class="vazio-msg">Escolha o dia e o período.</p></div>
+        </div>
+        <div class="passo" role="group" aria-labelledby="t5">
+          <div class="passo-h"><span class="n">5.</span><h3 id="t5">Seus dados</h3><span class="h">opcional</span></div>
+          <label class="lbl" for="nome">Nome</label>
+          <input class="field" id="nome" type="text" autocomplete="name" placeholder="Como prefere ser chamada(o)?">
+          <label class="lbl" for="obs" style="margin-top:14px">Algo que devemos saber?</label>
+          <input class="field" id="obs" type="text" placeholder="Ex.: cirurgia de joelho há 3 semanas">
+        </div>
+      </div>
+      <aside class="resumo" aria-live="polite">
+        <h3>Seu agendamento</h3>
+        <dl>
+          <div><dt>Tratamento</dt><dd id="r-trat" class="v">—</dd></div>
+          <div><dt>Profissional</dt><dd id="r-prof" class="v">—</dd></div>
+          <div><dt>Data</dt><dd id="r-dia" class="v">—</dd></div>
+          <div><dt>Valor</dt><dd id="r-val" class="v">—</dd></div>
+        </dl>
+        <p class="falta" id="falta">Falta escolher: tratamento, profissional, dia e horário.</p>
+        <a class="btn btn-pet" id="enviar" href="#" target="_blank" rel="noopener" aria-disabled="true">Enviar pelo WhatsApp</a>
+        <p class="nt">Nenhum pagamento agora. Cancelamentos com até 24 h de antecedência, sem custo.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <div class="rv"><h2 id="h-faq">Antes da primeira sessão.</h2><p class="lead" style="margin-top:14px">Não encontrou o que procurava? Fale com a recepção pelo WhatsApp.</p></div>
+    <div class="rv">
+      <details><summary>Preciso de pedido médico para a fisioterapia?</summary><p>Para começar, não: fazemos uma avaliação fisioterapêutica na primeira sessão. Para o reembolso, alguns planos exigem o pedido médico — vale conferir no seu contrato.</p></details>
+      <details><summary>Quantas sessões vou precisar?</summary><p>Depende de cada caso. Depois da avaliação, a fisioterapeuta explica o plano sugerido, a frequência e quando será a reavaliação. Não vendemos pacotes antes de avaliar.</p></details>
+      <details><summary>Vocês atendem pós-operatório logo após a cirurgia?</summary><p>Sim, conforme a liberação e as orientações do seu cirurgião. Traga o relatório da cirurgia e os exames que tiver.</p></details>
+      <details><summary>Os tratamentos estéticos têm contraindicação?</summary><p>Alguns, sim — como radiofrequência durante a gestação ou em quem usa marca-passo. Por isso fazemos uma ficha de avaliação antes do primeiro procedimento.</p></details>
+      <details><summary>Quais as formas de pagamento?</summary><p>Pix, cartão de débito e crédito. Pacotes de sessões podem ser parcelados no cartão.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <a class="logo" href="#topo"><svg width="36" height="34" viewBox="0 0 32 30" aria-hidden="true"><circle cx="20" cy="15" r="10" fill="#e2c3b3"/><circle cx="12" cy="15" r="10" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M16 5.8a10 10 0 0 1 0 18.4 10 10 0 0 1 0-18.4z" fill="#fff"/></svg><span class="t">alvéa</span></a>
+        <p style="margin-top:14px;max-width:300px">Fisioterapia e estética. Responsável técnica: CREFITO-3 000000-F.</p>
+      </div>
+      <div>
+        <h4>Endereço</h4>
+        <p>Rua Exemplo das Camélias, 215<br>Moema · São Paulo/SP</p>
+        <p style="margin-top:10px"><a href="https://www.google.com/maps/search/?api=1&query=Moema+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar →</a></p>
+      </div>
+      <div>
+        <h4>Horário</h4>
+        <ul><li>Seg a sex · 7h às 20h</li><li>Sábado · 8h às 13h</li><li>Domingos e feriados · fechado</li></ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a id="wa-footer" href="https://wa.me/?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Alv%C3%A9a%20e%20gostaria%20de%20uma%20informa%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp da recepção</a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="#agendar">Agendar online</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>© <span id="ano"></span> Alvéa. Clínica, equipe, registros e condições de reembolso fictícios, criados para demonstração.</span>
+      <span>Fotos: <a href="https://unsplash.com/@sincerelymedia" target="_blank" rel="noopener">Sincerely Media</a>, <a href="https://unsplash.com/@jakubklucky" target="_blank" rel="noopener">Jakub Klucký</a> e <a href="https://unsplash.com/@seaolivestudios" target="_blank" rel="noopener">Stephen Olmo</a> / <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="btn btn-pet fab hide" id="fab" href="#agendar">Agendar pelo WhatsApp</a>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+
+const TRAT = [
+  {id:'orto', cat:'fisio', nome:'Fisioterapia ortopédica', dur:'50 min', para:'Dores musculares e articulares, entorses, tendinites e recuperação de lesões.', val:'R$ 220', sob:false, profs:['teresa','caio']},
+  {id:'rpg', cat:'fisio', nome:'RPG', dur:'60 min', para:'Desconfortos posturais, tensão no pescoço e na lombar, quem passa o dia sentado.', val:'R$ 240', sob:false, profs:['teresa','julia']},
+  {id:'posop', cat:'fisio', nome:'Pós-operatório', dur:'50 min', para:'Reabilitação após cirurgias de joelho, ombro, coluna e outras, com liberação médica.', val:'Sob avaliação', sob:true, profs:['caio','teresa']},
+  {id:'pilates', cat:'fisio', nome:'Pilates clínico', dur:'55 min', para:'Fortalecimento, mobilidade e consciência corporal, em turmas de até 3 pessoas. Plano de 1x por semana.', val:'R$ 560/mês', sob:false, profs:['julia']},
+  {id:'drenagem', cat:'estetica', nome:'Drenagem linfática', dur:'60 min', para:'Sensação de inchaço e pernas pesadas; também indicada no pós-operatório estético.', val:'R$ 190', sob:false, profs:['luana']},
+  {id:'limpeza', cat:'estetica', nome:'Limpeza de pele', dur:'75 min', para:'Cravos, oleosidade e textura irregular. Inclui higienização, extração e máscara.', val:'R$ 230', sob:false, profs:['luana']},
+  {id:'modeladora', cat:'estetica', nome:'Massagem modeladora', dur:'50 min', para:'Manobras firmes para quem busca relaxar e cuidar do contorno corporal.', val:'R$ 200', sob:false, profs:['luana']},
+  {id:'radio', cat:'estetica', nome:'Radiofrequência', dur:'40 min', para:'Firmeza da pele de rosto e corpo. Requer ficha de avaliação e checagem de contraindicações.', val:'Sob avaliação', sob:true, profs:['luana']}
+];
+const PROFS = {teresa:'Dra. Teresa Albuquerque', caio:'Dr. Caio Mendes', julia:'Júlia Ventura', luana:'Luana Sato'};
+const PERIODOS = {manha:{n:'Manhã', h:['07:00','08:00','09:00','10:00','11:00']}, tarde:{n:'Tarde', h:['13:00','14:00','15:00','16:30','17:30']}, noite:{n:'Noite', h:['18:30','19:00']}};
+const SAB = ['08:00','09:00','10:00','11:00','12:00'];
+const DSEM = ['dom','seg','ter','qua','qui','sex','sáb'];
+const DSEM_L = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const MESES = ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const $ = s => document.querySelector(s);
+const st = {trat:null, prof:null, dia:null, per:null, hora:null};
+
+/* feriados nacionais + São Paulo, incluindo os móveis */
+function pascoa(y){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=((h+l-7*m+114)%31)+1;return new Date(y,mo-1,da,12);}
+function feriado(d){
+  const md = String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+  if (['01-01','01-25','04-21','05-01','07-09','09-07','10-12','11-02','11-15','11-20','12-25'].includes(md)) return true;
+  const p = pascoa(d.getFullYear());
+  return [-48,-47,-2,60].some(o => { const x = new Date(p); x.setDate(x.getDate()+o); return x.toDateString() === d.toDateString(); });
+}
+const hFmt = h => { const [H, M] = h.split(':'); return parseInt(H,10) + 'h' + (M === '00' ? '' : M); };
+const dFmt = d => `${DSEM_L[d.getDay()]}, ${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`;
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const CHEV = '<svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5" fill="none" stroke="#12434a" stroke-width="1.6" stroke-linecap="round"/></svg>';
+
+/* lista de tratamentos */
+function lista(){
+  const g = $('#lista');
+  g.innerHTML = TRAT.map(t => `
+    <div class="row" data-cat="${t.cat}">
+      <details>
+        <summary>
+          <span class="nm">${t.nome}<span class="cat">${t.cat === 'fisio' ? 'Fisioterapia' : 'Estética'}</span></span>
+          <span class="meta"><span class="du">${t.dur}</span><span class="pr">${t.sob ? '<span class="sob">Sob avaliação</span>' : 'a partir de <b>' + t.val + '</b>'}</span></span>
+          ${CHEV}
+        </summary>
+        <div class="det"><strong>Para quem:</strong> ${t.para}<br><button class="btn btn-pet ag" type="button" data-trat="${t.id}" aria-label="Agendar ${t.nome}">Agendar</button></div>
+      </details>
+    </div>`).join('');
+  g.querySelectorAll('[data-trat]').forEach(b => b.addEventListener('click', () => {
+    escolherTrat(b.dataset.trat);
+    const alvo = $('#p2');
+    alvo.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'});
+    alvo.focus({preventScroll:true});
+  }));
+}
+document.querySelectorAll('.filtro').forEach(f => f.addEventListener('click', () => {
+  document.querySelectorAll('.filtro').forEach(x => x.setAttribute('aria-pressed', x === f ? 'true' : 'false'));
+  document.querySelectorAll('.row').forEach(c => {
+    const show = f.dataset.f === 'todos' || c.dataset.cat === f.dataset.f;
+    c.hidden = !show;
+    if (show){ c.style.animation = 'none'; c.offsetHeight; c.style.animation = ''; }
+  });
+}));
+
+/* agenda */
+function btn(html, pressed, fn, disabled, label){
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'opt'; b.innerHTML = html;
+  b.setAttribute('aria-pressed', pressed ? 'true' : 'false');
+  if (label) b.setAttribute('aria-label', label);
+  if (disabled) b.disabled = true;
+  b.addEventListener('click', fn);
+  return b;
+}
+function proxDias(){
+  const r = []; const d = new Date(); d.setHours(12,0,0,0);
+  while (r.length < 10){ d.setDate(d.getDate() + 1); if (d.getDay() !== 0) r.push(new Date(d)); }
+  return r;
+}
+function ocupado(diaIso, h, prof){
+  let s = 0; for (const c of diaIso + h + (prof || 'x')) s = (s * 31 + c.charCodeAt(0)) >>> 0;
+  return s % 5 < 2;
+}
+function escolherTrat(id){
+  st.trat = id;
+  const t = TRAT.find(x => x.id === id);
+  if (st.prof && st.prof !== 'primeiro' && !t.profs.includes(st.prof)) st.prof = null;
+  if (t.profs.length === 1 && !st.prof) st.prof = t.profs[0];
+  st.hora = null; render();
+}
+function render(){
+  const ot = $('#o-trat'); ot.innerHTML = '';
+  [['fisio','Fisioterapia'],['estetica','Estética']].forEach(([c, n]) => {
+    const tt = document.createElement('p'); tt.className = 'grupo-t'; tt.textContent = n; ot.appendChild(tt);
+    TRAT.filter(t => t.cat === c).forEach(t => ot.appendChild(btn(`${t.nome}<small>${t.dur} · ${t.val}</small>`, st.trat === t.id, () => escolherTrat(t.id))));
+  });
+
+  const op = $('#o-prof');
+  const t = TRAT.find(x => x.id === st.trat);
+  if (t){
+    op.innerHTML = '';
+    op.appendChild(btn('Primeiro horário disponível<small>com qualquer profissional</small>', st.prof === 'primeiro', () => { st.prof = 'primeiro'; st.hora = null; render(); }));
+    t.profs.forEach(p => op.appendChild(btn(`${PROFS[p]}<small>CREFITO-3 000000-F</small>`, st.prof === p, () => { st.prof = p; st.hora = null; render(); })));
+  }
+
+  const od = $('#o-dia'); od.innerHTML = '';
+  proxDias().forEach(d => {
+    const fer = feriado(d);
+    od.appendChild(btn(`<small>${DSEM[d.getDay()]}</small><b>${d.getDate()}</b><small>${fer ? 'feriado' : MESES[d.getMonth()]}</small>`, st.dia === iso(d), () => {
+      st.dia = iso(d); st.hora = null;
+      if (d.getDay() === 6 && st.per && st.per !== 'manha') st.per = 'manha';
+      render();
+    }, fer, dFmt(d) + (fer ? ' — feriado, fechado' : '')));
+  });
+
+  const ope = $('#o-per'); ope.innerHTML = '';
+  const sab = st.dia && new Date(st.dia + 'T12:00:00').getDay() === 6;
+  Object.entries(PERIODOS).forEach(([k, p]) => ope.appendChild(btn(`<span class="x">${p.n}</span>`, st.per === k, () => { st.per = k; st.hora = null; render(); }, sab && k !== 'manha', sab && k !== 'manha' ? p.n + ' (fechado aos sábados)' : null)));
+
+  const oh = $('#o-hora');
+  if (st.dia && st.per){
+    oh.innerHTML = '';
+    (sab ? SAB : PERIODOS[st.per].h).forEach(h => {
+      const oc = ocupado(st.dia, h, st.prof);
+      oh.appendChild(btn(`<span class="x">${hFmt(h)}</span>`, st.hora === h, () => { st.hora = h; render(); }, oc, hFmt(h) + (oc ? ' (ocupado)' : '')));
+    });
+  }
+  resumo();
+}
+function setR(id, v){ const e = $(id); e.textContent = v || '—'; e.classList.toggle('v', !v); }
+function msg(){
+  const t = TRAT.find(x => x.id === st.trat);
+  const d = st.dia ? new Date(st.dia + 'T12:00:00') : null;
+  const nome = $('#nome').value.trim(), obs = $('#obs').value.trim();
+  let m = `Olá! ${nome ? 'Meu nome é ' + nome + '. ' : ''}Gostaria de agendar na Alvéa:\n`;
+  m += `• Tratamento: ${t ? t.nome : '-'}\n`;
+  m += `• Profissional: ${st.prof === 'primeiro' ? 'primeiro horário disponível' : (PROFS[st.prof] || '-')}\n`;
+  m += `• Data: ${d ? dFmt(d) : '-'}, às ${st.hora ? hFmt(st.hora) : '-'}\n`;
+  if (obs) m += `• Observação: ${obs}\n`;
+  m += `Poderiam confirmar, por favor?`;
+  return m;
+}
+function faltando(){
+  const f = [];
+  if (!st.trat) f.push(['tratamento', '#p1']);
+  if (!st.prof) f.push(['profissional', '#p2']);
+  if (!st.dia) f.push(['dia', '#p3']);
+  if (!st.hora) f.push([st.per ? 'horário' : 'período e horário', '#p4']);
+  return f;
+}
+function resumo(){
+  const t = TRAT.find(x => x.id === st.trat);
+  const d = st.dia ? new Date(st.dia + 'T12:00:00') : null;
+  setR('#r-trat', t && t.nome);
+  setR('#r-prof', st.prof === 'primeiro' ? 'Primeiro disponível' : PROFS[st.prof]);
+  setR('#r-dia', d && (dFmt(d) + (st.hora ? ', ' + hFmt(st.hora) : '')));
+  setR('#r-val', t && t.val);
+  const f = faltando();
+  const e = $('#enviar');
+  e.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}`;
+  $('#falta').hidden = !f.length;
+  $('#falta').textContent = 'Falta escolher: ' + f.map(x => x[0]).join(', ') + '.';
+  if (f.length) e.setAttribute('aria-disabled', 'true'); else e.removeAttribute('aria-disabled');
+}
+$('#enviar').addEventListener('click', ev => {
+  const f = faltando();
+  if (f.length){
+    ev.preventDefault();
+    const alvo = $(f[0][1]);
+    alvo.scrollIntoView({behavior:'smooth', block:'center'});
+    alvo.focus({preventScroll:true});
+  }
+});
+$('#nome').addEventListener('input', resumo);
+$('#obs').addEventListener('input', resumo);
+$('#wa-footer').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá! Vim pelo site da Alvéa e gostaria de uma informação.')}`;
+$('#ano').textContent = new Date().getFullYear();
+
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.1});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+const fab = $('#fab'); const vis = {hero:true, ag:false, ft:false};
+const upd = () => fab.classList.toggle('hide', vis.hero || vis.ag || vis.ft);
+new IntersectionObserver(es => es.forEach(e => { vis.hero = e.isIntersecting; upd(); })).observe($('.hero'));
+new IntersectionObserver(es => es.forEach(e => { vis.ag = e.isIntersecting; upd(); })).observe($('#agendar'));
+new IntersectionObserver(es => es.forEach(e => { vis.ft = e.isIntersecting; upd(); })).observe($('footer'));
+
+lista(); render();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2317140f%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Linho &amp; Sálvia · Pilates boutique na Vila Mariana</title>
+<meta name="description" content="Estúdio de pilates boutique na Vila Mariana: Reformer, Solo &amp; Mat, pilates para gestantes e aula experimental. Turmas de até 4 pessoas. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#F6F1E9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F1E9; --bg2:#EFE7DB; --paper:#FBF8F3; --line:#E2D8C9;
+  --ink:#2D2924; --ink2:#5C554C; --muted:#6E665B;
+  --salvia:#8E9C84; --salvia-d:#4D5B47; --salvia-l:#DCE2D4;
+  --terra:#A85C40; --terra-d:#8E4A31; --terra-l:#F1DDD2;
+  --r:22px; --shadow:0 1px 2px rgba(45,41,36,.05),0 10px 30px -12px rgba(45,41,36,.18);
+  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,-apple-system,Segoe UI,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2.5px solid var(--terra);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.015em;line-height:1.08;margin:0}
+h2{font-size:clamp(2rem,5.4vw,3.3rem)}
+h2 em,h1 em{font-style:italic;font-weight:300;color:var(--terra)}
+.eyebrow{font:600 .74rem/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--salvia-d);display:inline-flex;align-items:center;gap:10px;margin-bottom:18px}
+.eyebrow::before{content:"";width:22px;height:1px;background:currentColor}
+.lead{font-size:1.06rem;color:var(--ink2);max-width:56ch}
+section{padding:96px 0}
+@media (max-width:700px){section{padding:72px 0}}
+
+/* faixa demo */
+.demo{background:var(--ink);color:#EDE6DA;font-size:.8rem;text-align:center;padding:8px 14px;line-height:1.4}
+.demo a{color:#fff;font-weight:600;text-underline-offset:3px;margin-left:6px;white-space:nowrap}
+
+/* header */
+header.top{position:sticky;top:0;z-index:40;background:rgba(246,241,233,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}
+.logo svg{flex:none}
+.logo b{font:400 1.32rem/1 var(--serif);letter-spacing:-.01em;display:block}
+.logo b i{font-weight:300;color:var(--terra)}
+.logo small{display:block;font:600 .6rem/1 var(--sans);letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:5px}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:.92rem;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink2);position:relative;padding:4px 0}
+.nav ul a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--terra);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav ul a:hover::after{transform:scaleX(1)}
+@media (max-width:900px){.nav ul{display:none}}
+
+.btn{--b:var(--terra);display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;background:var(--b);color:#fff;font:600 .95rem/1 var(--sans);padding:16px 26px;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background .25s,box-shadow .25s;box-shadow:0 8px 20px -10px rgba(168,92,64,.7)}
+.btn:hover{background:var(--terra-d);transform:translateY(-1px)}
+.btn:active{transform:translateY(1px) scale(.99)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink2)}
+.btn.ghost:hover{background:var(--ink);color:var(--bg)}
+.btn.sm{padding:11px 18px;font-size:.86rem}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* hero */
+.hero{padding:40px 0 80px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.9rem,7.6vw,5.6rem);line-height:.98;letter-spacing:-.03em}
+.hero h1 .l2{display:block;padding-left:.9em}
+.hero p.lead{margin:26px 0 34px;font-size:1.12rem}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero-meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:34px;margin-top:44px;padding-top:26px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-meta div{font-size:.84rem;color:var(--muted);line-height:1.35}
+.hero-meta strong{display:block;font:400 1.6rem/1.1 var(--serif);color:var(--ink);margin-bottom:4px}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px var(--r) var(--r);overflow:hidden;background:var(--bg2);box-shadow:var(--shadow)}
+.arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.6s var(--ease)}
+.arch.in img{transform:scale(1)}
+.hero-visual{position:relative}
+.badge{position:absolute;left:-28px;bottom:48px;background:var(--paper);border-radius:18px;padding:16px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;max-width:280px;animation:float 6s ease-in-out infinite}
+.badge .dot{width:40px;height:40px;border-radius:50%;background:var(--salvia-l);display:grid;place-items:center;flex:none;color:var(--salvia-d)}
+.badge b{display:block;font:500 .95rem/1.2 var(--sans)}
+.badge span{font-size:.8rem;color:var(--muted)}
+.ring{position:absolute;right:-18px;top:-18px;width:116px;height:116px;animation:spin 28s linear infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:860px){
+  .hero{padding:22px 0 60px}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{order:-1;max-width:420px;width:88%;margin-inline:auto}
+  .badge{left:-14px;bottom:26px;padding:12px 14px}
+  .ring{width:92px;height:92px;right:-12px;top:-10px}
+  .hero h1 .l2{padding-left:.5em}
+  .hero-meta{gap:18px;grid-template-columns:repeat(3,1fr);margin-top:36px}
+  .hero-meta strong{font-size:1.35rem}
+  .hero-meta div{font-size:.78rem}
+}
+
+/* marquee */
+.strip{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--paper)}
+.strip .track{display:flex;gap:44px;width:max-content;animation:marq 38s linear infinite;font:300 1.35rem/1 var(--serif);font-style:italic;color:var(--salvia-d)}
+.strip .track span{display:flex;align-items:center;gap:44px;white-space:nowrap}
+.strip .track span::after{content:"✦";font-style:normal;font-size:.7rem;color:var(--terra)}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* modalidades */
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px;flex-wrap:wrap}
+.mlist{border-top:1px solid var(--ink)}
+.mrow{display:grid;grid-template-columns:200px minmax(0,1.5fr) minmax(0,1fr) 110px 96px;gap:28px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.mrow h3{font-size:2rem}
+.mrow p{margin:0;color:var(--ink2);font-size:1rem}
+.mmeta{display:flex;gap:6px;flex-wrap:wrap}
+.mprice{font:400 1.45rem/1.1 var(--serif);white-space:nowrap}
+.mprice small{display:block;font:500 .8rem var(--sans);color:var(--muted);margin-top:3px}
+.mrow .link-btn{justify-self:end;font-size:.95rem}
+.mrow.exp h3{color:var(--terra-d)}
+.feat-row{grid-template-columns:1.05fr 1fr;gap:56px;padding:40px 0}
+.mph{margin:0;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:var(--bg2)}
+.mph img{width:100%;height:100%;object-fit:cover}
+.mlabel{font:600 .78rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--salvia-d)}
+.mtop{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin:10px 0 16px}
+.mbody h3{font-size:clamp(2.6rem,5vw,3.6rem)}
+.mbody p{font-size:1.06rem;margin-bottom:22px}
+.mbody .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:28px}
+.tag{font-size:.78rem;font-weight:600;color:var(--salvia-d);background:var(--salvia-l);border-radius:999px;padding:5px 11px}
+.link-btn{background:none;border:0;font:600 .9rem var(--sans);color:var(--terra-d);cursor:pointer;display:inline-flex;align-items:center;gap:6px;padding:10px 0}
+.link-btn svg{transition:transform .3s var(--ease)}
+.link-btn:hover svg{transform:translateX(4px)}
+@media (max-width:1000px){
+  .mrow{grid-template-columns:minmax(0,1fr) auto;gap:12px 20px;padding:26px 0}
+  .mrow h3{font-size:1.75rem}
+  .mrow p{grid-column:1/-1}
+  .mrow .mprice{grid-column:2;grid-row:1;text-align:right}
+  .mrow .mmeta{grid-column:1}
+  .mrow .link-btn{grid-column:2}
+  .feat-row{grid-template-columns:minmax(0,1fr);gap:26px}
+  .feat-row .mprice{grid-row:auto;text-align:right}
+}
+
+
+/* AGENDA */
+#agenda{background:var(--bg2);position:relative}
+.ag-grid{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:28px;align-items:start}
+.ag-grid>*{min-width:0}
+.ag-panel{background:var(--paper);border-radius:28px;padding:10px;box-shadow:var(--shadow)}
+.step{padding:26px 24px;border-radius:20px;transition:opacity .4s var(--ease),background .4s}
+.step + .step{border-top:1px solid var(--line);border-radius:0 0 20px 20px}
+.step.locked{opacity:.38;pointer-events:none}
+.step-h{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.num{width:34px;height:34px;border-radius:50%;border:1px solid var(--ink2);display:grid;place-items:center;font:500 .95rem var(--serif);flex:none;transition:all .35s var(--ease)}
+.step.done .num{background:var(--salvia-d);border-color:var(--salvia-d);color:#fff}
+.step.done .num span{display:none}
+.step.done .num::after{content:"";width:12px;height:7px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.step-h h3{font-size:1.4rem}
+.step-h .hint{margin-left:auto;font-size:.8rem;color:var(--muted);text-align:right}
+
+.seg{display:inline-flex;background:var(--bg2);border-radius:999px;padding:4px;margin-bottom:18px;gap:2px;flex-wrap:wrap;max-width:100%}
+.seg button{border:0;background:none;border-radius:999px;padding:9px 15px;font:600 .82rem var(--sans);color:var(--ink2);cursor:pointer;transition:background .3s,color .3s;white-space:nowrap}
+.seg button[aria-pressed="true"]{background:var(--paper);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opt{text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:16px;padding:16px;cursor:pointer;font:inherit;color:inherit;transition:border-color .25s,background .25s,transform .25s var(--ease);position:relative}
+.opt:hover{border-color:var(--salvia)}
+.opt[aria-pressed="true"]{border-color:var(--salvia-d);background:#F1F3EC;box-shadow:inset 0 0 0 1px var(--salvia-d)}
+.opt b{display:block;font:500 1.12rem/1.2 var(--serif);margin-bottom:4px}
+.opt span{font-size:.8rem;color:var(--muted);display:block;line-height:1.4}
+.opt .chk{position:absolute;top:14px;right:14px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);transition:all .25s}
+.opt[aria-pressed="true"] .chk{background:var(--salvia-d);border-color:var(--salvia-d);box-shadow:inset 0 0 0 4px #F1F3EC}
+@media (max-width:640px){.opts{grid-template-columns:1fr}.opt{padding:14px 16px}.opt b{font-size:1.05rem}}
+
+.days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;margin:0 -2px;scrollbar-width:thin}
+.day{flex:0 0 auto;scroll-snap-align:start;width:70px;border:1px solid var(--line);background:var(--paper);border-radius:18px;padding:12px 0 11px;text-align:center;cursor:pointer;font:inherit;color:inherit;transition:all .25s var(--ease)}
+.day:hover{border-color:var(--salvia)}
+.day small{display:block;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.day b{display:block;font:400 1.7rem/1.15 var(--serif);margin:3px 0 2px}
+.day em{display:block;font-style:normal;font-size:.68rem;color:var(--salvia-d);font-weight:600}
+.day[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper);transform:translateY(-2px)}
+.day[aria-pressed="true"] small,.day[aria-pressed="true"] em{color:#D9D1C4}
+.day:disabled{opacity:.45;cursor:not-allowed}
+.day.fer b{text-decoration:line-through;text-decoration-thickness:1px;text-decoration-color:var(--terra)}
+.day.fer em{color:var(--terra-d)}
+
+.slots-wrap{display:grid;gap:18px}
+.period small{display:flex;align-items:center;gap:8px;font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.slot{border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:11px 8px 9px;cursor:pointer;font:inherit;color:inherit;text-align:center;transition:all .25s var(--ease)}
+.slot b{display:block;font:500 1.05rem/1.2 var(--sans)}
+.slot span{display:block;font-size:.7rem;color:var(--salvia-d);font-weight:600;margin-top:2px}
+.slot span.last{color:var(--terra)}
+.slot:hover:not(:disabled){border-color:var(--salvia);transform:translateY(-1px)}
+.slot[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
+.slot[aria-pressed="true"] span{color:#fff}
+.slot:disabled{cursor:not-allowed;background:repeating-linear-gradient(-45deg,transparent 0 6px,rgba(45,41,36,.045) 6px 12px);color:#9A9184}
+.slot:disabled b{text-decoration:line-through;text-decoration-thickness:1px}
+.slot:disabled span{color:#8B8276}
+.empty{font-size:.9rem;color:var(--muted);padding:14px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+.legend{display:flex;gap:16px;margin-top:14px;font-size:.76rem;color:var(--muted);flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1px solid var(--line)}
+
+.field label{display:block;font-size:.82rem;font-weight:600;margin-bottom:8px;color:var(--ink2)}
+.field input{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:14px;padding:15px 16px;font:500 1rem var(--sans);color:var(--ink);transition:border-color .25s,box-shadow .25s}
+.field input:focus{outline:none;border-color:var(--salvia-d);box-shadow:0 0 0 4px rgba(77,91,71,.14)}
+.check{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:.88rem;color:var(--ink2);cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--salvia-d)}
+
+/* resumo (ticket) */
+.ticket{position:sticky;top:96px;background:var(--ink);color:var(--paper);border-radius:28px;padding:30px 26px 26px;overflow:hidden}
+.ticket::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(142,156,132,.35),transparent 70%);top:-110px;right:-90px}
+.ticket .eyebrow{color:#C9D1C0}
+.ticket h3{font-size:1.75rem;margin-bottom:22px;position:relative}
+.trow{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed rgba(255,255,255,.16);font-size:.92rem;position:relative}
+.trow span{color:#BDB4A6}
+.trow b{font-weight:600;text-align:right;transition:color .3s}
+.trow b.pending{color:#8F877B;font-weight:500}
+.trow b.flash{animation:flash .7s var(--ease)}
+@keyframes flash{0%{color:#E9B79F}100%{color:inherit}}
+.preview{margin:20px 0 18px;background:rgba(255,255,255,.06);border-radius:16px 16px 16px 4px;padding:14px 15px;font-size:.88rem;line-height:1.5;color:#EDE6DA;position:relative;min-height:66px}
+.preview small{display:block;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#A9A094;margin-bottom:6px;font-weight:700}
+.wa{width:100%;--b:#2F8F5B;box-shadow:none;padding:18px 22px;font-size:1rem}
+.wa:hover{background:#277A4D}
+.wa[aria-disabled="true"]{background:#4A453E;color:#B9B0A3;cursor:not-allowed;transform:none}
+.ticket .note{font-size:.76rem;color:#A9A094;text-align:center;margin:12px 0 0}
+@media (max-width:980px){.ag-grid{grid-template-columns:minmax(0,1fr)}.ticket{position:relative;top:0}}
+@media (max-width:560px){.seg{display:grid;grid-template-columns:repeat(3,1fr);width:100%}.seg button{padding:10px 6px;font-size:.8rem}.ag-panel{border-radius:24px;padding:4px}.step{padding:22px 16px}.step-h h3{font-size:1.25rem}.step-h .hint{display:none}}
+.shake{animation:shake .45s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+
+/* planos */
+.toggle-row{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--ink2)}
+.switch{width:52px;height:30px;border-radius:999px;border:0;background:var(--line);position:relative;cursor:pointer;transition:background .3s}
+.switch::after{content:"";position:absolute;top:4px;left:4px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2);transition:transform .35s var(--ease)}
+.switch[aria-checked="true"]{background:var(--salvia-d)}
+.switch[aria-checked="true"]::after{transform:translateX(22px)}
+.save{font-size:.72rem;font-weight:700;background:var(--terra-l);color:var(--terra-d);padding:4px 9px;border-radius:999px}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.plan{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:34px 28px 28px;display:flex;flex-direction:column;position:relative}
+.plan h3{font-size:1.6rem}
+.plan .freq{font-size:.86rem;color:var(--muted);margin:4px 0 26px}
+.price{display:flex;align-items:flex-start;gap:4px;font-family:var(--serif);margin-bottom:4px}
+.price small{font-size:1rem;margin-top:10px}
+.price b{font-weight:300;font-size:3.6rem;line-height:1;letter-spacing:-.03em;transition:opacity .25s}
+.price span{align-self:flex-end;font:500 .86rem var(--sans);color:var(--muted);margin-bottom:8px}
+.per{font-size:.8rem;color:var(--salvia-d);font-weight:600;margin-bottom:24px;min-height:1.3em}
+.plan ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:11px;font-size:1rem;color:var(--ink2);flex:1}
+.plan li{display:flex;gap:10px;align-items:flex-start}
+.plan li::before{content:"";flex:none;width:16px;height:16px;margin-top:4px;border-radius:50%;background:var(--salvia-l) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%234D5B47' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px}
+.plan.pop{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:translateY(-10px)}
+.plan.pop .freq,.plan.pop .price span{color:#BDB4A6}
+.plan.pop ul{color:#E3DCD0}
+.plan.pop .per{color:#C9D1C0}
+.plan.pop .btn.ghost{color:var(--paper);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.plan.pop .btn.ghost:hover{background:var(--paper);color:var(--ink)}
+.ribbon{position:absolute;top:22px;right:22px;font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:6px 11px;border-radius:999px}
+.extras{display:flex;gap:12px 32px;flex-wrap:wrap;justify-content:center;margin-top:34px;font-size:.9rem;color:var(--ink2)}
+.extras b{font-family:var(--serif);font-weight:500;font-size:1.05rem;color:var(--ink)}
+@media (max-width:900px){.plans{grid-template-columns:1fr;max-width:460px;margin-inline:auto}.plan.pop{transform:none}}
+
+/* equipe */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pro{text-align:left}
+.pro .av{aspect-ratio:1/1.08;border-radius:999px 999px 24px 24px;overflow:hidden;margin-bottom:20px;position:relative}
+.pro .av svg{width:100%;height:100%;display:block;transition:transform 1s var(--ease)}
+.pro:hover .av svg{transform:scale(1.04)}
+.pro h3{font-size:1.5rem}
+.pro .role{font-size:.88rem;color:var(--terra);font-weight:600;margin:4px 0 10px}
+.pro p{font-size:1rem;color:var(--ink2);margin:0 0 12px}
+.pro .reg{font-size:.74rem;letter-spacing:.06em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 11px;display:inline-block}
+@media (max-width:860px){.team{grid-template-columns:1fr;gap:34px;max-width:420px;margin-inline:auto}.pro{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center}.pro .av{margin:0}}
+
+/* estrutura */
+.est{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.est figure{margin:0;position:relative}
+.est .ph{border-radius:26px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
+.est .ph img{width:100%;height:100%;object-fit:cover}
+.est .ph2{position:absolute;right:-24px;bottom:-30px;width:44%;aspect-ratio:3/4;border-radius:999px 999px 20px 20px;overflow:hidden;border:6px solid var(--bg);box-shadow:var(--shadow)}
+.est .ph2 img{width:100%;height:100%;object-fit:cover}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:26px 22px;margin-top:34px}
+.feats div{border-top:1px solid var(--line);padding-top:16px}
+.feats b{display:block;font:400 1.15rem/1.25 var(--serif);margin-bottom:4px}
+.feats span{font-size:1rem;color:var(--muted)}
+@media (max-width:860px){.est{grid-template-columns:1fr;gap:60px}.est .ph2{right:-6px;bottom:-26px}}
+
+/* horários / faq / local */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:32px}
+.hours{list-style:none;margin:20px 0 0;padding:0}
+.hours li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.hours li:last-child{border:0}
+.hours li.today{font-weight:700}
+.hours li.today span:first-child::after{content:"hoje";font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--salvia-l);color:var(--salvia-d);border-radius:999px;padding:3px 8px;margin-left:10px;vertical-align:2px}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:.84rem;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--salvia-l);color:var(--salvia-d)}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.status.off{background:var(--terra-l);color:var(--terra-d)}
+.status.on::before{animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 40px 18px 0;font:400 1.15rem/1.35 var(--serif);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;border-right:1.5px solid var(--ink2);border-bottom:1.5px solid var(--ink2);transform:translateY(-70%) rotate(45deg);transition:transform .35s var(--ease)}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{margin:0 0 18px;color:var(--ink2);font-size:1rem;max-width:62ch}
+.local{display:grid;grid-template-columns:1.2fr 1fr;border-radius:28px;overflow:hidden;background:var(--salvia-d);color:var(--paper)}
+.local .map{min-height:340px;position:relative;background:#E7E0D2}
+.local .map svg{position:absolute;inset:0;width:100%;height:100%}
+.local .txt{padding:44px 40px}
+.local h2{color:#fff}
+.local h2 em{color:#F0C6B2}
+.local .eyebrow{color:#D5DDCB}
+.local p{color:#E4E8DE}
+.local .addr{font:400 1.35rem/1.35 var(--serif);color:#fff;margin:22px 0 6px}
+.local .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.local .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.local .btn.ghost:hover{background:#fff;color:var(--salvia-d)}
+.pin{animation:drop 1.2s var(--ease) both}
+@keyframes drop{from{transform:translateY(-30px);opacity:0}}
+@media (max-width:860px){.info{grid-template-columns:1fr}.local{grid-template-columns:1fr}.local .map{min-height:240px}.local .txt{padding:34px 24px}.card{padding:26px 22px}}
+
+/* footer */
+footer{padding:56px 0 110px;font-size:.86rem;color:var(--muted)}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start;border-top:1px solid var(--line);padding-top:34px}
+footer a{color:var(--ink2)}
+footer .credits{max-width:520px;line-height:1.7}
+
+/* CTA flutuante mobile */
+.fab{position:fixed;left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:50;display:none;transform:translateY(130%);transition:transform .5s var(--ease)}
+.fab.show{transform:none}
+.fab .btn{width:100%;padding:17px;box-shadow:0 14px 30px -10px rgba(45,41,36,.5)}
+@media (max-width:860px){.fab{display:block}}
+
+/* reveal */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+</style>
+<!--mc-estilo--><script>(function(){var E={"minimal": {"f": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap", "c": "--bg:#f4f4f2;--bg2:#eaeae6;--paper:#fbfbfa;--line:#dcdcd6;--ink:#1f2326;--ink2:#4a5056;--muted:#5c6369;--salvia:#8aa0ad;--salvia-d:#3f5866;--salvia-l:#dce5ea;--terra:#2f5d73;--terra-d:#244a5c;--terra-l:#d6e4eb;--serif:\"Instrument Serif\",Georgia,serif;--sans:\"Hanken Grotesk\",system-ui,sans-serif;"}, "vibrante": {"f": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Outfit:wght@400;500;600;700;800&display=swap", "c": "--bg:#fbf1ee;--bg2:#f5e4df;--paper:#fff8f6;--line:#ecd6cf;--ink:#2b1d24;--ink2:#5a4450;--muted:#6a525d;--salvia:#c98d9b;--salvia-d:#7a3a52;--salvia-l:#f2dbe1;--terra:#a83c39;--terra-d:#8c302d;--terra-l:#f6d5d0;--serif:\"Playfair Display\",Georgia,serif;--sans:\"Outfit\",system-ui,sans-serif;"}};var k=new URLSearchParams(location.search).get('estilo');var v=E[k];if(!v)return;var l=document.createElement('link');l.rel='stylesheet';l.href=v.f;document.head.appendChild(l);var st=document.createElement('style');st.textContent=':root{'+v.c+'}';document.head.appendChild(st);})();</script><!--/mc-estilo-->
+</head>
+<body>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para estúdios de pilates</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20um%20est%C3%BAdio%20de%20pilates%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="top" id="topo">
+  <div class="wrap nav">
+    <a class="logo" href="#" aria-label="Linho &amp; Sálvia Pilates — início">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
+        <circle cx="20" cy="20" r="19" fill="none" stroke="#4D5B47" stroke-width="1"/>
+        <path d="M20 31 C 20 22, 14 18, 11 11 C 17 12, 21 17, 20 31 Z" fill="#8E9C84"/>
+        <path d="M20 31 C 20 21, 25 16, 30 12 C 29 19, 25 24, 20 31 Z" fill="#A85C40" opacity=".85"/>
+        <path d="M20 31 V 36" stroke="#4D5B47" stroke-width="1.2" stroke-linecap="round"/>
+      </svg>
+      <span><b>Linho <i>&amp;</i> Sálvia</b><small>Pilates boutique</small></span>
+    </a>
+    <ul>
+      <li><a href="#modalidades">Modalidades</a></li>
+      <li><a href="#agenda">Agenda</a></li>
+      <li><a href="#planos">Planos</a></li>
+      <li><a href="#equipe">Equipe</a></li>
+      <li><a href="#local">Como chegar</a></li>
+    </ul>
+    <a class="btn sm" href="#agenda">Agendar aula</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Vila Mariana · São Paulo</span>
+      <h1>Movimento <em>com</em><span class="l2">intenção.</span></h1>
+      <p class="lead">Pilates em turmas de até 4 pessoas, com instrutoras fisioterapeutas e um espaço pensado para você desacelerar. Força, postura e respiração — no seu ritmo.</p>
+      <div class="ctas">
+        <a class="btn" href="#agenda">Agendar aula experimental
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn ghost" href="#planos">Ver planos</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>até 4</strong>pessoas por turma</div>
+        <div><strong>50 min</strong>de aula orientada</div>
+        <div><strong>R$ 60</strong>aula experimental</div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="arch" id="heroArch">
+        <img src="https://images.unsplash.com/photo-1747238415033-b74eec07eb59?auto=format&fit=crop&w=900&q=70" srcset="https://images.unsplash.com/photo-1747238415033-b74eec07eb59?auto=format&fit=crop&w=600&q=70 600w, https://images.unsplash.com/photo-1747238415033-b74eec07eb59?auto=format&fit=crop&w=1000&q=70 1000w" sizes="(max-width:860px) 88vw, 520px" width="800" height="1000" alt="Aluna fazendo exercício no reformer em estúdio claro com arcos">
+      </div>
+      <svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+        <defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0"/></defs>
+        <circle cx="60" cy="60" r="58" fill="#F6F1E9"/>
+        <text font-family="Manrope" font-size="10.5" font-weight="600" letter-spacing="3.2" fill="#4D5B47"><textPath href="#c">RESPIRE · ALONGUE · FORTALEÇA · </textPath></text>
+        <path d="M60 72 C 60 64, 55 60, 52 54 C 57 55, 61 60, 60 72 Z M60 72 C 60 63, 64 59, 68 55 C 67 61, 64 66, 60 72Z" fill="#A85C40"/>
+      </svg>
+      <div class="badge">
+        <div class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <div><b id="badgeNext">Próxima vaga: amanhã</b><span>agende em 30 segundos</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>Reformer</span><span>Solo &amp; Mat</span><span>Gestantes</span><span>Turmas de até 4</span><span>Fisioterapeutas</span><span>Reformer</span><span>Solo &amp; Mat</span><span>Gestantes</span><span>Turmas de até 4</span><span>Fisioterapeutas</span>
+</div></div>
+
+<!-- MODALIDADES -->
+<section id="modalidades">
+  <div class="wrap">
+    <div class="head">
+      <h2>Quatro jeitos<br>de começar</h2>
+      <p class="lead" style="max-width:40ch">Todas as aulas têm 50 minutos e começam com uma avaliação rápida de postura e objetivos.</p>
+    </div>
+    <div class="mlist">
+      <article class="mrow feat-row">
+        <figure class="mph"><img loading="lazy" src="https://images.unsplash.com/photo-1747240549807-fc3962949818?auto=format&fit=crop&w=900&q=70" width="900" height="636" alt="Aluna em prancha sobre o reformer, com as mãos nos apoios de ombro"></figure>
+        <div class="mbody">
+          <span class="mlabel">O clássico do estúdio</span>
+          <div class="mtop"><h3>Reformer</h3><span class="mprice">R$ 120<small>aula avulsa</small></span></div>
+          <p>Molas que desafiam e apoiam ao mesmo tempo. Você ganha força profunda, alongamento e alinhamento — com a instrutora ajustando cada movimento numa turma de até 4 pessoas.</p>
+          <div class="tags"><span class="tag">Todos os níveis</span><span class="tag">até 4 alunos</span><span class="tag">50 min</span></div>
+          <button class="btn" data-pick="reformer">Agendar Reformer <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </article>
+      <article class="mrow">
+        <h3>Solo &amp; Mat</h3>
+        <p>No colchonete, com bola, arco e faixas. Controle do centro do corpo e consciência corporal para o dia a dia.</p>
+        <div class="mmeta"><span class="tag">Iniciante</span><span class="tag">até 6 alunos</span></div>
+        <span class="mprice">R$ 90<small>aula avulsa</small></span>
+        <button class="link-btn" data-pick="solo" aria-label="Agendar Solo e Mat">Agendar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+      <article class="mrow">
+        <h3>Gestantes</h3>
+        <p>Adaptado a cada trimestre: respiração, assoalho pélvico e alívio das dores nas costas. Pedimos liberação médica.</p>
+        <div class="mmeta"><span class="tag">A partir da 12ª semana</span><span class="tag">até 3 alunas</span></div>
+        <span class="mprice">R$ 130<small>aula avulsa</small></span>
+        <button class="link-btn" data-pick="gestantes" aria-label="Agendar pilates para gestantes">Agendar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+      <article class="mrow exp">
+        <h3>Aula experimental</h3>
+        <p>Primeira vez? Experimente qualquer modalidade com avaliação postural incluída, sem compromisso de matrícula.</p>
+        <div class="mmeta"><span class="tag">Avaliação inclusa</span><span class="tag">abatida na matrícula</span></div>
+        <span class="mprice">R$ 60<small>uma vez por aluno</small></span>
+        <button class="link-btn" data-pick="experimental" aria-label="Agendar aula experimental">Agendar <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- AGENDA -->
+<section id="agenda">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="eyebrow">Agenda online</span><h2>Reserve sua aula<br>em <em>quatro toques</em></h2></div>
+      <p class="lead" style="max-width:42ch">Veja as vagas reais da semana, escolha o melhor horário e confirme direto no nosso WhatsApp — sem cadastro, sem aplicativo.</p>
+    </div>
+    <div class="ag-grid">
+      <div class="ag-panel">
+        <!-- passo 1 -->
+        <div class="step" id="st1">
+          <div class="step-h"><div class="num"><span>1</span></div><h3>Qual aula?</h3><span class="hint">50 min cada</span></div>
+          <div class="seg" role="group" aria-label="Tipo de agendamento">
+            <button type="button" data-tipo="experimental" aria-pressed="true">Experimental</button>
+            <button type="button" data-tipo="avulsa" aria-pressed="false">Avulsa</button>
+            <button type="button" data-tipo="reposicao" aria-pressed="false">Sou aluna(o)</button>
+          </div>
+          <div class="opts" id="opts"></div>
+        </div>
+        <!-- passo 2 -->
+        <div class="step locked" id="st2">
+          <div class="step-h"><div class="num"><span>2</span></div><h3>Que dia?</h3><span class="hint" id="mesLabel"></span></div>
+          <div class="days" id="days" role="group" aria-label="Escolha o dia"></div>
+        </div>
+        <!-- passo 3 -->
+        <div class="step locked" id="st3">
+          <div class="step-h"><div class="num"><span>3</span></div><h3>Que horário?</h3><span class="hint" id="vagasHint"></span></div>
+          <div class="slots-wrap" id="slots"><p class="empty">Escolha um dia para ver os horários.</p></div>
+          <div class="legend"><span><i style="background:var(--paper)"></i>Disponível</span><span><i style="background:var(--terra);border-color:var(--terra)"></i>Selecionado</span><span><i style="background:repeating-linear-gradient(-45deg,#fff 0 3px,#ddd 3px 6px)"></i>Lotado</span></div>
+        </div>
+        <!-- passo 4 -->
+        <div class="step locked" id="st4">
+          <div class="step-h"><div class="num"><span>4</span></div><h3>Como podemos te chamar?</h3><span class="hint">opcional</span></div>
+          <div class="field"><label for="nome">Seu nome</label><input id="nome" type="text" autocomplete="given-name" placeholder="Ex.: Ana" maxlength="40"></div>
+          <label class="check"><input type="checkbox" id="dor"> Tenho alguma lesão ou dor que a instrutora deve saber</label>
+        </div>
+      </div>
+
+      <aside class="ticket" aria-live="polite">
+        <span class="eyebrow">Resumo</span>
+        <h3>Sua aula</h3>
+        <div class="trow"><span>Aula</span><b id="rAula" class="pending">—</b></div>
+        <div class="trow"><span>Dia</span><b id="rDia" class="pending">—</b></div>
+        <div class="trow"><span>Horário</span><b id="rHora" class="pending">—</b></div>
+        <div class="trow"><span>Valor</span><b id="rValor" class="pending">—</b></div>
+        <div class="preview"><small>Mensagem que será enviada</small><span id="rMsg">Escolha a aula, o dia e o horário para montar sua mensagem.</span></div>
+        <a class="btn wa" id="btnWa" href="#agenda" aria-disabled="true" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.5-.2z"/></svg>
+          <span id="btnTxt">Agendar pelo WhatsApp</span>
+        </a>
+        <p class="note">A equipe confirma sua vaga por mensagem em poucos minutos.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section id="planos">
+  <div class="wrap">
+    <div class="head">
+      <h2>Constância é<br>o que transforma</h2>
+      <div class="toggle-row">Mensal <button class="switch" id="tri" role="switch" aria-checked="false" aria-label="Mostrar preços do plano trimestral"></button> Trimestral <span class="save">−10%</span></div>
+    </div>
+    <div class="plans">
+      <article class="plan">
+        <h3>Essencial</h3><p class="freq">1× por semana · 4 aulas/mês</p>
+        <div class="price"><small>R$</small><b data-m="390">390</b><span>/mês</span></div>
+        <div class="per" data-per="4"></div>
+        <ul><li>Reformer ou Solo &amp; Mat</li><li>Avaliação postural trimestral</li><li>1 reposição por mês</li></ul>
+        <a class="btn ghost" data-plano="Essencial (1x por semana)" href="https://wa.me/?text=">Quero este plano</a>
+      </article>
+      <article class="plan pop">
+        <span class="ribbon">Mais escolhido</span>
+        <h3>Equilíbrio</h3><p class="freq">2× por semana · 8 aulas/mês</p>
+        <div class="price"><small>R$</small><b data-m="590">590</b><span>/mês</span></div>
+        <div class="per" data-per="8"></div>
+        <ul><li>Reformer, Solo &amp; Mat e Gestantes</li><li>Avaliação postural mensal</li><li>2 reposições por mês</li><li>Horário fixo garantido</li></ul>
+        <a class="btn" data-plano="Equilíbrio (2x por semana)" href="https://wa.me/?text=">Quero este plano</a>
+      </article>
+      <article class="plan">
+        <h3>Imersão</h3><p class="freq">3× por semana · 12 aulas/mês</p>
+        <div class="price"><small>R$</small><b data-m="760">760</b><span>/mês</span></div>
+        <div class="per" data-per="12"></div>
+        <ul><li>Todas as modalidades</li><li>Avaliação postural mensal</li><li>Reposições ilimitadas*</li><li>1 sessão individual por mês</li></ul>
+        <a class="btn ghost" data-plano="Imersão (3x por semana)" href="https://wa.me/?text=">Quero este plano</a>
+      </article>
+    </div>
+    <div class="extras"><span>Aula avulsa <b>R$ 120</b></span><span>Experimental <b>R$ 60</b></span><span>Individual <b>R$ 210</b></span><span>*sujeito à disponibilidade de vaga</span></div>
+  </div>
+</section>
+
+<!-- EQUIPE -->
+<section id="equipe" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="head"><h2>Quem conduz<br>as aulas</h2>
+    <p class="lead" style="max-width:40ch">Todas as instrutoras são fisioterapeutas com formação completa em pilates clássico e contemporâneo.</p></div>
+    <div class="team">
+      <article class="pro">
+        <div class="av"><svg viewBox="0 0 300 324" role="img" aria-label="Ilustração abstrata representando a instrutora Bianca"><rect width="300" height="324" fill="#DCE2D4"/><circle cx="210" cy="90" r="70" fill="#C3CDB8"/><path d="M0 324V230c60-50 120-60 180-30s90 20 120-10v134z" fill="#8E9C84"/><text x="40" y="200" font-family="Fraunces" font-size="120" font-style="italic" font-weight="300" fill="#4D5B47">B</text></svg></div>
+        <div><h3>Bianca Teles</h3><p class="role">Fundadora · Reformer</p><p>Especialista em reabilitação de coluna e postura para quem passa o dia sentado.</p><span class="reg">CREFITO-3 000000-F</span></div>
+      </article>
+      <article class="pro">
+        <div class="av"><svg viewBox="0 0 300 324" role="img" aria-label="Ilustração abstrata representando a instrutora Joana"><rect width="300" height="324" fill="#F1DDD2"/><circle cx="90" cy="110" r="80" fill="#E8C7B6"/><path d="M0 324V250c70 20 140-40 200-40s80 30 100 40v74z" fill="#C88C72"/><text x="150" y="215" font-family="Fraunces" font-size="120" font-style="italic" font-weight="300" fill="#8E4A31">J</text></svg></div>
+        <div><h3>Joana Ribas</h3><p class="role">Gestantes · Pós-parto</p><p>Acompanha gestantes do primeiro trimestre ao retorno pós-parto, com foco em assoalho pélvico.</p><span class="reg">CREFITO-3 000000-F</span></div>
+      </article>
+      <article class="pro">
+        <div class="av"><svg viewBox="0 0 300 324" role="img" aria-label="Ilustração abstrata representando a instrutora Lia"><rect width="300" height="324" fill="#EFE7DB"/><rect x="150" y="40" width="110" height="200" rx="55" fill="#E2D8C9"/><path d="M0 324V210c50 30 100 30 150 0s100-30 150 0v114z" fill="#4D5B47"/><text x="40" y="190" font-family="Fraunces" font-size="120" font-style="italic" font-weight="300" fill="#5C554C">L</text></svg></div>
+        <div><h3>Lia Moreno</h3><p class="role">Solo &amp; Mat · Mobilidade</p><p>Une pilates e técnicas de respiração para aulas que fortalecem e acalmam ao mesmo tempo.</p><span class="reg">CREFITO-3 000000-F</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ESTRUTURA -->
+<section id="estrutura">
+  <div class="wrap est">
+    <figure >
+      <div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1747239202356-764770773c9a?auto=format&fit=crop&w=800&q=70" width="800" height="1000" alt="Sala do estúdio com arcos iluminados, prateleiras de acessórios e fileira de reformers"></div>
+      <div class="ph2"><img loading="lazy" src="https://images.unsplash.com/photo-1747237602396-20cb5331ee7b?auto=format&fit=crop&w=500&q=70" width="400" height="533" alt="Detalhe de aluna ajoelhada no reformer puxando as alças"></div>
+    </figure>
+    <div >
+      <h2>Quatro reformers.<br>Nenhuma pressa.</h2>
+      <p class="lead" style="margin-top:20px">Reformers de molas calibradas, luz indireta e no máximo quatro pessoas por turma. A instrutora enxerga cada aluno — e ninguém disputa aparelho.</p>
+      <div class="feats">
+        <div><b>4 Reformers</b><span>com molas revisadas todo mês</span></div>
+        <div><b>Cadillac &amp; Chair</b><span>para aulas individuais e reabilitação</span></div>
+        <div><b>Vestiário com ducha</b><span>toalhas e amenities inclusos</span></div>
+        <div><b>Bicicletário</b><span>e estacionamento conveniado na rua</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORÁRIOS + FAQ -->
+<section id="info" style="padding-top:0">
+  <div class="wrap info">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap"><h3 style="font-size:1.8rem">Horário de funcionamento</h3><span class="status" id="status">—</span></div>
+      <ul class="hours" id="hours">
+        <li data-d="1"><span>Segunda</span><span>6h30 – 21h</span></li>
+        <li data-d="2"><span>Terça</span><span>6h30 – 21h</span></li>
+        <li data-d="3"><span>Quarta</span><span>6h30 – 21h</span></li>
+        <li data-d="4"><span>Quinta</span><span>6h30 – 21h</span></li>
+        <li data-d="5"><span>Sexta</span><span>6h30 – 20h</span></li>
+        <li data-d="6"><span>Sábado</span><span>8h – 12h</span></li>
+        <li data-d="0"><span>Domingo</span><span>Fechado</span></li>
+      </ul>
+    </div>
+    <div class="card faq">
+      <h3 style="font-size:1.8rem;margin-bottom:8px">Dúvidas frequentes</h3>
+      <details><summary>Nunca fiz pilates. Consigo acompanhar?</summary><p>Sim! A aula experimental começa com uma avaliação e a instrutora adapta cada exercício ao seu corpo. Turmas pequenas permitem atenção individual.</p></details>
+      <details><summary>O que devo vestir?</summary><p>Roupa confortável que permita movimento e meias antiderrapantes (vendemos no estúdio, caso precise).</p></details>
+      <details><summary>Posso remarcar uma aula?</summary><p>Pode, avisando com 6 horas de antecedência pelo WhatsApp. A reposição entra conforme o seu plano.</p></details>
+      <details><summary>Gestantes precisam de liberação?</summary><p>Sim, pedimos a liberação do obstetra. As aulas são indicadas a partir da 12ª semana.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- LOCAL -->
+<section id="local" style="padding-top:0">
+  <div class="wrap">
+    <div class="local">
+      <div class="map" aria-hidden="true">
+        <svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice">
+          <rect width="600" height="400" fill="#E9E2D4"/>
+          <path d="M380 0c40 60 30 110 80 150s120 30 140 80v170H420c-20-60-80-70-90-130s30-120 50-270z" fill="#D4DCCB"/>
+          <g stroke="#FBF8F3" stroke-linecap="round" fill="none">
+            <path d="M-20 120 L620 60" stroke-width="22"/>
+            <path d="M-20 300 L620 250" stroke-width="16"/>
+            <path d="M150 -20 L230 420" stroke-width="14"/>
+            <path d="M330 -20 L300 420" stroke-width="10"/>
+            <path d="M-20 210 L620 170" stroke-width="8"/>
+            <path d="M480 -20 L520 420" stroke-width="8"/>
+            <path d="M60 -20 L40 420" stroke-width="6"/>
+          </g>
+          <text x="30" y="100" font-family="Manrope" font-size="11" font-weight="600" letter-spacing="2" fill="#8C8376">AV. DAS PAINEIRAS</text>
+          <text x="440" y="300" font-family="Manrope" font-size="11" font-weight="600" letter-spacing="2" fill="#6E8063">PRAÇA</text>
+          <g class="pin" transform="translate(262 150)">
+            <ellipse cx="0" cy="56" rx="16" ry="5" fill="rgba(45,41,36,.18)"/>
+            <path d="M0 54 C -6 40, -26 26, -26 4 a26 26 0 0 1 52 0 C 26 26, 6 40, 0 54 Z" fill="#A85C40"/>
+            <circle cx="0" cy="4" r="9" fill="#FBF8F3"/>
+          </g>
+        </svg>
+      </div>
+      <div class="txt">
+        <span class="eyebrow">Como chegar</span>
+        <h2>A 6 min do metrô</h2>
+        <p class="addr">Rua Exemplo dos Linhos, 87<br>Vila Mariana · São Paulo</p>
+        <p>Perto do metrô Ana Rosa. Estacionamento conveniado na mesma quadra.</p>
+        <div class="btns">
+          <a class="btn" style="--b:#FBF8F3;color:#2D2924;box-shadow:none" href="https://www.google.com/maps/search/?api=1&query=Vila+Mariana+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn ghost" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="#topo" aria-label="Voltar ao topo"><span><b style="font-size:1.15rem">Linho <i>&amp;</i> Sálvia</b><small>Pilates boutique · Vila Mariana</small></span></a>
+      <p style="margin-top:16px">Negócio fictício criado para demonstração.</p>
+    </div>
+    <p class="credits">Fotos: <a href="https://unsplash.com/@roxanarxx" target="_blank" rel="noopener">Roxana Popovici / Unsplash</a>.<br>Site de exemplo · <a href="../">ver outros modelos</a></p>
+  </div>
+</footer>
+
+<div class="fab" id="fab"><a class="btn" href="#agenda">Agendar aula experimental</a></div>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const waLink = msg => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+
+const MODS = {
+  reformer:  {nome:'Reformer', desc:'Aparelho com molas · até 4', preco:120,
+              semana:['07:00','08:00','09:00','12:00','17:00','18:00','19:00','20:00'], sab:['08:00','09:00','10:00','11:00']},
+  solo:      {nome:'Solo & Mat', desc:'No colchonete · até 6', preco:90,
+              semana:['07:00','12:00','18:30','19:30'], sab:['10:00']},
+  gestantes: {nome:'Pilates para gestantes', curto:'Gestantes', desc:'Adaptado por trimestre · até 3', preco:130,
+              semana:['09:00','10:00','17:00'], sab:['09:00'], dias:[2,4,6]}
+};
+const TIPOS = {
+  experimental:{label:'aula experimental', preco:()=>60, valor:'R$ 60 · abatido na matrícula'},
+  avulsa:{label:'aula avulsa', preco:m=>MODS[m].preco},
+  reposicao:{label:'reposição', preco:()=>0, valor:'Incluso no plano'}
+};
+const DIAS = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const DIAS_C = ['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const MESES = ['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const st = {tipo:'experimental', mod:null, dia:null, hora:null};
+const FERIADOS = ['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25']; // mês-dia
+const md = d => `${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const feriado = d => FERIADOS.includes(md(d));
+const $ = s => document.querySelector(s);
+const pad = n => String(n).padStart(2,'0');
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const fmtH = h => { const [H,M] = h.split(':'); return M==='00' ? `${+H}h` : `${+H}h${M}`; };
+const fmtDia = d => `${DIAS[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+
+// próximos 10 dias úteis + sábados (sem domingo)
+const hoje = new Date(); hoje.setHours(0,0,0,0);
+const dias = [];
+for (let i=0; dias.length<10; i++){ const d = new Date(hoje); d.setDate(hoje.getDate()+i); if (d.getDay()!==0) dias.push(d); }
+
+function horarios(mod, d){
+  const m = MODS[mod]; if (feriado(d) || (m.dias && !m.dias.includes(d.getDay()))) return [];
+  const base = d.getDay()===6 ? m.sab : m.semana;
+  const agora = new Date();
+  return base.map(h=>{
+    const [H,M]=h.split(':').map(Number);
+    const t = new Date(d); t.setHours(H,M);
+    const x = hash(iso(d)+h+mod);
+    const passado = t < new Date(agora.getTime()+60*60*1000);
+    const lotado = passado || x%10 < 3;
+    const vagas = lotado ? 0 : 1 + (x>>>4)%3;
+    return {h, lotado, passado, vagas};
+  });
+}
+
+function renderOpts(){
+  $('#opts').innerHTML = Object.entries(MODS).map(([k,m])=>
+    `<button type="button" class="opt" data-mod="${k}" aria-pressed="${st.mod===k}"><span class="chk"></span><b>${m.curto||m.nome}</b><span>${m.desc}</span></button>`).join('');
+}
+function renderDias(){
+  const meses = [...new Set(dias.map(d=>MESES[d.getMonth()]))];
+  $('#mesLabel').textContent = meses.join(' / ');
+  $('#days').innerHTML = dias.map((d,i)=>{
+    const hs = st.mod ? horarios(st.mod,d) : [];
+    const livres = hs.filter(x=>!x.lotado).length;
+    const rot = i===0 && iso(d)===iso(hoje) ? 'Hoje' : (iso(d)===iso(new Date(hoje.getTime()+864e5)) ? 'Amanhã' : DIAS_C[d.getDay()]);
+    const fer = feriado(d);
+    const em = fer ? 'feriado' : (!st.mod ? '&nbsp;' : (livres ? `${livres} horário${livres>1?'s':''}` : 'sem turma'));
+    return `<button type="button" class="day${fer?' fer':''}" data-i="${i}" aria-pressed="${st.dia===i}" ${fer || (st.mod && !livres) ? 'disabled':''} aria-label="${fmtDia(d)}${fer?', feriado, estúdio fechado':(st.mod?', '+(livres?livres+' horários livres':'sem horários'):'')}"><small>${rot}</small><b>${pad(d.getDate())}</b><em>${em}</em></button>`;
+  }).join('');
+}
+function renderSlots(){
+  const box = $('#slots');
+  if (st.dia===null || !st.mod){ box.innerHTML = '<p class="empty">Escolha um dia para ver os horários.</p>'; $('#vagasHint').textContent=''; return; }
+  const hs = horarios(st.mod, dias[st.dia]);
+  const grupos = [['Manhã',x=>+x.h.slice(0,2)<12],['Tarde',x=>{const H=+x.h.slice(0,2);return H>=12&&H<18}],['Noite',x=>+x.h.slice(0,2)>=18]];
+  box.innerHTML = grupos.map(([nome,f])=>{
+    const g = hs.filter(f); if(!g.length) return '';
+    return `<div class="period"><small>${nome}</small><div class="slots">${g.map(x=>
+      `<button type="button" class="slot" data-h="${x.h}" aria-pressed="${st.hora===x.h}" ${x.lotado?'disabled':''} aria-label="${fmtH(x.h)}${x.lotado?(x.passado?', encerrado':', lotado'):', '+x.vagas+(x.vagas>1?' vagas':' vaga')}"><b>${fmtH(x.h)}</b><span class="${x.vagas===1?'last':''}">${x.lotado?(x.passado?'encerrado':'lotado'):(x.vagas===1?'última vaga':x.vagas+' vagas')}</span></button>`).join('')}</div></div>`;
+  }).join('');
+  const livres = hs.filter(x=>!x.lotado).length;
+  $('#vagasHint').textContent = `${livres} de ${hs.length} com vaga`;
+}
+
+function msg(){
+  const m = MODS[st.mod], d = dias[st.dia], nome = $('#nome').value.trim();
+  const t = TIPOS[st.tipo];
+  let s = st.tipo==='reposicao'
+    ? `Olá! Sou aluna(o) e quero agendar uma reposição de ${m.nome} ${[0,6].includes(d.getDay())?'no':'na'} ${fmtDia(d)}, às ${fmtH(st.hora)}.`
+    : `Olá! Quero agendar uma ${t.label} de ${m.nome} ${[0,6].includes(d.getDay())?'no':'na'} ${fmtDia(d)}, às ${fmtH(st.hora)}.`;
+  if (nome) s += ` Meu nome é ${nome}.`;
+  if ($('#dor').checked) s += ' Tenho uma lesão/dor que gostaria de comentar com a instrutora.';
+  return s;
+}
+function setTxt(id, v){ const el=$(id); const novo = v||'—'; if (el.textContent!==novo){ el.textContent=novo; el.classList.toggle('pending',!v); if(v){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');} } }
+
+function update(){
+  ['#st1','#st2','#st3','#st4'].forEach((id,i)=>{
+    const done = [st.mod, st.dia!==null, st.hora, st.hora && $('#nome').value.trim()][i];
+    const unlocked = [true, !!st.mod, st.dia!==null, !!st.hora][i];
+    $(id).classList.toggle('done', !!done);
+    $(id).classList.toggle('locked', !unlocked);
+  });
+  document.querySelectorAll('.seg button').forEach(b=>b.setAttribute('aria-pressed', b.dataset.tipo===st.tipo));
+  const t = TIPOS[st.tipo];
+  setTxt('#rAula', st.mod ? `${MODS[st.mod].curto||MODS[st.mod].nome} · ${t.label}` : '');
+  setTxt('#rDia', st.dia!==null ? fmtDia(dias[st.dia]).replace(/^./,c=>c.toUpperCase()) : '');
+  setTxt('#rHora', st.hora ? `${fmtH(st.hora)} · 50 min` : '');
+  setTxt('#rValor', st.mod ? (t.valor || `R$ ${t.preco(st.mod)}`) : '');
+  const ok = st.mod && st.dia!==null && st.hora;
+  const btn = $('#btnWa');
+  if (ok){ const m = msg(); $('#rMsg').textContent = m; btn.href = waLink(m); btn.setAttribute('aria-disabled','false'); $('#btnTxt').textContent='Agendar pelo WhatsApp'; }
+  else { $('#rMsg').textContent = 'Escolha a aula, o dia e o horário para montar sua mensagem.'; btn.href='#agenda'; btn.setAttribute('aria-disabled','true');
+    $('#btnTxt').textContent = !st.mod ? 'Escolha a aula' : st.dia===null ? 'Escolha o dia' : 'Escolha o horário'; }
+}
+function goTo(id){ if (matchMedia('(max-width:980px)').matches){ const el=$(id); const y = el.getBoundingClientRect().top + scrollY - 84; scrollTo({top:y, behavior:'smooth'}); } }
+
+$('#opts').addEventListener('click', e=>{ const b=e.target.closest('.opt'); if(!b) return;
+  st.mod=b.dataset.mod;
+  if (st.dia!==null && !horarios(st.mod,dias[st.dia]).some(x=>!x.lotado)) st.dia=null;
+  if (st.hora && (st.dia===null || horarios(st.mod,dias[st.dia]).find(x=>x.h===st.hora)?.lotado!==false)) st.hora=null;
+  renderOpts(); renderDias(); renderSlots(); update(); goTo('#st2'); });
+document.querySelector('.seg').addEventListener('click', e=>{ const b=e.target.closest('button'); if(!b) return; st.tipo=b.dataset.tipo; update(); });
+$('#days').addEventListener('click', e=>{ const b=e.target.closest('.day'); if(!b||b.disabled) return;
+  st.dia=+b.dataset.i; st.hora=null; renderDias(); renderSlots(); update(); goTo('#st3'); });
+$('#slots').addEventListener('click', e=>{ const b=e.target.closest('.slot'); if(!b||b.disabled) return;
+  st.hora=b.dataset.h; renderSlots(); update(); goTo('#st4'); });
+$('#nome').addEventListener('input', update);
+$('#dor').addEventListener('change', update);
+$('#btnWa').addEventListener('click', e=>{ if ($('#btnWa').getAttribute('aria-disabled')==='true'){ e.preventDefault();
+  const alvo = !st.mod ? '#st1' : st.dia===null ? '#st2' : '#st3'; const el=$(alvo);
+  el.classList.remove('shake'); void el.offsetWidth; el.classList.add('shake'); const y = el.getBoundingClientRect().top + scrollY - 90; scrollTo({top:y,behavior:'smooth'}); } });
+
+// botões "Agendar" das modalidades
+document.querySelectorAll('[data-pick]').forEach(b=>b.addEventListener('click',()=>{
+  const p=b.dataset.pick;
+  if (p==='experimental'){ st.tipo='experimental'; if(!st.mod) st.mod='reformer'; } else { st.mod=p; }
+  st.dia=null; st.hora=null; renderOpts(); renderDias(); renderSlots(); update();
+  $('#agenda').scrollIntoView({behavior:'smooth'});
+}));
+
+// próxima vaga no selo do hero
+(function(){ for (const [i,d] of dias.entries()){ const h = horarios('reformer',d).find(x=>!x.lotado); if(h){ const quando = iso(d)===iso(new Date(hoje.getTime()+864e5)) ? 'amanhã' : (iso(d)===iso(hoje)?'hoje':fmtDia(d).split(',')[0]); $('#badgeNext').textContent = `Próxima vaga: ${quando}, ${fmtH(h.h)}`; break; } } })();
+
+// planos: mensal x trimestral + links
+const tri = $('#tri');
+function renderPlanos(){
+  const on = tri.getAttribute('aria-checked')==='true';
+  document.querySelectorAll('.plan').forEach(p=>{
+    const b=p.querySelector('.price b'), m=+b.dataset.m, v= on? Math.round(m*0.9):m;
+    b.textContent=v; p.querySelector('.per').textContent = `≈ R$ ${(v/ +p.querySelector('.per').dataset.per).toFixed(0)} por aula${on?' · plano de 3 meses':''}`;
+    const a=p.querySelector('[data-plano]');
+    a.href = waLink(`Olá! Tenho interesse no plano ${a.dataset.plano}${on?' trimestral':' mensal'} (R$ ${v}/mês). Pode me passar os horários disponíveis?`);
+    a.target='_blank'; a.rel='noopener';
+  });
+}
+tri.addEventListener('click',()=>{ tri.setAttribute('aria-checked', tri.getAttribute('aria-checked')!=='true'); renderPlanos(); });
+
+// horário de funcionamento: aberto agora?
+(function(){
+  const now=new Date(), d=now.getDay(), m=now.getHours()*60+now.getMinutes();
+  const H={1:[390,1260],2:[390,1260],3:[390,1260],4:[390,1260],5:[390,1200],6:[480,720]};
+  const li=document.querySelector(`#hours li[data-d="${d}"]`); if(li) li.classList.add('today');
+  const s=$('#status'); const r=H[d];
+  if (r && m>=r[0] && m<r[1]){ s.textContent='Aberto agora'; s.classList.add('on'); }
+  else { s.textContent='Fechado agora'; s.classList.add('off'); }
+})();
+
+// header, fab, reveal
+const hdr=$('#topo'), fab=$('#fab'), ag=$('#agenda');
+addEventListener('scroll',()=>{ hdr.classList.toggle('scrolled', scrollY>10);
+  const r=ag.getBoundingClientRect(); fab.classList.toggle('show', scrollY>500 && (r.top>innerHeight || r.bottom<0)); },{passive:true});
+requestAnimationFrame(()=>$('#heroArch').classList.add('in'));
+
+renderOpts(); renderDias(); renderSlots(); update(); renderPlanos();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

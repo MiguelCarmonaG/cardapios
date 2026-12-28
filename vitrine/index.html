@@ -2,465 +2,81 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" type="image/png" sizes="32x32" href="img/logo-mc-32.png">
 <link rel="apple-touch-icon" href="img/logo-mc-180.png">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MC Studio · sites e cardápios com a cara da sua casa</title>
-<meta name="description" content="Modelos de site e cardápio digital para pequenos negócios de São Paulo: cardápio em feed, pilates, barbearia, restaurante, padaria, personal e clínica. Personalizamos com a sua marca, pronto em até 5 dias.">
-<meta property="og:title" content="Site ou cardápio da sua casa, com a sua cara, pronto em até 5 dias">
-<meta property="og:description" content="Veja 7 modelos navegáveis e escolha o seu. Agenda e pedidos pelo WhatsApp, cardápio com QR, Google Maps e Instagram.">
+<title>MC Studio · sites e cardápios para negócios de bairro em São Paulo</title>
+<meta name="description" content="Site ou cardápio da sua casa, com a sua cara, pronto em até 5 dias úteis. Escolha o seu segmento e veja os modelos.">
+<meta property="og:title" content="MC Studio · sites e cardápios para negócios de bairro em São Paulo">
+<meta property="og:description" content="Site ou cardápio da sua casa, com a sua cara, pronto em até 5 dias úteis. Escolha o seu segmento e veja os modelos.">
 <meta property="og:image" content="https://miguelcarmonag.github.io/cardapios/vitrine/img/og.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --ink:#17140f; --ink2:#4a443a; --muted:#6f6758; --paper:#f6f1e7; --paper2:#efe7d8; --card:#fffdf8;
-  --line:#e2d8c5; --accent:#b93c14; --accent-ink:#ffffff; --green:#1f6f4a;
-  --r:18px; --max:1180px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Schibsted Grotesk",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
-a{color:inherit}
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--ink:#17140f;--ink2:#4a443a;--muted:#5f584b;--paper:#f6f1e7;--paper2:#efe7d8;--card:#fffdf8;--line:#e2d8c5;--accent:#b93c14;--r:18px;--max:1180px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased;font-size:16px}
+img{max-width:100%;display:block}a{color:inherit}h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
-h1,h2,h3{text-wrap:balance}p{text-wrap:pretty}
 .serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
-
-/* topo */
-header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.86);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
-header.top.scrolled{border-bottom-color:var(--line)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,231,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;letter-spacing:-.01em}
-.brand-mark{width:34px;height:34px;border-radius:50%;display:block;flex:none}
-.brand small{font-weight:500;color:var(--ink2)}
-@media (max-width:420px){.brand small{display:none}}
-.top nav{display:flex;gap:26px;font-size:1rem}
-.top nav a{text-decoration:none;color:var(--ink2)}
-.top nav a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:600 1rem/1 "Schibsted Grotesk",sans-serif;border-radius:999px;padding:15px 24px;transition:transform .15s ease, box-shadow .2s ease, background .2s}
-.btn:active{transform:scale(.98)}
-.btn-wa{background:var(--ink);color:#fff;box-shadow:0 10px 24px -12px rgba(23,20,15,.6)}
-.btn-wa:hover{background:#000;box-shadow:0 14px 30px -12px rgba(23,20,15,.7)}
-.btn-wa svg{flex:none}
-.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.btn-ghost:hover{background:var(--ink);color:#fff}
-.btn-sm{padding:11px 16px;font-size:.92rem}
-
-/* hero */
-.hero{padding:70px 0 40px;position:relative;overflow:hidden}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;color:var(--ink2);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(31,111,74,.15)}
-.hero h1{font-size:clamp(2.7rem,7.4vw,6.2rem);line-height:.96;margin:22px 0 22px;max-width:14ch}
-.hero h1 em{font-style:italic;color:var(--accent)}
-.hero p.lead{font-size:clamp(1.08rem,1.6vw,1.3rem);color:var(--ink2);max-width:42ch}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero-facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:34px;font-size:.95rem;color:var(--ink2)}
-.hero-facts span{display:flex;align-items:center;gap:8px}
-.hero-facts svg{color:var(--accent)}
-
-/* tira de miniaturas no hero */
-.strip{margin-top:54px;display:flex;gap:16px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.strip-track{display:flex;gap:16px;animation:slide 60s linear infinite;flex:none}
-.strip:hover .strip-track{animation-play-state:paused}
-.phone{width:170px;flex:none;border-radius:26px;background:#111;padding:7px;box-shadow:0 18px 40px -20px rgba(0,0,0,.45)}
-.phone img{height:auto;border-radius:20px;aspect-ratio:390/760;object-fit:cover;object-position:top;width:100%;background:#ddd}
-@keyframes slide{to{transform:translateX(calc(-100% - 16px))}}
-@media (prefers-reduced-motion:reduce){.strip-track{animation:none}}
-
-
-.hero-grid{display:block}
-.fan{display:none}
-@media (min-width:1100px){
-  .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-  .fan{display:block;position:relative;height:560px}
-  .fan a{position:absolute;top:50%;width:210px;border-radius:30px;background:#111;padding:8px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);transition:box-shadow .25s}
-  .fan a img{height:auto;border-radius:23px;aspect-ratio:390/760;object-fit:cover;object-position:top;width:100%}
-  .fan a:nth-child(1){left:0;transform:translateY(-46%) rotate(-7deg)}
-  .fan a:nth-child(2){left:50%;transform:translate(-50%,-54%);z-index:2}
-  .fan a:nth-child(3){right:0;transform:translateY(-44%) rotate(6deg)}
-  .fan a:hover{box-shadow:0 36px 70px -26px rgba(0,0,0,.7)}
-  .strip{display:none}
-}
-section{padding:84px 0}
-.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:18px;margin-bottom:38px}
-.sec-head h2{font-size:clamp(2.1rem,4.6vw,3.6rem);line-height:1;max-width:18ch}
-.sec-head p{color:var(--ink2);max-width:46ch}
-.kicker{font-size:.85rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
-
-/* cards demos */
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.demo{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;transition:box-shadow .25s ease,border-color .25s ease}
-.demo:hover{box-shadow:0 24px 50px -28px rgba(23,20,15,.45);border-color:#cbbfa8}
-.shot{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--paper2)}
-.shot img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform 1.2s ease}
-.demo:hover .shot img{transform:scale(1.03)}
-.shot .tag{position:absolute;left:12px;top:12px;background:rgba(255,253,248,.94);color:var(--ink);font-size:.78rem;font-weight:700;padding:6px 10px;border-radius:999px}
-.shot .mini{position:absolute;right:12px;bottom:-14px;width:27%;border-radius:14px;border:5px solid #111;box-shadow:0 12px 30px -12px rgba(0,0,0,.5);overflow:hidden;background:#111}
-.shot .mini img{aspect-ratio:390/700;height:auto}
-.demo.wide{grid-column:1/-1;flex-direction:row}
-.demo.wide .shot{flex:1.4;aspect-ratio:auto;min-height:360px}
-.demo.wide .demo-body{flex:1;padding:34px;justify-content:center}
-.demo.wide h3{font-size:2.4rem}
-@media (max-width:760px){.demo.wide{flex-direction:column}.demo.wide .shot{aspect-ratio:4/3;min-height:0}.demo.wide .demo-body{padding:22px}.demo.wide h3{font-size:1.7rem}}
-.demo-body{padding:22px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.demo-body h3{font-size:1.7rem;line-height:1.05}
-.demo-body p{color:var(--ink2);font-size:1rem}
-.feats{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
-.feats li{list-style:none;font-size:.82rem;font-weight:600;color:var(--ink2);background:var(--paper);border:1px solid var(--line);padding:4px 9px;border-radius:999px}
-.open{margin-top:auto;padding-top:10px;display:flex;align-items:center;gap:8px;font-weight:700;color:var(--ink)}
-.open svg{transition:transform .2s}
-.demo:hover .open svg{transform:translateX(4px)}
-
-/* personalizar */
-.custom{background:var(--ink);color:#f3ede1;border-radius:32px;margin:0 14px;padding:84px 0}
-.custom .sec-head p{color:#cfc6b5}
-.custom .kicker{color:#ff8a5c}
-.swatches{display:flex;gap:6px;margin-top:12px}
-.swatches i{width:22px;height:22px;border-radius:50%;display:block;border:2px solid #221e17;box-shadow:0 0 0 1px #4a4338}
-
-
-.custom-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start}
-.custom-intro h2{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1;margin-bottom:16px}
-.custom-intro p{color:#cfc6b5;max-width:40ch}
-.clist{display:grid;gap:0}
-.clist>div{display:grid;grid-template-columns:200px 1fr;gap:18px;padding:18px 0;border-top:1px solid #3a342b}
-.clist>div:last-child{border-bottom:1px solid #3a342b}
-.clist dt{font-weight:600;color:#fff}
-.clist dd{color:#cfc6b5}
-.tryout{margin-top:30px;display:flex;gap:22px;align-items:flex-start;flex-wrap:wrap}
-.tryout .swatches{display:flex;flex-direction:column;gap:10px;margin:0}
-.tryout .swatches button{width:34px;height:34px;border-radius:50%;background:var(--c);border:3px solid #17140f;box-shadow:0 0 0 1.5px #5a5245;cursor:pointer;transition:box-shadow .2s}
-.tryout .swatches button[aria-pressed="true"]{box-shadow:0 0 0 2.5px #fff}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.mock{width:230px;background:#fbf8f2;color:#1b1813;border-radius:22px;padding:16px;border:6px solid #000;font-size:.8rem}
-.mock-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
-.mock-top span{font-size:.68rem;color:var(--m);font-weight:700;transition:color .25s}
-.mock-title{font-size:1.5rem;line-height:1;margin-bottom:10px}
-.mock-days,.mock-slots{display:flex;gap:6px;margin-bottom:10px}
-.mock-days span{flex:1;text-align:center;border:1px solid #e3dccd;border-radius:10px;padding:5px 0;font-size:.66rem;line-height:1.2}
-.mock-slots span{flex:1;text-align:center;border:1px solid #e3dccd;border-radius:999px;padding:5px 0;font-size:.66rem}
-.mock .on{background:var(--m);border-color:var(--m);color:#fff;transition:background .25s}
-.mock .off{text-decoration:line-through;color:#a59d8e}
-.mock-btn{background:var(--m);color:#fff;text-align:center;border-radius:999px;padding:10px;font-weight:700;transition:background .25s}
-.mock-cap{margin-top:8px;font-size:.68rem;color:#6f6758;text-align:center}
-@media (max-width:980px){.custom-grid{grid-template-columns:1fr;gap:36px}}
-@media (max-width:680px){.clist>div{grid-template-columns:1fr;gap:4px}}
-
-/* passos */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1.5px solid var(--ink)}
-.step{padding:24px 28px 8px 0}
-.step + .step{padding-left:28px;border-left:1px solid var(--line)}
-.step .n{font-weight:700;font-size:.9rem;color:var(--accent);display:block;margin-bottom:10px}
-.step h3{font-size:1.25rem;margin-bottom:8px}
-.step p{color:var(--ink2)}
-
-/* preço */
-.pricebox{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:stretch}
-.price{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:34px}
-.price.hi{background:var(--accent);color:#fff;border-color:var(--accent)}
-.price .lbl{font-size:.85rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
-.price .val{font-family:"Instrument Serif",serif;font-size:clamp(3.4rem,7vw,5rem);line-height:1;margin:14px 0 6px}
-.price .val small{font-family:"Schibsted Grotesk",sans-serif;font-size:1rem;font-weight:600;opacity:.9}
-.price ul{list-style:none;margin:18px 0 26px;display:grid;gap:9px}
-.price li{display:flex;gap:10px;align-items:flex-start}
-.price li svg{flex:none;margin-top:3px}
-.price.hi .btn-wa{background:#fff;color:var(--ink)}
-.price.hi .btn-wa:hover{background:var(--paper)}
-.price h3{font-size:1.9rem;line-height:1.05;margin:10px 0 10px}
-.price p{color:var(--ink2)}
-.more{margin-top:18px;color:var(--ink2)}
-.more a{color:var(--ink);font-weight:600}
-
-/* honestidade */
-.honest{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;background:var(--paper2);border-radius:var(--r);padding:30px}
-.honest svg{color:var(--ink)}
-.honest h3{font-size:1.2rem;margin-bottom:6px}
-.honest p{color:var(--ink2)}
-
-/* faq */
-.faq{max-width:820px}
-.faq details{border-top:1px solid var(--line);padding:20px 0}
-.faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:16px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--accent);transition:transform .2s}
-.faq details[open] summary::after{transform:rotate(45deg)}
-.faq details p{color:var(--ink2);margin-top:10px;max-width:65ch}
-
-/* final */
-.final{text-align:center;padding:100px 0 110px}
-.final h2{font-size:clamp(2.4rem,6vw,4.8rem);line-height:1;max-width:16ch;margin:0 auto 18px}
-.final p{color:var(--ink2);max-width:44ch;margin:0 auto 30px}
-footer{border-top:1px solid var(--line);padding:30px 0 100px;font-size:.92rem;color:var(--muted)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600}
+.brand img{width:34px;height:34px;border-radius:50%}
+.brand small{font-weight:500;color:var(--ink2);font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;text-decoration:none;font:600 1rem/1.1 "Schibsted Grotesk",sans-serif;border-radius:999px;padding:15px 24px;transition:background .2s, box-shadow .2s}
+.btn-wa{background:var(--ink);color:#fff;box-shadow:0 10px 24px -12px rgba(23,20,15,.6)}.btn-wa:hover{background:#000}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn-ghost:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:11px 16px;font-size:.95rem}
+section{padding:80px 0}
+.kicker{font-size:.88rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2.serif{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.02;margin-bottom:14px}
+.sub{color:var(--ink2);max-width:52ch;font-size:1.06rem}
+footer{border-top:1px solid var(--line);padding:30px 0 110px;font-size:.95rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.float{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}.float .btn{width:100%;padding:17px}
+@media (max-width:680px){section{padding:60px 0}.float{display:block}.top .btn-sm span{display:none}.brand small{display:none}}
 
-/* botão flutuante celular */
-.float{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none}
-.float .btn{width:100%;padding:17px}
-
-
-@media (max-width:980px){
-  .grid{grid-template-columns:repeat(2,1fr)}
-  .pricebox{grid-template-columns:1fr}
-}
-@media (max-width:680px){
-  .top nav{display:none}
-  .hero{padding:44px 0 20px}
-  section{padding:64px 0}
-  .grid,.steps{grid-template-columns:1fr}
-  .step,.step + .step{padding:20px 0 12px;border-left:0;border-bottom:1px solid var(--line)}
-  .custom{margin:0 8px;border-radius:24px;padding:64px 0}
-  .phone{width:128px;border-radius:20px;padding:5px}
-  .phone img{border-radius:16px}
-  .honest{grid-template-columns:1fr;padding:24px}
-  .float{display:block}
-  .top .btn-sm span{display:none}
-}
+.hero{padding:60px 0 30px}
+.hero h1{font-size:clamp(2.8rem,7vw,5.6rem);line-height:.96;margin-bottom:18px}
+.hero p{font-size:clamp(1.08rem,1.6vw,1.3rem);color:var(--ink2);max-width:46ch}
+.segs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.seg{display:grid;grid-template-columns:1fr 120px;gap:16px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 22px 0 24px;text-decoration:none;min-height:220px;overflow:hidden;transition:border-color .2s, box-shadow .2s}
+.seg:hover{border-color:#bfb299;box-shadow:0 24px 48px -30px rgba(0,0,0,.45)}
+.seg .txt{align-self:start;padding-bottom:24px}
+.seg h2{font-family:"Instrument Serif",serif;font-weight:400;font-size:2.1rem;line-height:1;margin-bottom:10px}
+.seg p{color:var(--ink2);font-size:1rem}
+.seg .go{display:inline-block;margin-top:14px;font-weight:700}
+.seg .ph{background:#111;border-radius:18px 18px 0 0;padding:6px 6px 0;align-self:end}
+.seg .ph img{border-radius:13px 13px 0 0;aspect-ratio:390/560;object-fit:cover;object-position:top;width:100%;height:auto}
+.how{display:grid;grid-template-columns:repeat(3,1fr);border-top:1.5px solid var(--ink);margin-top:26px}
+.how div{padding:20px 24px 6px 0}.how div+div{padding-left:24px;border-left:1px solid var(--line)}
+.how b{display:block;color:var(--accent);font-size:.92rem;margin-bottom:6px}
+.how p{color:var(--ink2)}
+.sig{background:var(--paper2);border-radius:var(--r);padding:28px;margin-top:40px;display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center}
+.sig img{width:56px;height:56px;border-radius:50%}.sig h3{font-size:1.2rem;margin-bottom:4px}.sig p{color:var(--ink2)}
+@media (max-width:980px){.segs{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){.segs{grid-template-columns:1fr;gap:14px}.seg{min-height:0;grid-template-columns:1fr 96px;padding:20px 18px 0 20px}.seg h2{font-size:1.8rem}.how{grid-template-columns:1fr}.how div,.how div+div{padding:16px 0 8px;border-left:0;border-bottom:1px solid var(--line)}.sig{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-
-<header class="top" id="top">
-  <div class="wrap">
-    <a class="brand" href="#" aria-label="MC Studio, início">
-      <img class="brand-mark" src="img/logo-mc-96.png" alt="" width="34" height="34">
-      <span>MC Studio <small>· sites e cardápios</small></span>
-    </a>
-    <nav aria-label="Seções">
-      <a href="#modelos">Modelos</a>
-      <a href="#personalizar">O que muda</a>
-      <a href="#como">Como funciona</a>
-      <a href="#preco">Preço</a>
-    </nav>
-    <a class="btn btn-wa btn-sm wa" data-msg="Oi! Vi a vitrine de modelos e quero um site/cardápio para o meu negócio." href="#">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-      <span>Falar no WhatsApp</span>
-    </a>
-  </div>
-</header>
-
+<header class="top"><div class="wrap">
+  <a class="brand" href="#" aria-label="MC Studio, início"><img src="img/logo-mc-96.png" alt="" width="34" height="34"><span>MC Studio <small>· sites e cardápios</small></span></a>
+  <a class="btn btn-wa btn-sm" href="https://wa.me/5511987905699?text=Oi%21%20Vi%20a%20vitrine%20do%20MC%20Studio%20e%20quero%20um%20site/card%C3%A1pio%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span>Falar no WhatsApp</span></a>
+</div></header>
 <main>
-<section class="hero">
-  <div class="wrap hero-grid">
-   <div>
-    <span class="eyebrow"><span class="dot" aria-hidden="true"></span> Para negócios de bairro em São Paulo</span>
-    <h1 class="serif">Site ou cardápio da sua casa, <em>com a sua cara</em>, pronto em até 5 dias.</h1>
-    <p class="lead">Escolha um dos modelos abaixo, navegue como se fosse o seu cliente e diga o que quer mudar. A gente troca cores, fotos, textos, cardápio e horários, e liga tudo ao seu WhatsApp.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-wa wa" data-msg="Oi! Vi a vitrine de modelos e quero um site/cardápio para o meu negócio." href="#">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-        Quero o meu
-      </a>
-      <a class="btn btn-ghost" href="#modelos">Ver os modelos</a>
-    </div>
-    <div class="hero-facts">
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Agenda e pedidos pelo WhatsApp</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Feito para abrir bem no celular</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Sem mensalidade obrigatória</span>
-      <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Feito com ajuda de IA, revisado por uma pessoa</span>
-    </div>
-   </div>
-   <div class="fan" aria-label="Três dos modelos no celular">
-     <a href="pilates/"><img src="img/pilates-mobile.jpg" alt="Modelo de estúdio de pilates no celular" width="390" height="760"></a>
-     <a href="restaurante/"><img src="img/restaurante-mobile.jpg" alt="Modelo de cardápio de restaurante no celular" width="390" height="760"></a>
-     <a href="feed/"><img src="img/feed-mobile.jpg" alt="Modelo de cardápio em feed no celular" width="390" height="760"></a>
-   </div>
-  </div>
-  <div class="strip" aria-hidden="true">
-    <div class="strip-track" id="track"></div>
-  </div>
-</section>
-
-<section id="modelos">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="kicker">Modelos navegáveis</div>
-        <h2 class="serif">Sete casas de exemplo. Clique e use como cliente.</h2>
-      </div>
-      <p>Os negócios são fictícios: nomes, textos e preços servem só para mostrar como fica. No seu, entram a sua marca, as suas fotos e os seus preços.</p>
-    </div>
-    <div class="grid" id="grid"></div>
-  </div>
-</section>
-
-<section id="personalizar" class="custom">
-  <div class="wrap custom-grid">
-    <div class="custom-intro">
-      <h2 class="serif">Tudo o que o seu cliente vê muda para a sua marca.</h2>
-      <p>O modelo é só o ponto de partida. Dá para pegar o layout de um nicho com as cores de outro. Teste aqui: toque numa cor.</p>
-      <div class="tryout" aria-label="Exemplo de troca de cor">
-        <div class="swatches" role="group" aria-label="Escolher cor de exemplo">
-          <button type="button" data-c="#7d8f6e" data-n="Sálvia" aria-pressed="true" style="--c:#7d8f6e"><span class="sr">Sálvia</span></button>
-          <button type="button" data-c="#b0812f" data-n="Latão" aria-pressed="false" style="--c:#b0812f"><span class="sr">Latão</span></button>
-          <button type="button" data-c="#7a2331" data-n="Vinho" aria-pressed="false" style="--c:#7a2331"><span class="sr">Vinho</span></button>
-          <button type="button" data-c="#1d5c5a" data-n="Petróleo" aria-pressed="false" style="--c:#1d5c5a"><span class="sr">Petróleo</span></button>
-          <button type="button" data-c="#d9481f" data-n="Tomate" aria-pressed="false" style="--c:#d9481f"><span class="sr">Tomate</span></button>
-        </div>
-        <div class="mock" id="mock" style="--m:#7d8f6e">
-          <div class="mock-top"><b>Sua Casa</b><span>Aberto agora</span></div>
-          <div class="mock-title serif">Reserve sua aula</div>
-          <div class="mock-days"><span>seg<br><b>4</b></span><span class="on">ter<br><b>5</b></span><span>qua<br><b>6</b></span><span>qui<br><b>7</b></span></div>
-          <div class="mock-slots"><span>07:00</span><span class="on">08:00</span><span class="off">09:00</span><span>18:00</span></div>
-          <div class="mock-btn">Agendar pelo WhatsApp</div>
-          <div class="mock-cap" id="mockcap">Cor: Sálvia</div>
-        </div>
-      </div>
-    </div>
-    <dl class="clist">
-      <div><dt>Cores, fontes e logo</dt><dd>A paleta segue a sua marca. Sem logo? Fazemos uma versão simples em texto.</dd></div>
-      <div><dt>Fotos de verdade</dt><dd>Entram as fotos da sua casa, dos seus pratos e da sua equipe. Se faltar, a gente orienta como tirar no celular.</dd></div>
-      <div><dt>Cardápio e preços</dt><dd>Categorias, selos (vegetariano, sem glúten) e pedido montado direto no WhatsApp, com QR para a mesa.</dd></div>
-      <div><dt>Agenda pelo WhatsApp</dt><dd>O cliente escolhe serviço, dia e horário. A mensagem chega pronta no seu WhatsApp e você só confirma.</dd></div>
-      <div><dt>Google Maps</dt><dd>Botão "como chegar" com o seu endereço e horário de funcionamento com aviso de aberto ou fechado.</dd></div>
-      <div><dt>Instagram</dt><dd>Link para o seu perfil. O site serve de link na bio.</dd></div>
-      <div><dt>Domínio próprio</dt><dd>Pode ficar no seu endereço (ex.: suacasa.com.br). O domínio fica no seu nome e é pago à parte, direto no registro.br.</dd></div>
-      <div><dt>Textos e seções</dt><dd>Serviços, planos, equipe, FAQ, encomendas: entra o que a sua casa precisa e sai o que não faz sentido.</dd></div>
-    </dl>
-  </div>
-</section>
-
-<section id="como">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        
-        <h2 class="serif">Três passos, sem reunião longa.</h2>
-      </div>
-      <p>Você resolve tudo pelo WhatsApp. O prazo de 5 dias úteis conta a partir do dia em que você manda fotos e preços.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><span class="n">Passo 1 · hoje</span><h3>Escolha um modelo</h3><p>Mande no WhatsApp qual modelo gostou, o nome da casa, o Instagram e o que quer no site.</p></div>
-      <div class="step"><span class="n">Passo 2 · quando puder</span><h3>Mande fotos e preços</h3><p>Fotos, cardápio ou lista de serviços, horários e endereço. Pode ser foto do cardápio de papel.</p></div>
-      <div class="step"><span class="n">Passo 3 · até 5 dias úteis</span><h3>Aprove e entre no ar</h3><p>Em até 5 dias úteis depois de receber fotos e preços, seu site está no ar. Você revisa antes, e até 2 rodadas de ajustes estão inclusas.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="preco" style="padding-top:10px">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        
-        <h2 class="serif">Começa simples. Cresce se você quiser.</h2>
-      </div>
-    </div>
-    <div class="pricebox">
-      <div class="price hi">
-        <div class="lbl">Cardápio ou página digital</div>
-        <div class="val">a partir de R$290</div>
-        <ul>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Página da sua casa com a sua marca, feita para celular</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Cardápio, serviços ou agenda com mensagem pronta no WhatsApp</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>QR Code para mesa, balcão ou recepção</li>
-          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No ar em até 5 dias úteis, com 2 rodadas de ajustes</li>
-        </ul>
-        <a class="btn btn-wa wa" data-msg="Oi! Vi a vitrine e quero saber do digital a partir de R$290 para o meu negócio." href="#">Quero esse</a>
-      </div>
-      <div class="price">
-        <div class="lbl">Manutenção opcional</div>
-        <div class="val" style="font-size:clamp(2.8rem,5.5vw,4rem)">R$97<small> /mês</small></div>
-        <p>Mudou o preço, entrou prato novo, horário de feriado? Você manda no WhatsApp e a gente atualiza. Junto vem o <strong>relatório mensal de visitas do seu cardápio</strong> (contador instalado na entrega): você vê quais pratos chamam atenção (ou serviços, no caso de agenda) e quantos tocam em pedir.</p>
-        <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-ghost" href="feed/painel/">Ver um relatório de exemplo</a></div>
-      </div>
-    </div>
-    <p class="more">Site com várias páginas, cardápio impresso junto com o digital ou domínio próprio configurado: <a class="wa" data-msg="Oi! Vi a vitrine e queria um orçamento para um projeto maior." href="#">sob consulta</a>. O valor vai por escrito antes de começar.</p>
-
-    <div class="honest" style="margin-top:22px">
-      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-      <div>
-        <h3>Feito com ajuda de IA, revisado à mão</h3>
-        <p>Usamos inteligência artificial para acelerar o rascunho. Por isso o prazo é curto e o preço é justo. Depois, uma pessoa revisa cada texto, preço, horário e link antes de você receber. Nada de foto gerada por IA fingindo ser o seu prato ou o seu espaço.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="padding-top:20px">
-  <div class="wrap">
-    <div class="sec-head"><div><h2 class="serif">Perguntas comuns</h2></div></div>
-    <div class="faq">
-      <details><summary>Preciso pagar mensalidade?</summary><p>Não. O site fica no ar sem mensalidade obrigatória. Se você quiser que a gente cuide das mudanças (preço novo, prato novo, horário de feriado) e receber o relatório mensal de visitas do seu cardápio (contador instalado na entrega), a manutenção opcional custa R$97 por mês.</p></details>
-      <details><summary>E se eu não tiver fotos boas?</summary><p>A gente orienta como tirar com o celular, com luz de janela. Se preferir, o layout funciona bem sem foto nos itens. Não usamos foto de IA no lugar da sua.</p></details>
-      <details><summary>Como funciona a agenda pelo WhatsApp?</summary><p>Seu cliente escolhe o serviço, o dia e o horário no site e toca em um botão. O WhatsApp abre com a mensagem já escrita para o seu número. Você responde confirmando, do jeito que já faz hoje. Não precisa instalar nada.</p></details>
-      <details><summary>Posso mudar o modelo depois?</summary><p>Pode. Duas rodadas de ajustes antes de publicar estão inclusas. Depois de publicado, mudanças pequenas são combinadas à parte ou entram no plano mensal opcional.</p></details>
-      <details><summary>Como eu pago?</summary><p>Metade na aprovação do layout e metade na entrega, por Pix.</p></details>
-    </div>
-  </div>
-</section>
-
-<section class="final">
-  <div class="wrap">
-    <h2 class="serif">Gostou de algum? Manda o nome dele no WhatsApp.</h2>
-    <p>Feito por Miguel, de São Paulo. Quem responde no WhatsApp é quem faz o seu site, sem atendente nem robô no meio. Você recebe as perguntas que faltam e o prazo por escrito. Sem compromisso.</p>
-    <a class="btn btn-wa wa" data-msg="Oi! Vi a vitrine de modelos e quero um site/cardápio para o meu negócio." href="#">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-      Falar no WhatsApp
-    </a>
-  </div>
-</section>
+<section class="hero"><div class="wrap">
+  <div class="kicker">Site ou cardápio da sua casa, com a sua cara, pronto em até 5 dias úteis</div>
+  <h1 class="serif">Qual é o seu negócio?</h1>
+  <p>Escolha o seu segmento para ver os modelos feitos para ele, com preço e o que dá para mudar.</p>
+  <div class="segs"><a class="seg" href="barbearia/"><div class="txt"><h2>Barbearia</h2><p>Agenda de cortes e barbeiros direto no WhatsApp.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/barbearia-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a><a class="seg" href="pilates/"><div class="txt"><h2>Estúdio de pilates</h2><p>Aula experimental e agenda pelo WhatsApp.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/pilates-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a><a class="seg" href="restaurante/"><div class="txt"><h2>Restaurante</h2><p>Cardápio digital com QR e pedido no WhatsApp.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/restaurante-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a><a class="seg" href="padaria/"><div class="txt"><h2>Padaria e café</h2><p>Encomendas de bolo e cesta pelo WhatsApp.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/padaria-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a><a class="seg" href="personal/"><div class="txt"><h2>Personal e nutri</h2><p>Pacotes e agendamento de avaliação.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/personal-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a><a class="seg" href="clinica/"><div class="txt"><h2>Fisioterapia e estética</h2><p>Tratamentos, reembolso e agendamento.</p><span class="go">Ver modelos →</span></div><div class="ph"><img src="img/clinica-0-base.jpg" alt="" loading="lazy" width="390" height="760"></div></a></div>
+</div></section>
+<section style="padding-top:30px"><div class="wrap">
+  <h2 class="serif">Como funciona</h2>
+  <div class="how"><div><b>1 · Escolha</b><p>Veja os modelos do seu segmento e mande no WhatsApp o estilo que gostou.</p></div><div><b>2 · Envie</b><p>Fotos, preços, horários e endereço. Pode ser foto do cardápio de papel.</p></div><div><b>3 · No ar</b><p>Em até 5 dias úteis, com 2 rodadas de ajustes. A partir de R$290.</p></div></div>
+  <div class="sig"><img src="img/logo-mc-96.png" alt="" width="56" height="56"><div><h3>Feito por Miguel, de São Paulo</h3><p>Uso inteligência artificial para acelerar o rascunho e reviso à mão cada texto, preço e link. Quem responde no WhatsApp é quem faz o seu site.</p></div></div>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap">
-    <span>MC Studio · sites e cardápios · Feito por Miguel, de São Paulo</span>
-    <span>Os negócios dos modelos são fictícios. Fotos dos modelos: Unsplash (créditos em cada página).</span>
-  </div>
-</footer>
-
-<div class="float"><a class="btn btn-wa wa" data-msg="Oi! Vi a vitrine de modelos e quero um site/cardápio para o meu negócio." href="#">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
-  Quero um site assim</a></div>
-
-<script>
-const WHATSAPP = '5511987905699'; // 55 + DDD + número, só dígitos
-
-const DEMOS = [
-  {slug:'feed', nicho:'Cardápio em feed', nome:'Chapa Fina · smash &amp; fritas', desc:'O cardápio vira um feed: foto grande por prato, rolagem como numa rede social e categorias fixas no topo. Com exemplo do relatório mensal de visitas.', feats:['Feed de fotos','Pedido no WhatsApp','Painel do dono'], wide:true},
-  {slug:'pilates',    nicho:'Estúdio de pilates',   nome:'Linho &amp; Sálvia',    desc:'Agenda completa: o aluno escolhe a aula, o dia e o horário, e a reserva chega pronta no WhatsApp.', feats:['Agenda','Planos','Equipe','FAQ']},
-  {slug:'barbearia',  nicho:'Barbearia',            nome:'LATÃO Barbearia',  desc:'Serviços com preço e duração, escolha do barbeiro e horário. Soma o combo sozinho.', feats:['Agendamento','Barbeiros','Aberto agora','Galeria']},
-  {slug:'restaurante',nicho:'Restaurante',          nome:'Osteria Ferro &amp; Fico',desc:'Cardápio digital com categorias, busca e selos. O cliente monta o pedido e envia pelo WhatsApp. Com QR de mesa.', feats:['Cardápio','Pedido','QR Code','Selos']},
-  {slug:'padaria',    nicho:'Padaria e café',       nome:'Migalha Padaria &amp; Café',    desc:'Horário da próxima fornada, cardápio do balcão e encomenda de bolo e cesta de café pelo WhatsApp.', feats:['Fornadas','Encomendas','Cardápio','Horários']},
-  {slug:'personal',   nicho:'Personal e nutri',     nome:'Vértice · Treino &amp; Nutrição',   desc:'Página de serviços e pacotes com agendamento da avaliação, presencial ou online, já com o objetivo do aluno.', feats:['Pacotes','Método','Agendamento','FAQ']},
-  {slug:'clinica',    nicho:'Fisioterapia e estética',nome:'Alvéa · Fisioterapia &amp; Estética',  desc:'Tratamentos com filtro por categoria, equipe, reembolso e agendamento com o primeiro horário disponível.', feats:['Tratamentos','Equipe','Agendamento','FAQ']},
-];
-
-function waLink(msg){ return 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(msg); }
-document.querySelectorAll('a.wa').forEach(a => { a.href = waLink(a.dataset.msg); a.target = '_blank'; a.rel = 'noopener'; });
-
-const arrow = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-document.getElementById('grid').innerHTML = DEMOS.map(d => `
-  <a class="demo${d.wide?' wide':''}" href="${d.slug}/">
-    <div class="shot">
-      <img src="img/${d.slug}-desktop.jpg" alt="Prévia do modelo ${d.nicho}: ${d.nome}" loading="lazy" width="1200" height="900">
-      <span class="tag">${d.nicho}</span>
-      <span class="mini"><img src="img/${d.slug}-mobile.jpg" alt="" loading="lazy" width="390" height="700"></span>
-    </div>
-    <div class="demo-body">
-      <h3 class="serif">${d.nome}</h3>
-      <p>${d.desc}</p>
-      <ul class="feats">${d.feats.map(f=>`<li>${f}</li>`).join('')}</ul>
-      <span class="open">Abrir o modelo ${arrow}</span>
-    </div>
-  </a>`).join('');
-
-const phones = DEMOS.map(d => `<div class="phone"><img src="img/${d.slug}-mobile.jpg" alt="" width="390" height="760"></div>`).join('');
-const track = document.getElementById('track');
-track.innerHTML = phones + phones;
-track.parentElement.insertAdjacentHTML('beforeend', `<div class="strip-track" aria-hidden="true">${phones + phones}</div>`);
-
-
-document.querySelectorAll('.tryout .swatches button').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.tryout .swatches button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  document.getElementById('mock').style.setProperty('--m', b.dataset.c);
-  document.getElementById('mockcap').textContent = 'Cor: ' + b.dataset.n;
-}));
-const hdr = document.getElementById('top');
-addEventListener('scroll', () => hdr.classList.toggle('scrolled', scrollY > 8), {passive:true});
-
-</script>
+<footer><div class="wrap"><span>MC Studio · sites e cardápios · Feito por Miguel, de São Paulo</span><span>Os negócios dos modelos são fictícios. Fotos: Unsplash (créditos em cada modelo).</span></div></footer>
+<div class="float"><a class="btn btn-wa" href="https://wa.me/5511987905699?text=Oi%21%20Vi%20a%20vitrine%20do%20MC%20Studio%20e%20quero%20um%20site/card%C3%A1pio%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Falar no WhatsApp</a></div>
 </body>
 </html>
