@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%227%22 fill=%22%23151412%22/%3E%3Ccircle cx=%2210%22 cy=%226%22 r=%222%22 fill=%22%23f3f2ee%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alvéolo · cestas de café da manhã e pão de 36 horas · Vila Madalena</title>
+<meta name="description" content="Cestas de café da manhã com pão de fermentação longa. Complete uma frase e o pedido vai pronto para o WhatsApp.">
+<meta name="theme-color" content="#f3f2ee">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#f3f2ee;--tinta:#151412;--cinza:#5f5c55;--fio:#d3d0c7;--azul:#2438c9;--serif:'Instrument Serif',Georgia,serif;--sans:'Instrument Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--mc-bar,0px);-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--papel);color:var(--tinta);font-size:16px;line-height:1.55;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+img{height:auto}
+input,select,button{font:inherit;color:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--azul);outline-offset:4px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1;text-wrap:balance}
+h2{font-size:clamp(46px,9vw,92px);letter-spacing:-.02em}
+
+.hero{min-height:calc(100svh - var(--mc-bar,0px));display:flex;flex-direction:column}
+.hero header{display:flex;justify-content:space-between;align-items:center;padding:18px 22px 0;font-size:14px}
+.hero header a{font-weight:600;text-underline-offset:5px}
+.hero h1{font-size:34.5vw;letter-spacing:-.055em;line-height:.9;text-align:center;margin-top:5vh;white-space:nowrap}
+.pao{overflow:hidden;flex:1;display:flex;align-items:center;justify-content:center;min-height:220px}
+.pao img{width:128%;max-width:none;mix-blend-mode:multiply;aspect-ratio:3/2;object-fit:cover;object-position:50% 62%;filter:brightness(1.07) contrast(1.04);-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 26%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent),linear-gradient(transparent,#000 26%,#000 92%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.hero .pe{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:14px 22px 24px;border-top:1px solid var(--tinta);margin:0 22px;padding-inline:0}
+.pe p{font-family:var(--serif);font-size:25px;line-height:1.1;max-width:17ch}
+.ir{flex:none;width:76px;height:76px;border-radius:50%;background:var(--tinta);color:var(--papel);display:grid;place-items:center;text-decoration:none}
+
+section{padding:88px 0}
+.lead{color:var(--cinza);max-width:42ch;margin-top:14px}
+
+.cesta{display:grid;gap:18px;padding:34px 0;border-top:1px solid var(--tinta)}
+.cesta figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cesta h3{font-size:46px}
+.cesta .v{font-family:var(--serif);font-style:italic;font-size:28px}
+.cesta ul{list-style:none;margin:16px 0 20px}
+.cesta li{padding:8px 0;border-bottom:1px solid var(--fio)}
+.esc{background:none;border:1px solid var(--tinta);border-radius:40px;padding:12px 22px;font-weight:600;cursor:pointer}
+.esc:hover{background:var(--tinta);color:var(--papel)}
+
+.tempo{background:var(--tinta);color:var(--papel)}
+.tempo .lead{color:#b9b5aa}
+.hora{font-family:var(--serif);font-size:clamp(120px,36vw,260px);line-height:.9;letter-spacing:-.04em;margin-top:34px}
+.hora small{font-size:.28em;font-style:italic;letter-spacing:0}
+.massa{width:100%;height:auto;margin:6px 0}
+.tempo input[type=range]{width:100%;appearance:none;-webkit-appearance:none;background:transparent;height:44px;cursor:pointer}
+.tempo input[type=range]::-webkit-slider-runnable-track{height:1px;background:var(--papel)}
+.tempo input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--papel);margin-top:-16px}
+.tempo input[type=range]::-moz-range-track{height:1px;background:var(--papel)}
+.marcas{display:flex;justify-content:space-between;font-size:13px;color:#b9b5aa}
+.etapa{font-family:var(--serif);font-size:30px;line-height:1.15;margin-top:22px;min-height:3.5em;max-width:24ch}
+
+.frase{font-family:var(--serif);font-size:clamp(34px,7.6vw,60px);line-height:1.65;margin-top:34px;max-width:19em}
+.frase select,.frase input{font-family:var(--serif);font-style:italic;font-size:1em;line-height:1.15;color:var(--azul);background:transparent;border:0;border-bottom:2px solid var(--azul);border-radius:0;max-width:100%;padding:0 2px}
+.frase select{appearance:none;-webkit-appearance:none;cursor:pointer;field-sizing:content;text-overflow:ellipsis}
+.frase input{width:10em;max-width:calc(100vw - 72px)}
+.nw{white-space:nowrap}
+.frase input.curto{width:6.5em}
+.frase input::placeholder{color:var(--azul);opacity:.45}
+.fecho{display:grid;gap:26px;margin-top:40px;border-top:1px solid var(--tinta);padding-top:26px}
+.total b{display:block;font:400 86px/1 var(--serif)}
+.total span{color:var(--cinza);font-size:14px}
+.msg{white-space:pre-line;color:var(--cinza);border-left:2px solid var(--azul);padding-left:16px}
+.enviar{display:block;text-align:center;background:var(--azul);color:#fff;text-decoration:none;border-radius:50px;padding:20px;font-weight:600;margin-top:18px}
+
+.visita{display:grid;gap:30px;border-top:1px solid var(--tinta);padding-top:34px}
+.visita h3{font-size:34px;margin-bottom:8px}
+.visita a{text-underline-offset:4px}
+footer{padding:0 0 46px;font-size:13px;color:var(--cinza)}
+footer p{margin-top:8px}
+
+@media (min-width:860px){
+  .hero header,.hero .pe{padding-inline:0;margin-inline:44px}
+  .hero h1{font-size:min(27vw,44vh);margin-top:2vh;position:relative;z-index:1}
+  .pao{margin-top:-9vh}
+  .pao img{width:auto;height:56vh}
+  .pe p{font-size:32px;max-width:none}
+  .cesta{grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+  .cesta:nth-of-type(even) figure{order:2}
+  .cesta figure img{aspect-ratio:5/4}
+  .cesta h3{font-size:68px}
+  .tempo .wrap{display:grid;grid-template-columns:1fr 1.1fr;column-gap:70px;align-items:center}
+  .fecho{grid-template-columns:1fr 1fr;gap:60px}
+  .visita{grid-template-columns:repeat(3,1fr)}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para padarias e cafés</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20padaria%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<main>
+<div class="hero">
+  <header><span>Vila Madalena</span><a href="#frase">Encomendar</a></header>
+  <h1>Alvéolo</h1>
+  <div class="pao"><img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=1400&q=75" width="1400" height="933" alt="Pão escuro fatiado sobre tábua de madeira, em fundo claro" fetchpriority="high"></div>
+  <div class="pe"><p>Pão de 36 horas e cestas de café da manhã.</p><a class="ir" href="#cestas" aria-label="Ver as cestas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg></a></div>
+</div>
+
+<section id="cestas"><div class="wrap">
+  <h2>Três cestas.</h2>
+  <p class="lead">Montadas na manhã da entrega, com o que saiu do forno naquele dia.</p>
+  <div id="lista" style="margin-top:36px"></div>
+</div></section>
+
+<section class="tempo"><div class="wrap">
+  <div>
+    <h2>Trinta e seis horas.</h2>
+    <p class="lead">É o que um pão daqui leva entre a farinha e a sua mesa. Arraste para acompanhar.</p>
+    <p class="etapa" id="etapa" aria-live="polite"></p>
+  </div>
+  <div>
+    <div class="hora"><span id="hn">0</span><small>h</small></div>
+    <svg class="massa" id="massa" viewBox="0 0 400 200" aria-hidden="true"></svg>
+    <input type="range" id="h" min="0" max="36" value="18" aria-label="Hora do processo">
+    <div class="marcas"><span>farinha</span><span>geladeira</span><span>forno</span></div>
+  </div>
+</div></section>
+
+<section id="frase"><div class="wrap">
+  <h2>Seu pedido, numa frase.</h2>
+  <p class="lead">Toque nas palavras em azul para mudar. Cestas saem com dois dias de antecedência.</p>
+  <form class="frase" id="form" onsubmit="return false">
+    Quero a cesta <select id="fCesta" aria-label="Qual cesta"></select>
+    para <select id="fPessoas" aria-label="Quantas pessoas"></select>,
+    no dia <select id="fDia" aria-label="Dia"></select>
+    às <select id="fHora" aria-label="Horário"></select>.
+    <select id="fModo" aria-label="Retirada ou entrega"><option value="r">Vou buscar na padaria</option><option value="e">Entreguem em casa</option></select>.
+    <span id="endBox" hidden>O endereço é <span class="nw"><input id="fEnd" aria-label="Endereço de entrega" placeholder="rua e número" autocomplete="street-address">.</span></span>
+    No bilhete, escrevam <span class="nw"><input id="fBilhete" maxlength="70" aria-label="Texto do bilhete" placeholder="bom dia, amor">.</span>
+    Meu nome é <span class="nw"><input id="fNome" class="curto" maxlength="40" aria-label="Seu nome" placeholder="seu nome" autocomplete="name">.</span>
+  </form>
+  <div class="fecho">
+    <div class="total"><b id="total"></b><span id="det"></span></div>
+    <div><p class="msg" id="msg"></p><a class="enviar" id="enviar" href="https://wa.me/?text=" target="_blank" rel="noopener">Enviar pelo WhatsApp</a></div>
+  </div>
+</div></section>
+
+<div class="wrap">
+  <div class="visita">
+    <div><h3>Onde</h3><p>Rua Exemplo do Alvéolo, 8<br>Vila Madalena, São Paulo<br>(endereço fictício)</p></div>
+    <div><h3>Quando</h3><p>Terça a sábado, 7h às 18h<br>Domingo, 7h às 13h<br>Segunda, a massa descansa.</p></div>
+    <div><h3>Contato</h3><p><a id="duvida" href="https://wa.me/?text=" target="_blank" rel="noopener">WhatsApp</a><br><a href="https://www.google.com/maps/search/?api=1&query=Vila+Madalena+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a></p></div>
+  </div>
+</div>
+</main>
+<footer><div class="wrap" style="padding-top:60px">
+  <p>Alvéolo é uma padaria fictícia, criada como exemplo. Preços ilustrativos.</p>
+  <p>Fotos (Unsplash): <span id="creditos"></span>.</p>
+  <p><a href="../">Ver outros estilos</a></p>
+</div></footer>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $ = s => document.querySelector(s);
+const brl = v => 'R$ ' + v.toLocaleString('pt-BR');
+const wa = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+const CESTAS = [
+ {n:'Manhã', p:118, extra:42, f:'1579992357154-faf4bde95b3d', alt:'Xícara de café espresso em pires branco sobre mesa escura', itens:['Meio pão de levain','Manteiga batida na casa','Geleia da estação','Café moído para coar']},
+ {n:'Domingo', p:176, extra:64, f:'1509440159596-0249088772ff', alt:'Três pães rústicos enfarinhados com ramos de trigo', itens:['Um levain inteiro e um integral','Queijo meia cura e manteiga','Ovos caipiras e geleia','Café e suco de laranja']},
+ {n:'Festa', p:268, extra:78, f:'1650419424455-d0513aaf0dd6', alt:'Bolo em camadas com creme e frutas vermelhas num prato', itens:['Tudo da cesta Domingo','Bolo de baunilha com frutas vermelhas','Flores da feira','Cartão escrito à mão']},
+];
+$('#lista').innerHTML = CESTAS.map((c,i) => `<article class="cesta">
+  <figure><img loading="lazy" src="https://images.unsplash.com/photo-${c.f}?auto=format&fit=crop&w=1100&h=1100&q=74" width="1100" height="1100" alt="${c.alt}"></figure>
+  <div><h3>${c.n}</h3><p class="v">${brl(c.p)} para duas pessoas</p><ul>${c.itens.map(x => `<li>${x}</li>`).join('')}</ul><button class="esc" type="button" data-c="${i}">Pedir a cesta ${c.n}</button></div></article>`).join('');
+$('#creditos').innerHTML = [['Wesual Click','wesual'],['Vicky Ng','vickyng'],['Jude Infantini','judowoodo_'],['rodolfo allen_','rodolfoallen'],['Fernando Stahelin','fernandostahelin'],['Pesce Huang','pesce'],['Summer Time','summertime_studio'],['Aleksandra Gencheva','inmykitchen_bg'],['Rafael Rodrigues','rrodriguesim'],['kaouther djouada','__kaouther_'],['Mae Mu','picoftasty'],['Nathan Dumlao','nate_dumlao'],['Anubhav Arora','_anubhavarora'],['Conor Brown','commonboxturtle'],['Yeh Xintong','blsnki']].map(([n,u])=>`<a href="https://unsplash.com/@${u}" target="_blank" rel="noopener">${n}</a>`).join(', ');
+$('#duvida').href = wa('Olá, Alvéolo! Vim pelo site e tenho uma dúvida.');
+
+/* 36 horas */
+const ETAPAS = [[0,'Farinha, água e sal. Nada mais entra.'],[2,'O levain, alimentado desde a véspera, se junta à massa.'],[5,'Dobras a cada meia hora, para a massa ganhar força.'],[9,'Modelagem à mão, um pão de cada vez.'],[12,'Geladeira. O frio desacelera a fermentação e apura o sabor.'],[34,'Corte na casca e forno de pedra bem quente.'],[36,'Pronto. Escute a casca estalar enquanto esfria.']];
+const bolhas = Array.from({length:46}, (_,i) => { const a = i*2.39996, r = Math.sqrt((i+.5)/46); return {x:200+Math.cos(a)*r*128, y:118+Math.sin(a)*r*52, s:3+((i*7)%11)}; });
+function tempo(){
+  const h = +$('#h').value; $('#hn').textContent = h;
+  $('#etapa').textContent = [...ETAPAS].reverse().find(e => h >= e[0])[1];
+  const k = Math.min(1, h/30), alt = 46 + k*68, assado = h >= 34;
+  $('#massa').innerHTML = `<path d="M40 180C40 ${180-alt*1.9} 360 ${180-alt*1.9} 360 180Z" fill="${assado ? '#b97a3c' : 'none'}" stroke="#f3f2ee" stroke-width="1.5"/>`
+   + bolhas.filter((b,i) => i < k*46 && b.y > 180-alt*1.3).map(b => `<circle cx="${b.x}" cy="${b.y+14}" r="${b.s*(.35+k*.65)}" fill="${assado ? '#7d4a1f' : 'none'}" stroke="#f3f2ee" stroke-width="1"/>`).join('')
+   + (assado ? '<path d="M110 100q90-52 190-8" fill="none" stroke="#f3f2ee" stroke-width="4" stroke-linecap="round"/>' : '') + '<path d="M20 181h360" stroke="#f3f2ee"/>';
+}
+$('#h').addEventListener('input', tempo); tempo();
+
+/* a frase */
+const agora = new Date(new Date().toLocaleString('en-US', {timeZone:'America/Sao_Paulo'})); agora.setHours(12,0,0,0);
+const dias = [];
+for (let k=2; dias.length<10; k++){ const d = new Date(agora); d.setDate(d.getDate()+k);
+  const fer = (d.getMonth()===0 && d.getDate()===1) || (d.getMonth()===11 && d.getDate()===25);
+  if (d.getDay()!==1 && !fer) dias.push(d); }
+const longo = d => `${d.toLocaleDateString('pt-BR',{weekday:'long'})}, ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}`;
+$('#fCesta').innerHTML = CESTAS.map((c,i) => `<option value="${i}">${c.n}</option>`).join('');
+$('#fPessoas').innerHTML = [2,3,4,5,6].map(n => `<option value="${n}">${n} pessoas</option>`).join('');
+$('#fDia').innerHTML = dias.map((d,i) => `<option value="${i}">${d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.','')}, ${d.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})}</option>`).join('');
+function horas(){
+  const d = dias[$('#fDia').value], at = $('#fHora').value;
+  $('#fHora').innerHTML = (d.getDay()===0 ? ['7h','8h','9h','10h','11h'] : ['7h','8h','9h','10h','11h','14h','16h']).map(h => `<option>${h}</option>`).join('');
+  $('#fHora').value = [...$('#fHora').options].some(o => o.value === at) ? at : '8h';
+}
+function pedido(){
+  const c = CESTAS[$('#fCesta').value], n = +$('#fPessoas').value, d = dias[$('#fDia').value], ent = $('#fModo').value === 'e';
+  $('#endBox').hidden = !ent;
+  const tot = c.p + (n-2)*c.extra, end = $('#fEnd').value.trim(), bil = $('#fBilhete').value.trim(), nome = $('#fNome').value.trim();
+  const m = `Olá, Alvéolo! Quero a cesta ${c.n} para ${n} pessoas, ${longo(d)}, às ${$('#fHora').value}.\n`
+    + (ent ? `Entrega em: ${end || '(informo o endereço)'} (taxa a combinar).` : 'Vou buscar na padaria.')
+    + (bil ? `\nBilhete: "${bil}"` : '') + `\nTotal da cesta: ${brl(tot)}` + (nome ? `\nMeu nome é ${nome}.` : '');
+  $('#total').textContent = brl(tot);
+  $('#det').textContent = `cesta ${c.n}, ${n} pessoas${ent ? ', fora a taxa de entrega' : ''}`;
+  $('#msg').textContent = m; $('#enviar').href = wa(m);
+}
+$('#form').addEventListener('input', e => { if (e.target.id === 'fDia') horas(); pedido(); });
+$('#form').addEventListener('change', e => { if (e.target.id === 'fDia') horas(); pedido(); });
+$('#lista').addEventListener('click', e => { const b = e.target.closest('[data-c]'); if (!b) return; $('#fCesta').value = b.dataset.c; pedido(); $('#frase').scrollIntoView(); });
+horas(); pedido();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

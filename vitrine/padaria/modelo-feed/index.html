@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%228%22 fill=%22%23e8432a%22/%3E%3Cpath d=%22M5 11 11 5%22 stroke=%22%23ffd23f%22 stroke-width=%222.5%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estalo · o que está saindo do forno · padaria na Lapa</title>
+<meta name="description" content="Role as fornadas da Estalo, monte a sacola e marque a retirada. O pedido chega pronto no WhatsApp.">
+<meta name="theme-color" content="#ffd23f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--manteiga:#ffd23f;--tomate:#e8432a;--cacau:#2a130c;--leite:#fff6e0;--pistache:#c3dd6e;--goiaba:#ff9fae;--f:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;--top:104px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;scroll-padding-top:var(--mc-bar,0px);background:var(--cacau);-webkit-text-size-adjust:100%}
+body{font-family:var(--f);color:var(--cacau);background:var(--leite);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+
+.top{position:fixed;z-index:30;top:var(--mc-bar,0px);left:0;right:0;pointer-events:none;padding:10px 12px 0}
+.top>*{pointer-events:auto}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.logo{font-weight:800;font-size:27px;letter-spacing:-.05em;text-decoration:none;background:var(--cacau);color:var(--leite);padding:5px 14px 8px;border-radius:40px;line-height:1}
+.logo i{font-style:normal;color:var(--manteiga)}
+.sbtn{background:var(--leite);border:2px solid var(--cacau);border-radius:40px;padding:8px 14px;font-weight:700;font-size:15px;display:flex;gap:8px;align-items:center}
+.sbtn b{background:var(--tomate);color:#fff;border-radius:20px;min-width:22px;padding:0 6px;font-size:13px;line-height:22px}
+.tabs{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:none;background:var(--leite);border:2px solid var(--cacau);border-radius:30px;padding:5px 13px;font-weight:700;font-size:14px}
+.tabs button[aria-current="true"]{background:var(--cacau);color:var(--leite)}
+
+.post{--bg:var(--leite);--ink:var(--cacau);height:calc(100vh - var(--mc-bar,0px));height:calc(100svh - var(--mc-bar,0px));min-height:560px;scroll-snap-align:start;scroll-snap-stop:always;background:var(--bg);color:var(--ink);overflow:hidden;position:relative;display:flex;flex-direction:column;padding:var(--top) 16px 86px}
+.art{position:relative;flex:1;min-height:0}
+.art .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s-arco .ph{border-radius:999px 999px 0 0}
+.s-bola .art .ph{inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);width:auto;height:min(100%,calc(100vw - 24px));aspect-ratio:1;border-radius:50%}
+.s-sangra .art{margin:calc(-1 * var(--top)) -16px 0}
+.s-sangra .ph{border-radius:0 0 48% 48% / 0 0 14% 14%}
+.s-torto .art{margin:8px 8px 4px}
+.s-torto .ph{transform:rotate(-4deg);border:8px solid #fff;box-shadow:10px 12px 0 var(--cacau)}
+.s-gota .ph{border-radius:50% 0 50% 0 / 40% 0 40% 0}
+.txt{position:relative;z-index:2}
+.post h2{font-size:clamp(46px,14.5vw,68px);line-height:.84;letter-spacing:-.045em;font-weight:800;font-variation-settings:'wdth' 80;display:table;position:relative;margin:-.45em 0 10px -.12em;padding:.04em .12em .08em;background:var(--bg);border-radius:.16em;text-wrap:balance}
+.selo{position:absolute;z-index:3;right:6px;top:calc(var(--top) - 4px);width:92px;height:92px;border-radius:50%;background:var(--cacau);color:var(--leite);display:grid;place-content:center;text-align:center;font-size:12px;line-height:1.05;font-weight:600;transform:rotate(10deg)}
+.selo b{font-size:27px;letter-spacing:-.04em;display:block;color:var(--manteiga)}
+.s-sangra .selo{top:calc(var(--top) + 6px);right:14px}
+.desc{font-size:16px;line-height:1.35;max-width:36ch;margin-bottom:12px;font-weight:500}
+.buy{display:flex;align-items:center;gap:10px}
+.preco{font-size:30px;font-weight:800;letter-spacing:-.04em;line-height:1;margin-right:auto;white-space:nowrap}
+.preco small{display:block;font-size:12px;font-weight:600;letter-spacing:0}
+.add{background:var(--ink);color:var(--bg);border-radius:40px;padding:15px 20px;font-weight:700;font-size:17px;white-space:nowrap}
+.add:active{transform:scale(.96)}
+
+.c-mant{--bg:var(--manteiga)} .c-tom{--bg:var(--tomate);--ink:#fff8ea} .c-cac{--bg:var(--cacau);--ink:var(--leite)} .c-pis{--bg:var(--pistache)} .c-goi{--bg:var(--goiaba)} .c-lei{--bg:var(--leite)}
+.c-cac .selo{background:var(--manteiga);color:var(--cacau)} .c-cac .selo b{color:var(--cacau)}
+
+.capa{padding-bottom:18px}
+.capa h1{font-size:clamp(78px,25vw,120px);line-height:.78;letter-spacing:-.065em;font-weight:800;font-variation-settings:'wdth' 75;margin-top:4px}
+.capa h1 em{font-style:normal;color:var(--tomate);display:block}
+.capa .art{margin:12px 0}
+.capa .art .ph{border-radius:999px 999px 24px 24px}
+.forno{position:absolute;left:-6px;bottom:-8px;background:var(--tomate);color:#fff;border-radius:22px;padding:12px 18px 14px;transform:rotate(-3deg);max-width:88%}
+.forno small{display:block;font-size:13px;font-weight:600}
+.forno b{display:block;font-size:48px;line-height:.95;letter-spacing:-.05em}
+.forno span{font-size:13px;font-weight:600}
+.role{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:15px;margin-top:10px}
+.role svg{animation:n 1.4s infinite}
+@keyframes n{50%{transform:translateY(5px)}}
+
+.fim{height:auto;min-height:calc(100svh - var(--mc-bar,0px));padding-bottom:110px;overflow:visible}
+.fim h2{margin:14px 0 18px}
+.top.solido{background:var(--leite);padding-bottom:10px;pointer-events:auto}
+.fim dl{display:grid;gap:14px;font-size:16px;line-height:1.35;border-top:3px solid var(--cacau);padding-top:16px}
+.fim dt{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.fim .links{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.fim .links a,.fim .links button{border:2px solid currentColor;border-radius:40px;padding:11px 16px;font-weight:700;text-decoration:none;font-size:15px}
+.cred{font-size:12px;line-height:1.6}
+
+.sacola{position:fixed;z-index:25;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));background:var(--cacau);color:var(--leite);border:2px solid var(--leite);border-radius:50px;padding:10px 10px 10px 20px;display:flex;align-items:center;gap:10px;text-align:left;transform:translateY(160%);visibility:hidden;transition:transform .35s cubic-bezier(.3,1.5,.5,1),visibility .35s}
+.sacola.on{transform:none;visibility:visible}
+.sacola span{margin-right:auto;line-height:1.15;font-size:14px}
+.sacola span b{display:block;font-size:20px;letter-spacing:-.02em}
+.sacola em{font-style:normal;background:var(--manteiga);color:var(--cacau);font-weight:800;border-radius:30px;padding:11px 16px;font-size:15px}
+
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(42,19,12,.7);display:none}
+.folha{position:fixed;z-index:41;bottom:0;left:0;right:0;margin:auto;width:min(100%,480px);max-height:calc(100svh - var(--mc-bar,0px) - 30px);overflow-y:auto;overscroll-behavior:contain;background:var(--leite);border-radius:30px 30px 0 0;padding:0 18px 24px;display:none}
+.aberta .scrim,.aberta .folha{display:block}
+.folha header{position:sticky;top:0;background:var(--leite);display:flex;justify-content:space-between;align-items:center;padding:16px 0 10px;z-index:2}
+.folha h3{font-size:32px;letter-spacing:-.04em;line-height:1}
+.x{width:42px;height:42px;border-radius:50%;background:var(--cacau);color:var(--leite);font-size:22px}
+.itens{list-style:none}
+.itens li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:2px dashed rgba(42,19,12,.25)}
+.itens li>span{margin-right:auto;font-weight:700;line-height:1.2}
+.itens small{display:block;font-weight:500;font-size:13px}
+.qt{display:flex;align-items:center;gap:4px;font-weight:800}
+.qt button{width:34px;height:34px;border-radius:50%;border:2px solid var(--cacau);font-size:18px;line-height:1}
+.qt output{min-width:24px;text-align:center}
+.tot{display:flex;justify-content:space-between;font-size:26px;font-weight:800;padding:12px 0}
+.folha h4{font-size:17px;margin:14px 0 8px}
+.row{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.op{flex:none;border:2px solid var(--cacau);border-radius:16px;padding:8px 13px;font-weight:700;text-align:center;line-height:1.1}
+.op small{display:block;font-size:12px;font-weight:500}
+.op[aria-pressed="true"]{background:var(--tomate);border-color:var(--tomate);color:#fff}
+.op:disabled{opacity:.3;cursor:not-allowed}
+.aviso{font-size:13px;margin-top:6px;line-height:1.35}
+.folha input{width:100%;border:2px solid var(--cacau);border-radius:16px;padding:12px 14px;background:#fff;font-size:16px}
+.msg{white-space:pre-line;background:var(--pistache);border-radius:18px 18px 18px 4px;padding:13px 15px;margin-top:14px;font-size:14.5px;line-height:1.4}
+.wa{display:block;text-align:center;background:var(--cacau);color:var(--leite);border-radius:40px;padding:17px;margin-top:10px;font-weight:800;font-size:18px;text-decoration:none}
+.wa[aria-disabled="true"]{background:#d9cdb6;color:#5b4a3d}
+.vazio{padding:20px 0;font-size:16px}
+
+@media (min-width:900px){
+  :root{--top:96px}
+  .top{padding:16px 28px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+  .bar{display:contents}.logo{order:0}.tabs{order:1;margin:2px 0 0}.sbtn{order:2}
+  .post{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr;gap:5vw;padding:var(--top) 6vw 90px;align-items:center}
+  .post .art{height:100%;order:2;margin:0}
+  .s-sangra .art{margin:calc(-1 * var(--top)) -6vw -90px 0}
+  .s-sangra .ph{border-radius:48% 0 0 48% / 50% 0 0 50%}
+  .s-bola .art .ph{height:min(100%,42vw)}
+  .post h2{font-size:clamp(80px,8.4vw,136px);margin:0 0 20px -.12em}
+  .desc{font-size:20px;margin-bottom:24px}
+  .buy{justify-content:flex-start;gap:28px}.preco{margin:0;font-size:44px}
+  .selo{width:120px;height:120px;font-size:14px}.selo b{font-size:36px}
+  .capa{grid-template-rows:1fr 1fr;row-gap:0}.capa .txt{grid-area:1/1;align-self:end}.capa .art{grid-area:1/2/3/3;margin:0}.capa .role{grid-area:2/1;align-self:start}
+  .capa .txt h1{font-size:clamp(110px,13vw,200px)}
+  .capa .role{margin-top:34px;justify-content:flex-start;font-size:19px}
+  .forno{left:-30px;bottom:30px}.forno b{font-size:72px}
+  .fim{grid-template-rows:auto;align-content:center}
+  .sacola{left:auto;right:28px;width:440px}
+}
+@media (max-height:700px) and (max-width:899px){.desc{display:none}.capa h1{font-size:72px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para padarias e cafés</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20padaria%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#capa">estalo<i>.</i></a>
+    <button class="sbtn" type="button" id="abrir">Sacola <b id="qtd">0</b></button>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Categorias"></nav>
+</header>
+
+<main id="feed">
+  <section class="post capa c-mant" id="capa" data-cat="">
+    <div class="txt">
+      <h1>pão <em>quente</em></h1>
+    </div>
+    <div class="art">
+      <img class="ph" src="https://images.unsplash.com/photo-1568254183919-78a4f43a2877?auto=format&fit=crop&w=900&h=1100&q=72" width="900" height="1100" alt="Vitrine de padaria cheia de pães e croissants" fetchpriority="high">
+      <div class="forno" aria-live="polite"><small>Próxima fornada</small><b id="fHora">—</b><span id="fFalta"></span></div>
+    </div>
+    <div class="role"><span>Role o que sai do forno,<br>encha a sacola e passe pra buscar.</span><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M12 4v15M5 13l7 7 7-7"/></svg></div>
+  </section>
+</main>
+
+<button class="sacola" type="button" id="sacola"><span><b id="sTot">R$ 0</b><i id="sQt"></i></span><em>Marcar retirada</em></button>
+<div class="scrim" id="scrim"></div>
+<section class="folha" id="folha" role="dialog" aria-modal="true" aria-labelledby="ft">
+  <header><h3 id="ft">sua sacola</h3><button class="x" type="button" id="fechar" aria-label="Fechar">×</button></header>
+  <p class="vazio" id="vazio">A sacola está vazia. Feche esta folha, role as fornadas e toque em <b>Pôr na sacola</b>.</p>
+  <div id="corpo">
+    <ul class="itens" id="itens"></ul>
+    <div class="tot"><span>Total</span><span id="total"></span></div>
+    <h4>Que dia você busca?</h4>
+    <div class="row" id="dias"></div>
+    <p class="aviso" id="aviso"></p>
+    <h4>Em qual horário?</h4>
+    <div class="row" id="horas"></div>
+    <h4><label for="nome">Seu nome (opcional)</label></h4>
+    <input id="nome" maxlength="40" autocomplete="given-name" placeholder="ex.: Bia">
+    <p class="msg" id="msg"></p>
+    <a class="wa" id="enviar" href="https://wa.me/?text=" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a>
+    <p class="aviso">A mensagem abre já escrita. A padaria confirma e separa o pedido.</p>
+  </div>
+</section>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $ = s => document.querySelector(s);
+const IMG = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=900&h=1000&q=72`;
+const brl = v => 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits: v % 1 ? 2 : 0});
+const ITENS = [
+ {id:'levain', cat:'paes', n:'pão de levain', p:32, un:'800 g', cor:'c-cac', sh:'arco', selo:['36','horas de fermento'], f:'1590301157172-7ba48dd1c2b2', alt:'Pão de fermentação natural cortado ao meio, miolo aberto', d:'Casca grossa que estala na mão, miolo úmido e aberto. Fica bom por três dias.'},
+ {id:'croissant', cat:'paes', n:'croissant de manteiga', p:11, un:'a unidade', cor:'c-lei', sh:'sangra', selo:['7h','sai a primeira'], f:'1623334044303-241021148842', alt:'Croissants dourados recém-assados no papel', d:'Vinte e sete camadas, só manteiga. Às onze já costuma ter acabado.'},
+ {id:'queijo', cat:'paes', n:'pão de queijo', p:9, un:'100 g', cor:'c-tom', sh:'bola', selo:['17h','fornada da tarde'], f:'1559141680-d0bd7bc5af84', alt:'Pães de queijo dourados num prato, com café ao fundo', d:'Queijo meia cura ralado aqui. Peça quantas porções de 100 g quiser.'},
+ {id:'cenoura', cat:'doces', n:'bolo de cenoura', p:58, un:'inteiro, 1,2 kg', ant:1, cor:'c-pis', sh:'torto', selo:['1','dia antes'], f:'1650937254058-d952a67a4f46', alt:'Bolo de cenoura com cobertura de chocolate e uma fatia cortada', d:'Cobertura de chocolate que escorre e granulado por cima. Serve dez pedaços.'},
+ {id:'limao', cat:'doces', n:'torta de limão', p:74, un:'22 cm', ant:2, cor:'c-mant', sh:'gota', selo:['2','dias antes'], f:'1583350229022-55a5fb986ead', alt:'Torta de limão com rosetas de merengue maçaricado', d:'Creme azedinho, massa amanteigada e merengue maçaricado na hora de entregar.'},
+ {id:'chocolate', cat:'doces', n:'fatia de chocolate', p:16, un:'a fatia', cor:'c-goi', sh:'arco', selo:['3','camadas'], f:'1569580990590-478357ea38ab', alt:'Fatia alta de bolo de chocolate em camadas num prato branco', d:'Massa de cacau, recheio de brigadeiro e crocante de avelã por cima.'},
+ {id:'cookie', cat:'doces', n:'cookie da casa', p:8, un:'a unidade', cor:'c-cac', sh:'bola', selo:['11h','sai do forno'], f:'1558961363-fa8fdf82db35', alt:'Cookies com gotas de chocolate numa forma com papel', d:'Borda firme, meio macio, chocolate meio amargo em pedaços grandes.'},
+ {id:'cappuccino', cat:'cafe', n:'cappuccino', p:12, un:'200 ml', cor:'c-tom', sh:'torto', selo:['6h','já tem café'], f:'1572442388796-11668a67e53d', alt:'Cappuccino com desenho de folha na espuma, visto de cima', d:'Espresso e leite vaporizado. Peça junto e tome enquanto a gente separa a sacola.'},
+ {id:'cesta', cat:'cafe', n:'cesta de café', p:129, un:'para duas pessoas', ant:2, cor:'c-pis', sh:'sangra', selo:['2','dias antes'], f:'1567395401530-d99add784641', alt:'Mãos segurando uma cesta de vime com pães rústicos e trigo', d:'Pães do dia, queijo, geleia, bolo, suco e café coado. Vai na cesta de vime.'},
+];
+const CATS = [['paes','Do forno'],['doces','Bolos e doces'],['cafe','Café e cesta']];
+const feed = $('#feed');
+feed.insertAdjacentHTML('beforeend', ITENS.map((i,n) => `
+<article class="post ${i.cor} s-${i.sh}" data-cat="${i.cat}" id="i-${i.id}">
+  <div class="art"><img class="ph" src="${IMG(i.f)}" width="900" height="1000" alt="${i.alt}" ${n<2?'':'loading="lazy"'}></div>
+  <div class="selo"><b>${i.selo[0]}</b>${i.selo[1]}</div>
+  <div class="txt"><h2>${i.n}</h2><p class="desc">${i.d}</p>
+    <div class="buy"><p class="preco">${brl(i.p)}<small>${i.un}</small></p><button class="add" type="button" data-add="${i.id}">Pôr na sacola</button></div></div>
+</article>`).join('') + `
+<section class="post fim c-lei" data-cat="" id="fim">
+  <div>
+    <h2>passa aqui</h2>
+    <dl>
+      <div><dt>Onde</dt><dd>Rua Exemplo do Estalo, 17 · Lapa, São Paulo<br>(endereço fictício)</dd></div>
+      <div><dt>Quando</dt><dd>Segunda a sábado, das 6h às 20h<br>Domingo, das 6h30 às 13h</dd></div>
+      <div><dt>Fornadas</dt><dd>7h, 11h e 17h. Domingo: 7h e 11h.</dd></div>
+    </dl>
+    <div class="links"><button type="button" data-abrir>Ver minha sacola</button><a href="https://www.google.com/maps/search/?api=1&query=Lapa+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a><a id="duvida" href="https://wa.me/?text=" target="_blank" rel="noopener">Tirar dúvida</a></div>
+  </div>
+  <p class="cred">Estalo é uma padaria fictícia, criada como exemplo. Preços ilustrativos.<br>Fotos (Unsplash): <span id="creditos"></span>.<br><a href="../">Ver outros estilos</a></p>
+</section>`);
+$('#creditos').innerHTML = [['Wesual Click','wesual'],['Vicky Ng','vickyng'],['Jude Infantini','judowoodo_'],['rodolfo allen_','rodolfoallen'],['Fernando Stahelin','fernandostahelin'],['Pesce Huang','pesce'],['Summer Time','summertime_studio'],['Aleksandra Gencheva','inmykitchen_bg'],['Rafael Rodrigues','rrodriguesim'],['kaouther djouada','__kaouther_'],['Mae Mu','picoftasty'],['Nathan Dumlao','nate_dumlao'],['Anubhav Arora','_anubhavarora'],['Conor Brown','commonboxturtle'],['Yeh Xintong','blsnki']].map(([n,u])=>`<a href="https://unsplash.com/@${u}" target="_blank" rel="noopener">${n}</a>`).join(', ');
+$('#duvida').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Estalo! Vim pelo site e queria tirar uma dúvida.')}`;
+
+/* categorias */
+const tabs = $('#tabs');
+tabs.innerHTML = CATS.map(([c,n]) => `<button type="button" data-c="${c}" aria-current="false">${n}</button>`).join('');
+tabs.onclick = e => { const b = e.target.closest('button'); if (b) document.querySelector(`.post[data-cat="${b.dataset.c}"]`).scrollIntoView({behavior:'smooth'}); };
+const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) tabs.querySelectorAll('button').forEach(b => b.setAttribute('aria-current', b.dataset.c === en.target.dataset.cat)); }), {threshold:.55});
+document.querySelectorAll('.post').forEach(p => io.observe(p));
+const solida = () => { const f = $('.fim'); if (f) $('.top').classList.toggle('solido', f.getBoundingClientRect().top < $('.top').getBoundingClientRect().bottom); };
+addEventListener('scroll', solida, {passive:true});
+
+/* horários (São Paulo) */
+const agora = () => new Date(new Date().toLocaleString('en-US', {timeZone:'America/Sao_Paulo'}));
+const hm = m => `${Math.floor(m/60)}h${m%60 ? String(m%60).padStart(2,'0') : ''}`;
+const feriado = d => (d.getMonth()===0 && d.getDate()===1) || (d.getMonth()===11 && d.getDate()===25);
+const fornadas = d => d.getDay()===0 ? [420,660] : [420,660,1020];
+const DS = ['dom','seg','ter','qua','qui','sex','sáb'], DL = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const dmy = d => `${String(d.getDate()).padStart(2,'0')}/${String(d.getMonth()+1).padStart(2,'0')}`;
+function relogio(){
+  const n = agora(), min = n.getHours()*60+n.getMinutes();
+  let d = new Date(n), prox = feriado(d) ? undefined : fornadas(d).find(t => t > min), soma = 0;
+  while (prox === undefined) { d.setDate(d.getDate()+1); soma++; if (!feriado(d)) prox = fornadas(d)[0]; }
+  const falta = prox - min;
+  $('#fHora').textContent = hm(prox);
+  $('#fFalta').textContent = soma === 0 ? `hoje, daqui a ${falta>=60 ? Math.floor(falta/60)+'h ' : ''}${falta%60}min` : soma === 1 ? 'amanhã cedo' : `${DL[d.getDay()]}, ${dmy(d)}`;
+}
+relogio(); setInterval(relogio, 30000);
+
+/* sacola */
+const sac = {}; let dia = null, hora = null;
+const lista = () => ITENS.filter(i => sac[i.id]);
+const antec = () => Math.max(0, ...lista().map(i => i.ant || 0));
+function horasDe(d){
+  const n = agora(), hoje = d.toDateString() === n.toDateString(), min = n.getHours()*60+n.getMinutes();
+  const base = d.getDay()===0 ? [420,540,660,750] : [420,660,840,1020,1140];
+  return base.map(t => ({t, ok: !hoje || t > min + 30}));
+}
+function dias(){
+  const out = [], n = agora(); n.setHours(12,0,0,0);
+  for (let k = 0; out.length < 8; k++) { const d = new Date(n); d.setDate(d.getDate()+k); if (!feriado(d)) out.push({d, k, ok: k >= antec() && horasDe(d).some(h => h.ok)}); }
+  return out;
+}
+function mensagem(){
+  const its = lista().map(i => `• ${sac[i.id]}x ${i.n} (${brl(i.p * sac[i.id])})`).join('\n');
+  const nome = $('#nome').value.trim();
+  return `Oi, Estalo! Quero encomendar:\n${its}\nTotal: ${brl(total())}\nRetiro ${dia ? `${DL[dia.getDay()]}, ${dmy(dia)}` : '(escolha o dia)'}${hora !== null ? `, às ${hm(hora)}` : ''}.${nome ? `\nNome: ${nome}` : ''}`;
+}
+const total = () => lista().reduce((s,i) => s + i.p * sac[i.id], 0);
+function render(){
+  const q = Object.values(sac).reduce((a,b) => a+b, 0);
+  $('#qtd').textContent = q; $('#sTot').textContent = brl(total()); $('#sQt').textContent = `${q} ${q===1?'item':'itens'} na sacola`;
+  $('#sacola').classList.toggle('on', q > 0 && !document.body.classList.contains('aberta'));
+  $('#vazio').hidden = q > 0; $('#corpo').hidden = q === 0;
+  $('#itens').innerHTML = lista().map(i => `<li><span>${i.n}<small>${brl(i.p)} · ${i.un}</small></span><div class="qt"><button type="button" data-q="${i.id}" data-v="-1" aria-label="Tirar um ${i.n}">−</button><output>${sac[i.id]}</output><button type="button" data-q="${i.id}" data-v="1" aria-label="Mais um ${i.n}">+</button></div></li>`).join('');
+  $('#total').textContent = brl(total());
+  const ds = dias();
+  if (dia && !ds.some(x => x.ok && x.d.toDateString() === dia.toDateString())) { dia = null; hora = null; }
+  $('#dias').innerHTML = ds.map(x => `<button type="button" class="op" data-d="${x.d.getTime()}" aria-pressed="${!!dia && dia.toDateString()===x.d.toDateString()}" ${x.ok?'':'disabled'}><small>${x.k===0?'hoje':x.k===1?'amanhã':DS[x.d.getDay()]}</small>${dmy(x.d)}</button>`).join('');
+  $('#aviso').textContent = antec() ? `Tem item na sacola que pede ${antec()} ${antec()>1?'dias':'dia'} de antecedência.` : '';
+  const hs = dia ? horasDe(dia) : [];
+  if (hora !== null && !hs.some(h => h.ok && h.t === hora)) hora = null;
+  $('#horas').innerHTML = dia ? hs.map(h => `<button type="button" class="op" data-h="${h.t}" aria-pressed="${hora===h.t}" ${h.ok?'':'disabled'}>${hm(h.t)}<small>${fornadas(dia).includes(h.t)?'fornada':'balcão'}</small></button>`).join('') : '<p class="aviso">Escolha o dia primeiro.</p>';
+  previa();
+}
+function previa(){
+  const ok = dia && hora !== null && lista().length;
+  $('#msg').textContent = mensagem();
+  const a = $('#enviar'); a.setAttribute('aria-disabled', !ok);
+  a.textContent = ok ? 'Enviar pedido no WhatsApp' : 'Escolha dia e horário';
+  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(ok ? mensagem() : 'Oi, Estalo! Quero fazer uma encomenda.')}`;
+}
+function abre(v){ document.body.classList.toggle('aberta', v); render(); if (v) { $('#folha').scrollTop = 0; $('#fechar').focus(); } }
+document.addEventListener('click', e => {
+  let b;
+  if ((b = e.target.closest('[data-add]'))) { sac[b.dataset.add] = (sac[b.dataset.add]||0) + 1; b.textContent = `Na sacola: ${sac[b.dataset.add]}  +`; render(); }
+  else if ((b = e.target.closest('[data-q]'))) { const id = b.dataset.q; sac[id] += +b.dataset.v; const bt = document.querySelector(`[data-add="${id}"]`); if (sac[id] <= 0) { delete sac[id]; bt.textContent = 'Pôr na sacola'; } else bt.textContent = `Na sacola: ${sac[id]}  +`; render(); }
+  else if ((b = e.target.closest('[data-d]'))) { dia = new Date(+b.dataset.d); render(); }
+  else if ((b = e.target.closest('[data-h]'))) { hora = +b.dataset.h; render(); }
+  else if (e.target.closest('#abrir, #sacola, [data-abrir]')) abre(true);
+  else if (e.target.closest('#fechar, #scrim')) abre(false);
+});
+$('#nome').addEventListener('input', previa);
+$('#enviar').addEventListener('click', e => { if (e.currentTarget.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+addEventListener('keydown', e => { if (e.key === 'Escape') abre(false); });
+render();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

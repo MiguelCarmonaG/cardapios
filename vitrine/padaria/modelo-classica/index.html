@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Cpath d=%22M1 3h14v5a2.3 2.3 0 0 1-4.7 0 2.3 2.3 0 0 1-4.6 0A2.3 2.3 0 0 1 1 8z%22 fill=%22%23b3362b%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dona Hortênsia · bolos de festa e pão de casa · Penha</title>
+<meta name="description" content="Desenhe o seu bolo na comanda, escolha o dia no calendário e a encomenda chega pronta no WhatsApp.">
+<meta name="theme-color" content="#b3362b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--menta:#bfdccd;--menta2:#d8ebe1;--verde:#173f33;--verm:#b3362b;--papel:#fffdf7;--massa:#e6b264;--t:'Young Serif',Georgia,serif;--s:'Figtree',system-ui,sans-serif;--m:'Caveat',cursive}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--mc-bar,0px) + 60px);-webkit-text-size-adjust:100%}
+body{font-family:var(--s);background:var(--menta);color:var(--verde);font-size:17px;line-height:1.5;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--verm);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+h1,h2,h3{font-family:var(--t);font-weight:400;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(32px,8vw,48px);margin-bottom:8px}
+
+.toldo{height:46px;background:repeating-linear-gradient(90deg,var(--verm) 0 36px,var(--papel) 36px 72px)}
+.saia{height:18px;background:radial-gradient(circle at 18px 0,var(--verm) 17.5px,transparent 18px) 0 0/72px 18px repeat-x,radial-gradient(circle at 54px 0,var(--papel) 17.5px,transparent 18px) 0 0/72px 18px repeat-x}
+.nome{text-align:center;padding:2px 18px 0}
+.nome b{font-family:var(--t);font-weight:400;font-size:clamp(34px,9.4vw,56px);color:var(--verm);display:block;line-height:1.1}
+.nome span{font-size:14px;font-weight:600}
+.menu{position:sticky;top:var(--mc-bar,0px);z-index:20;background:var(--verde);color:var(--papel);margin-top:10px}
+.menu ul{list-style:none;display:flex;justify-content:center;gap:2px}
+.menu a{display:block;padding:12px 11px;text-decoration:none;font-weight:600;font-size:15px}
+
+.hero{padding:18px 0 40px;text-align:center}
+.vitrine{max-width:470px;margin:0 auto 18px}
+.vitrine svg{width:100%;height:auto}
+.hero h1{font-size:clamp(34px,9.4vw,58px)}
+.hero h1 em{font-style:normal;color:var(--verm)}
+.hero p{max-width:40ch;margin:10px auto 16px}
+.btn{display:inline-block;background:var(--verm);color:#fff;text-decoration:none;font-weight:700;padding:15px 26px;border-radius:8px;border:0;box-shadow:0 4px 0 #7d231b}
+.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7d231b}
+
+section{padding:46px 0}
+.claro{background:var(--menta2)}
+.forno{display:grid;gap:22px;align-items:center;justify-items:center;text-align:center}
+.forno svg{width:min(100%,300px);height:auto}
+.hoje{font-family:var(--m);font-size:30px;color:var(--verm);line-height:1.1;margin-top:8px}
+
+.abas{display:flex;gap:4px;margin-top:14px;padding-left:10px}
+.abas button{background:#a9cbbb;padding:10px 14px 9px;border-radius:10px 10px 0 0;font-weight:700;font-size:15px}
+.abas button[aria-selected="true"]{background:var(--papel);color:var(--verm)}
+.caderno{background:var(--papel) repeating-linear-gradient(transparent 0 33px,#cfe0ea 33px 34px);border-radius:6px 14px 14px 6px;padding:8px 16px 20px 46px;position:relative;box-shadow:0 10px 24px rgba(23,63,51,.18)}
+.caderno::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:2px;background:#e59a92}
+.caderno::after{content:"";position:absolute;left:11px;top:18px;bottom:18px;width:12px;background:radial-gradient(circle,var(--menta2) 5px,transparent 6px) 0 0/12px 68px}
+.caderno ul{list-style:none}
+.caderno li{display:flex;justify-content:space-between;gap:12px;min-height:68px;line-height:34px;font-size:16px}
+.caderno li b{font-weight:600;display:block}
+.caderno li small{display:block;font-family:var(--m);font-size:20px;line-height:34px;color:#4c6b60}
+.caderno li>span:last-child{font-family:var(--t);white-space:nowrap}
+
+.comanda{background:var(--papel);max-width:980px;margin:22px auto 0;box-shadow:0 14px 34px rgba(23,63,51,.25);position:relative;padding:22px 18px 30px}
+.comanda::before,.comanda::after{content:"";position:absolute;left:0;right:0;height:10px;background:linear-gradient(135deg,var(--papel) 5px,transparent 0) 0 0/14px 10px,linear-gradient(-135deg,var(--papel) 5px,transparent 0) 0 0/14px 10px}
+.comanda::before{bottom:100%;transform:scaleY(-1)}.comanda::after{top:100%}
+.chd{display:flex;justify-content:space-between;border-bottom:2px solid var(--verde);padding-bottom:8px;font-family:var(--t)}
+.cols{display:grid;gap:0 36px}
+.campo{border-bottom:2px dashed #b9cfc4;padding:18px 0;min-width:0}
+.campo h3{font-size:21px;margin-bottom:10px}
+.ops{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.ops button{border:2px solid #b9cfc4;border-radius:12px;padding:10px 8px;text-align:center;line-height:1.2;font-weight:600;font-size:15px}
+.ops button small{display:block;font-weight:400;font-size:13px}
+.ops button svg{margin:0 auto 6px;width:62px;height:46px}
+.ops button[aria-pressed="true"],.per button[aria-pressed="true"]{border-color:var(--verm);background:#fbe9e5}
+.tam{grid-template-columns:repeat(3,1fr)}
+.disco{display:block;margin:0 auto 6px;border-radius:50%;background:var(--massa);border:3px solid var(--verde)}
+#bolo{background:var(--menta2);border-radius:14px;padding:10px}
+#bolo svg{width:100%;height:auto}
+.campo input[type=text]{width:100%;border:0;border-bottom:2px solid var(--verde);background:transparent;font-family:var(--m);font-size:28px;padding:4px 0;border-radius:0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.cal i{font-style:normal;font-size:12px;font-weight:700;padding-bottom:2px}
+.cal button{aspect-ratio:1;border-radius:50%;font-weight:600;font-size:15px;min-width:0}
+.cal button:disabled{color:#a7b7b0;cursor:not-allowed;font-weight:400}
+.cal button[aria-pressed="true"]{background:var(--verm);color:#fff}
+.mes{font-family:var(--m);font-size:25px;text-transform:capitalize}
+.per{display:flex;gap:8px;margin-top:12px}
+.per button{flex:1;border:2px solid #b9cfc4;border-radius:12px;padding:10px;font-weight:600}
+.per button:disabled{opacity:.35}
+.ext label{display:flex;gap:10px;align-items:center;padding:8px 0;cursor:pointer}
+.ext input{width:21px;height:21px;accent-color:var(--verm);flex:none}
+.ext b{margin-left:auto;font-weight:600;white-space:nowrap}
+.nota{font-size:14px;margin-top:6px}
+.total{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--t);font-size:34px;padding:16px 0 8px}
+.total span:first-child{font-size:20px}
+.msg{white-space:pre-line;font-family:var(--m);font-size:22px;line-height:1.25;background:#fff6d8;padding:14px 16px;transform:rotate(-.6deg)}
+.comanda .btn{display:block;width:100%;text-align:center;margin-top:16px}
+.comanda .btn[aria-disabled="true"]{background:#c9d3ce;color:#42564e;box-shadow:0 4px 0 #9db0a7}
+
+.visita{display:grid;gap:24px}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;border-bottom:2px dotted #8fb3a2}
+td+td{text-align:right;font-weight:600}
+tr.h td{color:var(--verm);font-weight:700}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.links a{border:2px solid var(--verde);border-radius:8px;padding:11px 16px;text-decoration:none;font-weight:700}
+footer{background:var(--verde);color:var(--menta2);padding:30px 0 44px;font-size:14px}
+
+@media (min-width:860px){
+  .toldo{height:58px}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center;text-align:left}
+  .vitrine{order:2;max-width:none;margin:0;width:100%}
+  .hero p{margin-left:0}
+  .forno{grid-template-columns:320px 1fr;text-align:left;justify-content:center;gap:50px;max-width:820px}
+  .dupla{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+  .comanda{padding:30px 38px 40px}
+  .cols{grid-template-columns:1fr 1fr}
+  .visita{grid-template-columns:1fr 1fr;gap:56px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para padarias e cafés</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20uma%20padaria%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header>
+  <div class="toldo"></div><div class="saia"></div>
+  <div class="nome"><b>Dona Hortênsia</b><span>padaria e bolos de festa · Penha</span></div>
+</header>
+<nav class="menu" aria-label="Seções"><ul><li><a href="#comanda">Encomendar</a></li><li><a href="#caderno">Cardápio</a></li><li><a href="#relogio">Fornadas</a></li><li><a href="#visite">Visite</a></li></ul></nav>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div class="vitrine">
+    <svg viewBox="0 0 420 300" role="img" aria-label="Desenho da vitrine da padaria: bolos em redomas de vidro, pães na prateleira e uma cafeteira">
+      <path d="M20 290V100a190 90 0 0 1 380 0v190z" fill="#fffdf7" stroke="#173f33" stroke-width="5"/>
+      <path d="M36 274V106a174 76 0 0 1 348 0v168z" fill="#f7e3b5"/>
+      <g stroke="#173f33" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M36 152h348M36 252h348" stroke-width="8"/>
+        <!-- pães -->
+        <g fill="#d38b3c"><path d="M66 148c0-30 16-44 40-44s40 14 40 44z"/><ellipse cx="188" cy="136" rx="34" ry="13"/><ellipse cx="190" cy="120" rx="30" ry="12"/></g>
+        <path d="M90 118l8 14M108 112l6 18M126 118l2 14M170 134l7-6M188 137l7-6M206 134l6-5" fill="none" stroke="#7a3f14"/>
+        <g fill="#e6b264" transform="translate(236 148)"><path d="M0 0l10-62c1-7 12-7 13 0L30 0zM34 0l14-54c2-7 13-5 12 2L62 0z"/></g>
+        <path d="M326 148v-40h34v40zM360 118h8a10 12 0 0 1 0 22h-8" fill="#b3362b"/>
+        <path d="M335 98c-6-8 6-10 0-18M349 98c-6-8 6-10 0-18" fill="none"/>
+        <!-- bolo alto -->
+        <path d="M66 248v-44h88v44z" fill="#fbe9e5"/><path d="M66 204h88v8c-6 0-6 12-13 12s-6-10-13-10-5 16-12 16-6-14-13-14-6 10-13 10-6-14-12-12-6-4-12-4z" fill="#b3362b"/>
+        <circle cx="90" cy="197" r="7" fill="#b3362b"/><circle cx="110" cy="195" r="7" fill="#b3362b"/><circle cx="130" cy="197" r="7" fill="#b3362b"/>
+        <path d="M54 250v-52a56 40 0 0 1 112 0v52" fill="#cfe9f2" fill-opacity=".25"/><circle cx="110" cy="154" r="4" fill="#173f33"/>
+        <!-- bolo de chocolate -->
+        <path d="M200 248v-34h74v34z" fill="#6b3a1f"/><path d="M200 214c0-14 74-14 74 0z" fill="#4a2410"/><path d="M200 230h74" stroke="#e6b264"/>
+        <path d="M190 250v-40a47 38 0 0 1 94 0v40" fill="#cfe9f2" fill-opacity=".25"/><circle cx="237" cy="170" r="4" fill="#173f33"/>
+        <g fill="#e6b264"><circle cx="318" cy="236" r="14"/><circle cx="348" cy="236" r="14"/><circle cx="333" cy="214" r="14"/></g>
+      </g>
+      <path d="M52 100a160 62 0 0 1 96-46" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".8"/>
+      <text x="210" y="77" text-anchor="middle" font-family="Caveat,cursive" font-size="34" fill="#b3362b">feito hoje</text>
+    </svg>
+  </div>
+  <div>
+    <h1>Bolo de festa com <em>o seu recado</em> escrito em cima.</h1>
+    <p>Pão de manhã cedo e bolo sob encomenda, do jeito de casa. Monte o seu na comanda e veja como ele fica.</p>
+    <a class="btn" href="#comanda">Montar meu bolo</a>
+  </div>
+</div></div>
+
+<section id="comanda"><div class="wrap">
+  <h2>A comanda do bolo</h2>
+  <p>Preencha como no balcão. Pedimos pelo menos dois dias para preparar.</p>
+  <div class="comanda">
+    <div class="chd"><span>Dona Hortênsia</span><span>Encomenda</span></div>
+    <div class="cols">
+      <div>
+        <div class="campo"><h3>Qual massa?</h3><div class="ops" id="sabores"></div></div>
+        <div class="campo"><h3>Para quanta gente?</h3><div class="ops tam" id="tamanhos"></div></div>
+        <div class="campo"><h3><label for="recado">O recado em cima</label></h3><input type="text" id="recado" maxlength="26" placeholder="Parabéns, vó!"><div id="bolo" style="margin-top:12px"></div></div>
+      </div>
+      <div>
+        <div class="campo"><h3>Para que dia? <span class="mes" id="mes"></span></h3><div class="cal" id="cal"></div>
+          <div class="per" id="periodo"></div></div>
+        <div class="campo ext"><h3>Leva junto?</h3><div id="extras"></div></div>
+        <div class="campo"><h3><label for="nome">No nome de quem?</label></h3><input type="text" id="nome" maxlength="40" autocomplete="name" placeholder="seu nome"></div>
+      </div>
+    </div>
+    <div class="total"><span>Total</span><span id="total"></span></div>
+    <p class="msg" id="msg"></p>
+    <a class="btn" id="enviar" href="https://wa.me/?text=" target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
+    <p class="nota">A gente confirma por lá e combina o sinal de 50% no Pix.</p>
+  </div>
+</div></section>
+
+<section id="caderno" class="claro"><div class="wrap dupla">
+  <div><h2>Do caderno de receitas</h2><p>O que fica no balcão todo dia. Preços para levar.</p></div>
+  <div>
+    <div class="abas" role="tablist" id="abas"></div>
+    <div class="caderno"><ul id="folha"></ul></div>
+  </div>
+</div></section>
+
+<section id="relogio"><div class="wrap forno">
+  <svg viewBox="0 0 300 300" id="clock" role="img" aria-label="Relógio marcando as fornadas das 7, 11 e 17 horas"></svg>
+  <div><h2>O relógio do forno</h2><p>Pão francês sai três vezes: às 7h, às 11h e às 17h.<br>Domingo só de manhã.</p><p class="hoje" id="prox"></p></div>
+</div></section>
+
+<section id="visite" class="claro"><div class="wrap visita">
+  <div><h2>Passa pra um café</h2><p>Rua Exemplo da Hortênsia, 42 · Penha, São Paulo<br>(endereço fictício)</p>
+    <div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Penha+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a><a id="duvida" href="https://wa.me/?text=" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div>
+  <div><table id="horario"></table></div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p>Dona Hortênsia é uma padaria fictícia, criada como exemplo. Preços ilustrativos. Ilustrações desenhadas para este site.</p>
+  <p><a href="../">Ver outros estilos</a></p>
+</div></footer>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $ = s => document.querySelector(s);
+const brl = v => 'R$ ' + v.toLocaleString('pt-BR', {minimumFractionDigits: v % 1 ? 2 : 0});
+const wa = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+const agora = () => new Date(new Date().toLocaleString('en-US', {timeZone:'America/Sao_Paulo'}));
+const SAB = [
+ {id:'cenoura', n:'Cenoura', s:'com chocolate', m:'#eda23f', c:'#5b2d17', extra:0},
+ {id:'choco', n:'Chocolate', s:'com brigadeiro', m:'#6b3a1f', c:'#32190d', extra:10},
+ {id:'ninho', n:'Baunilha', s:'com morango', m:'#f3d58e', c:'#fdf6ee', extra:18, fruta:1},
+ {id:'limao', n:'Limão', s:'com merengue', m:'#eede7a', c:'#fff8e1', extra:8},
+];
+const TAM = [{n:'10 pessoas', kg:'1 kg', p:89, d:30, w:150, h:66},{n:'20 pessoas', kg:'2 kg', p:159, d:42, w:200, h:78},{n:'35 pessoas', kg:'3,5 kg', p:259, d:54, w:250, h:96}];
+const EXT = [{id:'velas', n:'Velinhas', p:8},{id:'brig', n:'Meio cento de brigadeiro', p:65},{id:'salg', n:'Um cento de salgadinhos', p:95}];
+const PER = [{n:'De manhã', t:'de manhã (9h às 12h)'},{n:'À tarde', t:'à tarde (14h às 18h)'}];
+let sab = 0, tam = 0, dia = null, per = null; const ext = new Set();
+
+function desenho(s, w, h, texto){
+  const x = 160 - w/2, y = 176 - h;
+  let gotas = `M${x} ${y+8}`; const n = 7, p = w/n;
+  for (let i=0;i<n;i++) gotas += `q${p/2} ${i%2 ? 22 : 38} ${p} 0`;
+  const frutas = s.fruta ? [0.14,0.32,0.68,0.86].map(f => `<path d="M${x+w*f} ${y+2}c-13-6-9-18 0-14 9-4 13 8 0 14z" fill="#b3362b"/>`).join('') : '';
+  return `<ellipse cx="160" cy="182" rx="${w/2+22}" ry="11" fill="#fffdf7" stroke="#173f33" stroke-width="3"/>
+  <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${s.m}" stroke="#173f33" stroke-width="3"/>
+  <path d="M${x} ${y+h*.66}h${w}" stroke="${s.c}" stroke-width="7"/>
+  <path d="${gotas}V${y}H${x}z" fill="${s.c}" stroke="#173f33" stroke-width="2.5" stroke-linejoin="round"/>${frutas}
+  <path d="M160 ${y-4}v-22" stroke="#b3362b" stroke-width="6" stroke-linecap="round"/><path d="M160 ${y-46}c8 8 6 16 0 16s-8-8 0-16z" fill="#eda23f"/>
+  ${texto !== null ? `<g><rect x="30" y="196" width="260" height="36" rx="18" fill="#fffdf7" stroke="#173f33" stroke-width="2"/><text x="160" y="221" text-anchor="middle" font-family="Caveat,cursive" font-size="23" fill="#b3362b">${texto}</text></g>` : ''}`;
+}
+const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const total = () => TAM[tam].p + SAB[sab].extra + EXT.filter(e => ext.has(e.id)).reduce((a,e) => a+e.p, 0);
+const fdata = d => d.toLocaleDateString('pt-BR', {weekday:'long', day:'2-digit', month:'2-digit'});
+function mensagem(){
+  const r = $('#recado').value.trim(), nome = $('#nome').value.trim(), es = EXT.filter(e => ext.has(e.id)).map(e => e.n.toLowerCase());
+  return `Oi, Dona Hortênsia! Quero encomendar um bolo de ${SAB[sab].n.toLowerCase()} ${SAB[sab].s}, para ${TAM[tam].n} (${TAM[tam].kg}).`
+   + (r ? `\nRecado: "${r}"` : '') + (es.length ? `\nLeva junto: ${es.join(', ')}.` : '')
+   + `\nRetirada: ${dia ? fdata(dia) : '(escolher o dia)'}${per !== null ? ', ' + PER[per].t : ''}.\nTotal: ${brl(total())}` + (nome ? `\nNome: ${nome}` : '');
+}
+function previa(){
+  $('#bolo').innerHTML = `<svg viewBox="0 0 320 240" role="img" aria-label="Prévia do bolo">${desenho(SAB[sab], TAM[tam].w, TAM[tam].h, esc($('#recado').value.trim() || 'seu recado aqui'))}</svg>`;
+  $('#total').textContent = brl(total());
+  const ok = dia && per !== null;
+  $('#msg').textContent = mensagem();
+  const a = $('#enviar'); a.setAttribute('aria-disabled', !ok); a.textContent = ok ? 'Enviar pelo WhatsApp' : 'Falta escolher dia e período';
+  a.href = wa(ok ? mensagem() : 'Oi, Dona Hortênsia! Quero encomendar um bolo.');
+}
+function opcoes(){
+  $('#sabores').innerHTML = SAB.map((s,i) => `<button type="button" data-s="${i}" aria-pressed="${i===sab}"><svg viewBox="50 40 220 160" aria-hidden="true">${desenho(s,180,80,null)}</svg>${s.n}<small>${s.s}${s.extra ? `<br>+ ${brl(s.extra)}` : ''}</small></button>`).join('');
+  $('#tamanhos').innerHTML = TAM.map((t,i) => `<button type="button" data-t="${i}" aria-pressed="${i===tam}"><span style="display:grid;place-items:center;height:60px"><span class="disco" style="width:${t.d}px;height:${t.d}px;margin:0"></span></span>${t.n}<small>${brl(t.p)}</small></button>`).join('');
+  $('#periodo').innerHTML = PER.map((p,i) => `<button type="button" data-p="${i}" aria-pressed="${i===per}" ${i===1 && dia && dia.getDay()===0 ? 'disabled' : ''}>${p.n}</button>`).join('');
+}
+/* calendário: próximas 3 semanas, a partir de 2 dias */
+const hoje = agora(); hoje.setHours(12,0,0,0);
+const feriado = d => (d.getMonth()===0 && d.getDate()===1) || (d.getMonth()===11 && d.getDate()===25);
+function calendario(){
+  const ini = new Date(hoje); ini.setDate(ini.getDate() - ini.getDay());
+  let h = ['D','S','T','Q','Q','S','S'].map(x => `<i aria-hidden="true">${x}</i>`).join('');
+  for (let k=0;k<28;k++){ const d = new Date(ini); d.setDate(d.getDate()+k);
+    const dif = Math.round((d - hoje)/864e5), off = dif < 2 || feriado(d);
+    h += `<button type="button" data-d="${d.getTime()}" ${off?'disabled':''} aria-pressed="${!!dia && +dia===+d}" aria-label="${fdata(d)}">${d.getDate()}</button>`; }
+  $('#cal').innerHTML = h;
+  const mn = d => d.toLocaleDateString('pt-BR', {month:'long'}), fim = new Date(ini); fim.setDate(fim.getDate()+27);
+  $('#mes').textContent = dia ? mn(dia) : mn(ini) === mn(fim) ? mn(ini) : `${mn(ini)} e ${mn(fim)}`;
+}
+$('#extras').innerHTML = EXT.map(e => `<label><input type="checkbox" value="${e.id}"><span>${e.n}</span><b>${brl(e.p)}</b></label>`).join('');
+$('#comanda').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (d.s) sab = +d.s; else if (d.t) tam = +d.t; else if (d.p) per = +d.p; else if (d.d) { dia = new Date(+d.d); if (dia.getDay()===0 && per===1) per = null; calendario(); }
+  opcoes(); previa(); if (d.d) $(`[data-d="${d.d}"]`).focus({preventScroll:true}); });
+$('#extras').addEventListener('change', e => { e.target.checked ? ext.add(e.target.value) : ext.delete(e.target.value); previa(); });
+['#recado','#nome'].forEach(s => $(s).addEventListener('input', previa));
+$('#enviar').addEventListener('click', e => { if (e.currentTarget.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+opcoes(); calendario(); previa();
+
+/* caderno */
+const CAD = {
+ 'Pães':[['Pão francês','quentinho, na unidade','R$ 1,20'],['Pão de casa','de forma, macio','R$ 16'],['Broa de milho','com erva-doce','R$ 7'],['Rosca de coco','pra dividir','R$ 22']],
+ 'Doces':[['Sonho de creme','açúcar por cima','R$ 9'],['Bolo do dia','a fatia','R$ 10'],['Pudim','sem furinho','R$ 12'],['Biscoito amanteigado','saquinho de 200 g','R$ 18']],
+ 'Salgados':[['Coxinha','de frango com requeijão','R$ 9'],['Empada de palmito','massa que desmancha','R$ 10'],['Enroladinho','de presunto e queijo','R$ 8']],
+ 'Cafés':[['Café coado','na xícara esmaltada','R$ 5'],['Pingado','no copo americano','R$ 6'],['Chocolate quente','de colher','R$ 13']],
+};
+const abas = Object.keys(CAD);
+function aba(i){
+  $('#abas').innerHTML = abas.map((a,k) => `<button type="button" role="tab" aria-selected="${k===i}" data-a="${k}">${a}</button>`).join('');
+  $('#folha').innerHTML = CAD[abas[i]].map(([n,o,p]) => `<li><span><b>${n}</b><small>${o}</small></span><span>${p}</span></li>`).join('');
+}
+$('#abas').onclick = e => { const b = e.target.closest('button'); if (b) aba(+b.dataset.a); };
+aba(0);
+
+/* relógio do forno e horário */
+const n = agora(), min = n.getHours()*60+n.getMinutes();
+const fornos = n.getDay()===0 ? [7,11] : [7,11,17];
+const pt = (h, r) => { const a = (h%12)/12*2*Math.PI; return [150+r*Math.sin(a), 150-r*Math.cos(a)]; };
+let c = `<circle cx="150" cy="150" r="144" fill="#b3362b"/><circle cx="150" cy="150" r="124" fill="#fffdf7"/>`;
+for (let h=1;h<=12;h++){ const [x,y] = pt(h,104); c += `<text x="${x}" y="${y+7}" text-anchor="middle" font-family="Young Serif,serif" font-size="20" fill="#173f33">${h}</text>`; }
+[7,11,17].forEach(h => { const [x,y] = pt(h,66); c += `<g transform="translate(${x} ${y})"><path d="M-20 8c0-14 9-22 20-22s20 8 20 22z" fill="#e6b264" stroke="#173f33" stroke-width="2.5"/><text y="24" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="700" font-size="13" fill="#173f33">${h}h</text></g>`; });
+const [hx,hy] = pt(n.getHours()+n.getMinutes()/60, 50), [mx,my] = pt(n.getMinutes()/5, 86);
+c += `<path d="M150 150L${hx} ${hy}" stroke="#173f33" stroke-width="7" stroke-linecap="round"/><path d="M150 150L${mx} ${my}" stroke="#173f33" stroke-width="3.5" stroke-linecap="round"/><circle cx="150" cy="150" r="8" fill="#b3362b"/>`;
+$('#clock').innerHTML = c;
+const prox = fornos.find(h => h*60 > min);
+$('#prox').textContent = !feriado(n) && prox ? `Próxima fornada: hoje às ${prox}h` : 'Por hoje o forno já descansou';
+const HOR = [['Domingo','7h às 13h'],['Segunda','6h às 19h30'],['Terça','6h às 19h30'],['Quarta','6h às 19h30'],['Quinta','6h às 19h30'],['Sexta','6h às 19h30'],['Sábado','6h30 às 18h']];
+$('#horario').innerHTML = [1,2,3,4,5,6,0].map(i => `<tr class="${i===n.getDay()?'h':''}"><td>${HOR[i][0]}${i===n.getDay()?' (hoje)':''}</td><td>${HOR[i][1]}</td></tr>`).join('');
+$('#duvida').href = wa('Oi, Dona Hortênsia! Vim pelo site e queria tirar uma dúvida.');
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>
