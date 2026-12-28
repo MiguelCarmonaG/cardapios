@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%23bfdbe6%22/%3E%3Ccircle cx=%228%22 cy=%229%22 r=%225%22 fill=%22%23e0572f%22/%3E%3Cpath d=%22M3 7V2l4 3M13 7V2L9 5%22 fill=%22%23e0572f%22/%3E%3C/svg%3E">
+<title>Casa do Gato Pilates · grade da semana · Saúde</title>
+<meta name="description" content="Estúdio de pilates de bairro na Saúde: toque num horário da grade, complete a frase e mande pelo WhatsApp.">
+<meta name="theme-color" content="#bfdbe6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#bfdbe6;--ink:#17285c;--red:#e0572f;--redd:#a8381a;--sun:#f6c445;--leaf:#3f7d55;--paper:#fffdf6;--h:'Young Serif',Georgia,serif;--b:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 16px/1.55 var(--b);color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.w{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--h);font-weight:400;line-height:1.1}
+h2{font-size:clamp(30px,8vw,46px);margin-bottom:10px}
+
+.hero{background:var(--sky);overflow:hidden}
+header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:9px;font:400 20px/1 var(--h);text-decoration:none}
+.logo svg{width:36px;height:36px}
+header nav{display:none;gap:26px;font-weight:600}
+header nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink);border-radius:10px;background:var(--ink);color:var(--paper);padding:11px 18px;font-weight:700;text-decoration:none;line-height:1.1;box-shadow:3px 3px 0 var(--red)}
+.btn:active{transform:translate(3px,3px);box-shadow:none}
+.btn.sm{padding:8px 12px;font-size:14px}
+.hgrid{display:grid;gap:6px}
+.hero h1{font-size:clamp(46px,13vw,84px);line-height:1;padding-top:12px}
+.hero h1 span{color:var(--redd)}
+.hero p{font-size:17px;max-width:38ch;margin:12px 0 18px}
+.hero svg.sala{display:block;width:100%;height:auto}
+.floor{height:26px;background:var(--sun);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink)}
+.tail{transform-origin:276px 122px;animation:tail 4s ease-in-out infinite}
+@keyframes tail{50%{transform:rotate(14deg)}}
+
+.sec{padding:52px 0 8px}
+.sub{max-width:52ch;margin-bottom:20px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:14px;font-weight:600;font-size:14px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:16px;height:16px;border:2px solid var(--ink);border-radius:4px}
+.ref{background:#f3a58c}.sol{background:var(--sun)}.ges{background:#c9b6e4}.apa{background:#9fd0ae}
+.quadro{border:3px solid var(--ink);border-radius:16px;background:#fff;box-shadow:6px 6px 0 var(--sky);padding:6px}
+.grade{display:grid;grid-template-columns:40px repeat(6,minmax(0,1fr));gap:4px}
+.hd{text-align:center;font:400 14px/1.15 var(--h);padding:4px 0}
+.hd small{display:block;font:500 11px var(--b)}
+.hr{font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.cel{height:50px;border:2px solid var(--ink);border-radius:8px;font-weight:700;font-size:13px;line-height:1.05;padding:0}
+.cel small{display:block;font-weight:500;font-size:10.5px}
+.cel:disabled{background:repeating-linear-gradient(45deg,#fff 0 4px,#d9dce6 4px 8px);border-color:#8d93ab;color:#3c456b;cursor:not-allowed}
+.cel[aria-pressed="true"]{background:var(--ink);color:#fff;box-shadow:0 0 0 3px var(--red)}
+.vazio{border-radius:8px;background:#f1f3f7}
+.nota{font-size:13.5px;margin-top:14px}
+
+.carta{margin-top:30px;border:3px solid var(--ink);border-radius:4px 24px 4px 24px;background:var(--sky);padding:22px 18px 24px}
+.carta h3{font-size:26px;margin-bottom:12px}
+.frase{font:400 21px/2.5 var(--h)}
+.frase input,.frase select{font:600 17px var(--b);background:var(--paper);border:0;border-bottom:3px solid var(--red);border-radius:6px 6px 0 0;padding:6px 8px;max-width:100%;vertical-align:baseline}
+.frase input{width:11ch}
+.out{margin:16px 0;background:var(--paper);border:2px dashed var(--ink);border-radius:10px;padding:12px 14px;font-size:15px}
+.wa{width:100%;font-size:17px;padding:15px}
+.wa[aria-disabled="true"]{background:#7d86a8;border-color:#7d86a8;box-shadow:none}
+
+.visita{display:grid;gap:22px;margin-top:18px}
+.visita div{border-left:4px solid var(--red);padding-left:14px}
+.visita h3{font-size:22px;margin-bottom:4px}
+.tab{width:100%;border-collapse:collapse;margin-top:8px}
+.tab td{padding:13px 0;border-bottom:2px dotted var(--ink)}
+.tab td+td{text-align:right;font:400 20px var(--h);white-space:nowrap;padding-left:10px}
+.tab small{display:block;font-size:13.5px}
+details{border-bottom:2px solid var(--sky);padding:13px 0}
+summary{font-weight:700;cursor:pointer}
+details p{padding-top:6px}
+footer{margin-top:56px;background:var(--ink);color:var(--paper);padding:36px 0 30px}
+footer h2{font-size:30px}
+footer .cols{display:grid;gap:20px}
+footer .links{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+footer .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.fim{font-size:13px;opacity:.85;margin-top:14px}
+@media (min-width:860px){
+  header nav{display:flex}
+  .hgrid{grid-template-columns:.85fr 1.15fr;align-items:end;gap:30px}
+  .hgrid>div{align-self:center;padding-bottom:30px}
+  .grade{grid-template-columns:70px repeat(6,1fr);gap:8px}
+  .cel{height:62px;font-size:16px}.cel small{font-size:12.5px}
+  .quadro{padding:16px}
+  .duas{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:start}
+  .duas .carta{margin-top:0;position:sticky;top:20px}
+  .visita{grid-template-columns:repeat(3,1fr)}
+  .baixo{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para estúdios de pilates</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20um%20est%C3%BAdio%20de%20pilates%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<div class="hero" id="topo">
+  <header class="w">
+    <a class="logo" href="#topo"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M7 16V4l9 7M29 16V4l-9 7" fill="#e0572f"/><circle cx="18" cy="21" r="13" fill="#e0572f"/><path d="M11 20q3-3 6 0M20 20q3-3 6 0M16 27l2-2 2 2" fill="none" stroke="#17285c" stroke-width="2" stroke-linecap="round"/></svg>Casa do Gato</a>
+    <nav><a href="#grade-sec">Grade</a><a href="#visita">Primeira visita</a><a href="#valores">Valores</a><a href="#local">Onde</a></nav>
+    <a class="btn sm" href="#grade-sec">Ver horários</a>
+  </header>
+  <div class="w hgrid">
+    <div>
+      <h1>Estique-se<br><span>sem pressa.</span></h1>
+      <p>Pilates com jeito de casa: turmas de até cinco, café passado na saída e um gato que acha que o reformer é dele. Na Saúde.</p>
+      <a class="btn" href="#grade-sec">Escolher meu horário</a>
+    </div>
+    <svg class="sala" viewBox="0 0 390 270" role="img" aria-label="Ilustração de um gato se espreguiçando sobre um reformer numa sala com janela em arco e plantas">
+      <path d="M92 270V112a104 104 0 01208 0v158z" fill="#fffdf6" stroke="#17285c" stroke-width="3"/>
+      <circle cx="234" cy="72" r="30" fill="#f6c445"/>
+      <path d="M196 8v262M92 130h208" stroke="#17285c" stroke-width="3" fill="none"/>
+      <path d="M94 210q50-34 102-6t102-12v58H94z" fill="#9fd0ae"/>
+      <rect x="36" y="212" width="318" height="16" rx="6" fill="#17285c"/>
+      <path d="M52 228v40M338 228v40" stroke="#17285c" stroke-width="11" stroke-linecap="round"/>
+      <path d="M334 214v-62M318 152h32" stroke="#17285c" stroke-width="9" stroke-linecap="round"/>
+      <rect x="78" y="188" width="196" height="24" rx="10" fill="#e0572f" stroke="#17285c" stroke-width="3"/>
+      <path d="M274 200l7-7 8 14 8-14 8 14 8-14 8 14 7-7h6" fill="none" stroke="#17285c" stroke-width="3" stroke-linejoin="round"/>
+      <path class="tail" d="M262 118c30-6 42-34 26-52-8-9-20-3-16 7" fill="none" stroke="#17285c" stroke-width="15" stroke-linecap="round"/>
+      <path d="M92 178c26-2 46-6 62-20 26-32 62-58 92-52 28 7 30 34 24 50l-6 28h-24l-2-28c-20 4-40 8-56 18-16 16-34 18-52 14z" fill="#17285c"/>
+      <path d="M148 172L84 182M168 178l-52 8M242 150l-6 34h22" fill="none" stroke="#17285c" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M103 146l-3-34 24 18h14l20-20 2 36c6 26-10 40-28 40s-34-14-29-40z" fill="#17285c"/>
+      <path d="M114 154q7 6 14 0M140 154q7 6 14 0" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round"/>
+      <path d="M130 165h8l-4 5z" fill="#e0572f"/>
+      <path d="M104 166l-22-3M106 173l-20 5M164 166l22-3M162 173l20 5" stroke="#17285c" stroke-width="2"/>
+      <path d="M22 268l-6-44h50l-6 44z" fill="#e0572f" stroke="#17285c" stroke-width="3"/>
+      <path d="M41 224C40 190 34 160 14 142M41 224c2-44 10-70 28-92M41 224c-4-24-14-36-32-40M41 224c8-22 20-34 34-36" fill="none" stroke="#3f7d55" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="346" cy="70" r="22" fill="#fffdf6" stroke="#17285c" stroke-width="3"/><path d="M346 56v14l10 6" fill="none" stroke="#17285c" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+  </div>
+  <div class="floor"></div>
+</div>
+
+<main class="w">
+  <section class="sec" id="grade-sec">
+    <h2>A grade da semana</h2>
+    <p class="sub">É a mesma que fica na parede da recepção. Toque num quadradinho e a sua mensagem se escreve logo abaixo.</p>
+    <div class="duas">
+      <div>
+        <div class="legend"><span><i class="ref"></i>Reformer</span><span><i class="sol"></i>Solo</span><span><i class="apa"></i>Aparelhos</span><span><i class="ges"></i>Gestantes</span></div>
+        <div class="quadro"><div class="grade" id="grade"></div></div>
+        <p class="nota">Listrado é turma cheia. Cada quadradinho vale para a próxima data daquele dia.</p>
+      </div>
+      <div class="carta" id="carta">
+        <h3>Seu bilhete para a gente</h3>
+        <p class="frase">Oi! Eu sou <input id="nome" maxlength="30" placeholder="seu nome" aria-label="Seu nome" autocomplete="given-name"> e quero <select id="tipo" aria-label="O que você quer"><option value="exp">fazer a aula experimental</option><option value="plano">começar um plano</option><option value="rep">repor uma aula</option></select> na turma de <select id="turma" aria-label="Turma"></select>. Sobre pilates: <select id="exp" aria-label="Sua experiência"><option>nunca fiz</option><option>já pratico</option><option>estou voltando</option></select>.</p>
+        <div class="out" id="msg" aria-live="polite"></div>
+        <a class="btn wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Escolha uma turma</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="visita">
+    <h2>Como é a primeira visita</h2>
+    <div class="visita">
+      <div><h3>Na chegada</h3><p>Uma conversa de dez minutos sobre rotina, dores e cirurgias. Se houver algo médico em andamento, pedimos a liberação.</p></div>
+      <div><h3>Na aula</h3><p>Cinquenta minutos numa turma de verdade, com a fisioterapeuta ajustando a mola e o exercício para você.</p></div>
+      <div><h3>Na saída</h3><p>Café ou chá na cozinha, e a gente conta o que observou. Matrícula só se você quiser.</p></div>
+    </div>
+  </section>
+
+  <div class="baixo">
+    <section class="sec" id="valores">
+      <h2>Valores</h2>
+      <table class="tab">
+        <tr><td>Aula experimental<small>abatida se fizer matrícula</small></td><td>R$ 45</td></tr>
+        <tr><td>Uma vez por semana<small>plano mensal</small></td><td>R$ 310</td></tr>
+        <tr><td>Duas vezes por semana<small>com uma reposição no mês</small></td><td>R$ 480</td></tr>
+        <tr><td>Três vezes por semana<small>com duas reposições</small></td><td>R$ 630</td></tr>
+        <tr><td>Aula avulsa</td><td>R$ 95</td></tr>
+      </table>
+    </section>
+    <section class="sec">
+      <h2>Perguntam muito</h2>
+      <details><summary>Tem gato mesmo?</summary><p>Tem, e ele fica do lado de fora da sala durante a aula. Se você tem alergia, avise no bilhete.</p></details>
+      <details><summary>Que roupa usar?</summary><p>Qualquer uma que estique, e meia antiderrapante. Sapato fica na entrada.</p></details>
+      <details><summary>E se eu precisar faltar?</summary><p>Avisando seis horas antes, a reposição entra conforme o seu plano.</p></details>
+      <details><summary>Grávidas podem?</summary><p>Na turma de gestantes, a partir da 12ª semana e com liberação do obstetra.</p></details>
+    </section>
+  </div>
+</main>
+
+<footer id="local">
+  <div class="w">
+    <div class="cols">
+      <div><h2>A casa fica aqui</h2><p>Rua Exemplo do Gato, 38 · Saúde, São Paulo<br>(endereço fictício)</p></div>
+      <div><p><b>Segunda a sexta</b>, das 7h às 20h<br><b>Sábado</b>, das 8h ao meio-dia<br><b>Domingo</b>, o gato dorme</p></div>
+    </div>
+    <div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Sa%C3%BAde+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a><a class="btn" href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a class="btn" id="direto" href="https://wa.me/?text=" target="_blank" rel="noopener">WhatsApp</a></div>
+    <p class="fim">Casa do Gato Pilates é um estúdio fictício. Site de exemplo, personalizado com a sua marca. Ilustrações desenhadas para esta página. <a href="../">Ver outros estilos</a></p>
+  </div>
+</footer>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $ = s => document.querySelector(s);
+const pad = n => String(n).padStart(2,'0');
+const DN=['domingo','segunda','terça','quarta','quinta','sexta','sábado'], DC=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const FERIADOS=['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25'];
+const MOD={R:{n:'Reformer',c:'ref',a:'Ref.'},S:{n:'Solo',c:'sol',a:'Solo'},A:{n:'Aparelhos',c:'apa',a:'Apar.'},G:{n:'Gestantes',c:'ges',a:'Gest.'}};
+/* linhas: horário; colunas: seg..sáb ('-' = sem turma) */
+const HORAS=['07h','08h','09h','10h','17h','18h','19h'];
+const GRADE=['RSRSR-','SRARSR','AGRGAS','-A-A-R','RSGSR-','SRARS-','ARSRA-'];
+const hoje=new Date(); hoje.setHours(0,0,0,0);
+function quando(col,h){ // próxima data daquele dia da semana
+  const d=new Date(hoje); d.setDate(hoje.getDate()+((col+1-hoje.getDay()+7)%7));
+  const t=new Date(d); t.setHours(parseInt(h));
+  if(t<Date.now()+36e5) d.setDate(d.getDate()+7);
+  while(FERIADOS.includes(`${pad(d.getMonth()+1)}-${pad(d.getDate())}`)) d.setDate(d.getDate()+7);
+  return d;
+}
+const T=[];
+HORAS.forEach((h,r)=>[...GRADE[r]].forEach((k,c)=>{ if(k==='-')return; const d=quando(c,h); const cheia=(r*7+c*3+d.getDate())%9===0; T.push({id:`${r}-${c}`,r,c,h,m:MOD[k],d,cheia}); }));
+const dm=d=>`${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+let sel=null;
+let g='<div></div>'+[1,2,3,4,5,6].map(i=>`<div class="hd">${DC[i]}</div>`).join('');
+HORAS.forEach((h,r)=>{ g+=`<div class="hr">${h}</div>`; for(let c=0;c<6;c++){ const t=T.find(x=>x.r===r&&x.c===c);
+  g+= t ? `<button type="button" class="cel ${t.m.c}" data-id="${t.id}" aria-pressed="false" ${t.cheia?'disabled':''} aria-label="${t.m.n}, ${DN[c+1]} ${dm(t.d)} às ${h}${t.cheia?', turma cheia':''}">${t.m.a}<small>${t.cheia?'cheia':dm(t.d)}</small></button>` : '<div class="vazio"></div>'; }});
+$('#grade').innerHTML=g;
+$('#turma').innerHTML='<option value="">escolha na grade</option>'+[1,2,3,4,5,6].map(i=>`<optgroup label="${DN[i]}">${T.filter(t=>t.c===i-1&&!t.cheia).map(t=>`<option value="${t.id}">${t.m.n}, ${DC[i].toLowerCase()} ${dm(t.d)}, ${t.h}</option>`).join('')}</optgroup>`).join('');
+function msg(){
+  const n=$('#nome').value.trim(), v=$('#tipo').value;
+  const q={exp:'fazer a aula experimental (R$ 45)',plano:'começar um plano',rep:'repor uma aula'}[v];
+  return `Oi, Casa do Gato!${n?` Eu sou ${n}.`:''} Quero ${q} na turma de ${sel.m.n} de ${DN[sel.d.getDay()]}, ${dm(sel.d)}, às ${sel.h}. Sobre pilates: ${$('#exp').value}.`;
+}
+function upd(){
+  const b=$('#wa');
+  document.querySelectorAll('.cel').forEach(c=>c.setAttribute('aria-pressed',!!sel&&c.dataset.id===sel.id));
+  $('#turma').value=sel?sel.id:'';
+  $('#msg').textContent=sel?msg():'Falta só escolher a turma, na grade ou na lista acima.';
+  b.href=sel?`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}`:'#';
+  b.setAttribute('aria-disabled',!sel); b.textContent=sel?'Mandar no WhatsApp':'Escolha uma turma';
+}
+$('#grade').addEventListener('click',e=>{ const b=e.target.closest('.cel'); if(!b||b.disabled)return; sel=T.find(t=>t.id===b.dataset.id); upd();
+  if(innerWidth<860){ const y=$('#carta').getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--mc-bar'))||0)-8; scrollTo({top:y,behavior:'smooth'}); } });
+$('#turma').addEventListener('change',e=>{ sel=T.find(t=>t.id===e.target.value)||null; upd(); });
+['#nome','#tipo','#exp'].forEach(s=>$(s).addEventListener('input',upd));
+$('#wa').addEventListener('click',e=>{ if(!sel){ e.preventDefault(); $('#grade-sec').scrollIntoView(); }});
+$('#direto').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Casa do Gato! Vim pelo site e queria tirar uma dúvida.')}`;
+upd();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

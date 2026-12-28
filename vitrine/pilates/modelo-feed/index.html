@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%228%22 fill=%22%232438d8%22/%3E%3Cpath d=%22M3 8l2-3 2 6 2-6 2 6 2-3%22 fill=%22none%22 stroke=%22%23d7f24b%22 stroke-width=%221.6%22/%3E%3C/svg%3E">
+<title>Mola Pilates · as aulas do dia · Perdizes</title>
+<meta name="description" content="Role as aulas da Mola, veja a próxima turma com vaga e marque sua aula experimental pelo WhatsApp.">
+<meta name="theme-color" content="#2438d8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14112b;--cream:#fff3dc;--blue:#2438d8;--tom:#ff5a36;--lime:#d7f24b;--pink:#ffb3c7;--green:#0f7058;--f:'Bricolage Grotesque','Arial Narrow',system-ui,sans-serif;--head:104px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y mandatory;scroll-padding-top:var(--mc-bar,0px)!important;background:var(--ink);-webkit-text-size-adjust:100%}
+body{font-family:var(--f);color:var(--ink);background:var(--ink);overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:2px}
+
+.top{position:fixed;z-index:20;top:0;left:0;right:0;padding:10px 14px 0;color:var(--c,var(--cream));transition:color .25s;background:var(--hb,var(--blue))}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:7px;text-decoration:none;font-weight:800;font-size:27px;letter-spacing:-.045em;line-height:1}
+.logo svg{width:34px;height:22px}
+.exp{border:2px solid currentColor;border-radius:99px;padding:9px 14px;font-weight:700;font-size:14px;line-height:1;white-space:nowrap}
+.chips{display:flex;gap:4px;max-width:1180px;margin:0 auto;padding:8px 0 9px;overflow-x:auto;scrollbar-width:none}
+.chip{flex:none;padding:7px 13px;border-radius:99px;font-weight:600;font-size:14.5px;line-height:1;white-space:nowrap}
+.chip[aria-current="true"]{background:var(--c,var(--cream));color:var(--hb,var(--blue))}
+
+.post{--bg:var(--blue);--fg:var(--cream);position:relative;display:flex;flex-direction:column;height:calc(100vh - var(--mc-bar,0px));height:calc(100svh - var(--mc-bar,0px));min-height:560px;padding:var(--head) 0 0;background:var(--bg);color:var(--fg);scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;isolation:isolate}
+.art{position:relative;flex:1;min-height:0}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.giant{position:absolute;z-index:-1;left:0;right:0;top:calc(var(--head) - 4px);text-align:center;font-weight:800;font-stretch:75%;font-size:var(--gs,150px);line-height:.82;letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap;opacity:.16;pointer-events:none}
+.cap{padding:6px 18px calc(18px + env(safe-area-inset-bottom));width:100%}
+.next{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.next b{font-size:64px;font-weight:800;font-stretch:75%;line-height:.85;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.next span{font-size:14px;font-weight:600;line-height:1.15}
+.post h2{font-size:33px;font-weight:800;line-height:.98;letter-spacing:-.035em;margin:4px 0 6px}
+.post p{font-size:15px;line-height:1.35;max-width:40ch;font-weight:400}
+.facts{display:flex;flex-wrap:wrap;gap:4px 14px;margin:9px 0 12px;font-size:13.5px;font-weight:700}
+.go{display:flex;width:100%;align-items:center;justify-content:space-between;height:54px;padding:0 20px;border-radius:99px;background:var(--fg);color:var(--bg);font-weight:800;font-size:18px;letter-spacing:-.01em}
+.go:active{transform:scale(.98)}
+.down{display:flex;justify-content:center;gap:8px;margin-top:10px;font-size:13px;font-weight:600}
+
+.cover h1{font-weight:800;font-stretch:75%;font-size:clamp(76px,24vw,104px);line-height:.84;letter-spacing:-.04em;margin-bottom:12px}
+.cover h1 i{font-style:normal;color:var(--lime);display:block}
+.cover .art{margin-top:4px}
+.coil{transform-origin:50% 100%;animation:boing 3.2s cubic-bezier(.3,1.6,.4,1) infinite}
+.rider{animation:ride 3.2s cubic-bezier(.3,1.6,.4,1) infinite}
+@keyframes boing{0%,100%{transform:scaleY(1)}45%{transform:scaleY(.72)}}
+@keyframes ride{0%,100%{transform:translateY(0)}45%{transform:translateY(36px)}}
+
+.end{height:auto;min-height:calc(100svh - var(--mc-bar,0px));background:var(--cream);color:var(--ink);padding:calc(var(--head) + 18px) 18px 34px;--bg:var(--cream);--fg:var(--ink)}
+.end .in{max-width:640px;margin:0 auto;width:100%}
+.end h2{font-size:40px;margin-bottom:14px}
+.end h3{font-size:19px;margin:26px 0 8px;letter-spacing:-.02em}
+.price{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:2px solid var(--ink);font-size:16px}
+.price b{white-space:nowrap}
+.end p{font-size:15px}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.links a,.links button{border:2px solid var(--ink);border-radius:99px;padding:11px 16px;font-weight:700;font-size:14.5px;text-decoration:none;line-height:1}
+.links .solid{background:var(--ink);color:var(--cream)}
+.foot{font-size:12.5px!important;max-width:none!important}
+
+.ov{position:fixed;z-index:40;top:0;bottom:0;left:0;right:0;display:flex;align-items:flex-end;justify-content:center;background:rgba(20,17,43,.6);visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s}
+.ov.open{visibility:visible;opacity:1}
+.sheet{width:min(100%,520px);max-height:94%;display:flex;flex-direction:column;background:var(--cream);border-radius:28px 28px 0 0;transform:translateY(40px);transition:transform .35s cubic-bezier(.3,1.4,.4,1)}
+.ov.open .sheet{transform:none}
+.sheet header{display:flex;justify-content:space-between;align-items:center;padding:16px 18px 6px}
+.sheet h3{font-size:28px;font-weight:800;letter-spacing:-.035em;line-height:1}
+.x{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--cream);font-size:20px}
+.body{overflow-y:auto;overscroll-behavior:contain;padding:4px 18px 20px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px 0 10px}
+.tabs button{flex:none;border:2px solid var(--ink);border-radius:99px;padding:8px 13px;font-weight:700;font-size:14px;line-height:1}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+.lab{font-weight:800;font-size:17px;margin:10px 0 2px;letter-spacing:-.01em}
+.day{display:grid;grid-template-columns:64px 1fr;gap:8px;padding:9px 0;border-bottom:1.5px solid rgba(20,17,43,.18);align-items:center}
+.day>span{font-weight:800;font-size:15px;line-height:1.05}
+.day>span small{display:block;font-weight:400;font-size:12.5px}
+.hrs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.slot{min-width:0;border-radius:14px;background:#fff;padding:7px 2px 6px;font-weight:800;font-size:16px;line-height:1;font-variant-numeric:tabular-nums}
+.slot i{display:flex;justify-content:center;gap:3px;margin-top:5px}
+.slot i u{width:7px;height:7px;border-radius:50%;background:var(--green)}
+.slot i u.o{background:rgba(20,17,43,.18)}
+.slot[aria-pressed="true"]{background:var(--blue);color:#fff}
+.slot[aria-pressed="true"] i u{background:var(--lime)}
+.slot[aria-pressed="true"] i u.o{background:rgba(255,255,255,.3)}
+.slot:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.key{font-size:12.5px;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.two button{border:2px solid var(--ink);border-radius:18px;padding:10px 12px;text-align:left;line-height:1.15}
+.two b{display:block;font-size:15px}.two span{font-size:13px}
+.two button[aria-pressed="true"]{background:var(--ink);color:var(--cream)}
+input{width:100%;margin-top:6px;border:2px solid var(--ink);border-radius:14px;background:#fff;padding:12px 14px;font-size:16px}
+.msg{margin-top:14px;background:#fff;border-radius:18px 18px 18px 4px;padding:13px 15px;font-size:14.5px;line-height:1.4}
+.wa{display:flex;align-items:center;justify-content:center;height:56px;margin-top:10px;border-radius:99px;background:var(--tom);font-weight:800;font-size:18px;text-decoration:none}
+.wa[aria-disabled="true"]{background:#ddd3c0;color:#5b5668}
+
+@media (min-width:900px){
+  :root{--head:112px}
+  .top{padding:14px 40px 0}
+  .post:not(.end){display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);grid-template-rows:minmax(0,1fr);column-gap:30px;padding:var(--head) max(40px,calc(50% - 590px)) 30px}
+  .art{height:100%}
+  .cap{align-self:center;padding:0}
+  .giant{font-size:calc(var(--gs,150px)*2.3);top:auto;bottom:-20px}
+  .post h2{font-size:56px}
+  .next b{font-size:110px}
+  .post p{font-size:18px}
+  .cover h1{font-size:150px}
+  .ov{align-items:center}
+  .sheet{border-radius:28px;max-height:90%}
+}
+@media (max-height:640px){.post p.d{display:none}.next b{font-size:48px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para estúdios de pilates</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20tenho%20um%20est%C3%BAdio%20de%20pilates%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="top" id="top">
+  <div class="bar">
+    <a class="logo" href="#capa"><svg viewBox="0 0 34 22" aria-hidden="true"><path d="M2 11h3l3-8 6 16 6-16 6 16 3-8h3" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>mola</a>
+    <button class="exp" type="button" data-ag="">Aula experimental</button>
+  </div>
+  <nav class="chips" id="chips" aria-label="Categorias"></nav>
+</header>
+<main id="feed"></main>
+
+<div class="ov" id="ov">
+  <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="st">
+    <header><h3 id="st">Marcar aula</h3><button class="x" id="close" type="button" aria-label="Fechar">×</button></header>
+    <div class="body" id="body">
+      <div class="tabs" id="mods" role="group" aria-label="Qual aula"></div>
+      <p class="lab">Próximas turmas</p>
+      <div id="grade"></div>
+      <p class="key">As bolinhas verdes são os lugares livres na turma.</p>
+      <div class="two" id="tipo" role="group" aria-label="Tipo de aula"></div>
+      <p class="lab"><label for="nome">Seu nome (se quiser)</label></p>
+      <input id="nome" maxlength="40" autocomplete="given-name" placeholder="ex.: Dani">
+      <div class="msg" id="msg" aria-live="polite"></div>
+      <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">Escolha um horário</a>
+    </div>
+  </section>
+</div>
+
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const C = {ink:'#14112b',cream:'#fff3dc',blue:'#2438d8',tom:'#ff5a36',lime:'#d7f24b',pink:'#ffb3c7',green:'#0f7058',wine:'#6b1030'};
+/* traço grosso de ponta redonda: membros das figuras */
+const L = (d,c,w) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+const O = (x,y,r,c) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${c}"/>`;
+const R = (x,y,w,h,c,rx=0) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${c}"/>`;
+const mola = (x1,x2,y,c) => { let d=`M${x1} ${y}`; for(let x=x1+8,i=0;x<x2-6;x+=8,i++) d+=`L${x} ${y+(i%2?6:-6)}`; return L(d+`L${x2} ${y}`,c,3.5); };
+
+const ART = {
+reformer: O(262,110,86,C.tom)
+  +R(14,232,336,16,C.ink,8)+R(26,246,12,32,C.ink,4)+R(322,246,12,32,C.ink,4)
+  +L('M322 236V160M308 160h30',C.ink,11)+mola(196,320,222,C.lime)
+  +R(46,212,156,18,C.lime,9)+R(52,188,14,26,C.ink,6)
+  +L('M192 196L228 128L306 154',C.pink,23)
+  +L('M100 195C130 188 160 194 188 198',C.cream,36)+L('M188 196L252 112L316 154',C.cream,25)
+  +L('M112 190L148 208L186 208',C.cream,14)+O(72,182,22,C.cream)+O(52,170,11,C.ink)+L('M52 170C60 158 78 156 88 166',C.ink,9),
+solo: O(96,92,70,C.lime)
+  +R(20,246,322,14,C.ink,7)+R(318,224,30,34,C.ink,15)+O(333,241,7,C.tom)
+  +L('M184 224L318 112',C.cream,20)
+  +L('M108 192C118 224 144 234 182 228',C.ink,36)+L('M178 230L332 138',C.ink,24)
+  +L('M122 200L188 208L236 204',C.ink,13)+O(88,166,23,C.ink)+O(68,156,12,C.ink)
+  +L('M250 214l16 4M252 228l20 0M90 122l-4-14M118 128l8-12',C.ink,4),
+chair: O(116,112,82,C.pink)
+  +R(30,276,300,8,C.ink,4)+R(172,184,98,92,C.ink,10)+R(164,174,114,16,C.tom,8)
+  +L('M172 262L112 232',C.ink,9)+R(82,222,58,14,C.tom,7)+mola(122,176,206,C.ink)
+  +L('M208 100L164 148L112 214',C.blue,21)
+  +L('M208 100L250 132L232 166',C.blue,25)+L('M232 168l24 0',C.blue,13)+L('M208 100C212 82 214 66 212 50',C.blue,34)
+  +L('M210 58L160 66L110 52',C.blue,13)+L('M214 60L258 76L298 58',C.blue,13)+O(212,22,20,C.blue)+O(231,14,11,C.ink),
+cadillac: O(246,132,78,C.blue)
+  +L('M32 280V22H328V280M32 62h24M304 62h24',C.cream,9)+R(32,230,296,18,C.lime,6)
+  +mola(32,32,0,C.cream)+L('M214 26l8 12-10 8 10 8-10 8 8 8M266 26l-8 12 10 8-10 8 10 8-8 8',C.cream,3.5)
+  +L('M196 72h88',C.lime,10)
+  +L('M178 166L236 112L262 78',C.pink,20)
+  +L('M102 216C132 220 148 184 180 168',C.tom,35)+L('M180 166L214 118L232 76',C.tom,24)
+  +L('M110 218L146 222L186 220',C.tom,13)+O(76,208,22,C.tom)+O(56,212,12,C.ink),
+gestantes: O(100,104,80,C.cream)
+  +R(30,272,300,8,C.wine,4)+O(172,212,62,C.blue)+L('M130 188c10-18 28-26 46-25',C.cream,7)
+  +L('M178 156L232 166L232 262',C.tom,22)
+  +L('M170 152C158 132 160 104 170 84',C.wine,36)+O(196,122,28,C.wine)
+  +L('M172 160L250 156L258 262',C.wine,27)+L('M258 266l22 0',C.wine,13)
+  +L('M168 92L146 130L200 146',C.cream,19)+L('M168 92L146 130L200 146',C.wine,12)+O(178,48,23,C.wine)+O(157,34,14,C.wine)
+  +L('M262 82c10-16 34-8 24 10l-24 22-24-22c-10-18 14-26 24-10z',C.tom,5),
+mobilidade: O(252,98,66,C.pink)+O(252,98,40,C.tom)
+  +R(20,256,322,14,C.lime,7)
+  +L('M178 232C250 206 282 226 268 244C244 256 214 246 190 250',C.pink,26)
+  +L('M172 224C196 190 178 160 146 140',C.cream,37)
+  +L('M146 140C172 76 130 38 70 66',C.cream,14)+L('M140 146L98 192L82 244',C.cream,14)
+  +L('M168 236C130 232 120 242 142 250L214 248',C.cream,24)+O(112,122,23,C.cream)+O(98,103,12,C.ink),
+};
+
+const CATS = [{id:'aparelhos',nome:'Aparelhos'},{id:'solo',nome:'Solo'},{id:'cuidado',nome:'Cuidado'}];
+/* dias: 1=seg … 6=sáb */
+const AULAS = [
+ {id:'reformer',cat:'aparelhos',nome:'Reformer',giant:'mola',gs:'190px',bg:C.blue,fg:C.cream,preco:115,lug:4,dias:[1,2,3,4,5,6],h:['07h','09h','12h','18h','19h'],desc:'Deitado, sentado ou em pé no carrinho que desliza. A mola ajuda e também cobra.',alt:'Ilustração de pessoa empurrando a barra do reformer'},
+ {id:'solo',cat:'solo',nome:'Solo',giant:'cem',gs:'230px',bg:C.tom,fg:C.ink,preco:80,lug:6,dias:[1,3,5],h:['08h','18h30','19h30'],desc:'No colchonete, com bola, faixa e arco. É onde o centro do corpo aprende o serviço.',alt:'Ilustração do exercício os cem, no colchonete'},
+ {id:'chair',cat:'aparelhos',nome:'Chair',giant:'sobe',gs:'180px',bg:C.lime,fg:C.ink,preco:115,lug:3,dias:[2,4,6],h:['08h','10h','17h','20h'],desc:'Uma caixa, um pedal e duas molas. Equilíbrio e força de perna em pouco espaço.',alt:'Ilustração de pessoa em equilíbrio sobre a chair'},
+ {id:'cadillac',cat:'aparelhos',nome:'Cadillac',giant:'alto',gs:'200px',bg:'#1b1a2e',fg:C.cream,preco:130,lug:2,dias:[2,3,5],h:['10h','14h','17h'],desc:'A cama com torre, barras e molas penduradas. Para descolar a coluna com apoio.',alt:'Ilustração de pessoa no cadillac com os pés na barra suspensa'},
+ {id:'gestantes',cat:'cuidado',nome:'Gestantes',giant:'ar',gs:'290px',bg:C.pink,fg:C.wine,preco:130,lug:3,dias:[2,4,6],h:['09h','11h','16h'],desc:'Respiração, assoalho pélvico e costas. A partir da 12ª semana, com liberação médica.',alt:'Ilustração de gestante sentada na bola'},
+ {id:'mobilidade',cat:'cuidado',nome:'Mobilidade',giant:'abre',gs:'170px',bg:C.green,fg:C.cream,preco:80,lug:6,dias:[1,4,6],h:['07h30','13h','20h'],desc:'Ritmo calmo, alongamento com controle e coluna em todas as direções.',alt:'Ilustração de alongamento lateral sentado'},
+];
+const FERIADOS = ['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25'];
+const DN = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'], DC=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
+const pad = n => String(n).padStart(2,'0');
+const dm = d => `${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+const hoje = new Date(); hoje.setHours(0,0,0,0);
+const rot = d => { const n = Math.round((d-hoje)/864e5); return n===0?'Hoje':n===1?'Amanhã':DC[d.getDay()]; };
+const hash = s => { let h=2166136261; for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)} return h>>>0; };
+function turmas(a, max=5){
+  const out=[];
+  for(let i=0;i<21 && out.length<max;i++){
+    const d=new Date(hoje); d.setDate(hoje.getDate()+i);
+    if(!a.dias.includes(d.getDay()) || FERIADOS.includes(`${pad(d.getMonth()+1)}-${pad(d.getDate())}`)) continue;
+    const hs = a.h.filter(h => d.getDay()!==6 || parseInt(h)<=12).map(h => {
+      const t=new Date(d); const [H,M]=h.split('h'); t.setHours(+H,+M||0);
+      const x=hash(a.id+h+d.getDate()+'-'+d.getMonth());
+      return {h, passado:t<Date.now()+36e5, livres:x%7===0?0:1+(x>>>5)%a.lug};
+    }).filter(x=>!x.passado);
+    if(hs.length) out.push({d,hs});
+  }
+  return out;
+}
+const prox = a => { for(const t of turmas(a)){ const s=t.hs.find(x=>x.livres); if(s) return {d:t.d,...s}; } };
+const seta = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>';
+
+/* capa: mola gigante com bola em cima */
+let coil=''; for(let i=0;i<6;i++){ const y=132+i*26; coil += `<ellipse cx="180" cy="${y}" rx="78" ry="17" fill="none" stroke="${C.lime}" stroke-width="13"/>`; }
+let html = `<section class="post cover" id="capa" data-cat="" data-hb="${C.blue}" data-c="${C.cream}">
+  <div class="art"><svg viewBox="0 0 360 310" role="img" aria-label="Ilustração de uma mola gigante balançando uma bola de pilates">
+    ${R(54,282,252,16,C.ink,8)}<g class="coil">${coil}</g>
+    <g class="rider">${O(180,66,56,C.tom)}${L('M144 52c6-14 18-23 32-26',C.cream,8)}</g>
+    ${O(52,96,13,C.pink)}${O(316,190,22,C.pink)}${L('M292 46l22-12M302 70l26 0',C.cream,6)}${L('M40 196l22 10M32 222h26',C.cream,6)}
+  </svg></div>
+  <div class="cap"><h1>Pilates<i>com mola.</i></h1>
+    <p>Estúdio de bairro em Perdizes, turmas pequenas. Cada tela é uma aula: veja a próxima com vaga e garanta a sua.</p>
+    <div class="down"><span>Role para ver as aulas</span><span aria-hidden="true">↓</span></div></div>
+</section>`;
+AULAS.forEach(a => {
+  const p = prox(a), quando = p ? (rot(p.d)==='Hoje'||rot(p.d)==='Amanhã' ? rot(p.d).toLowerCase() : DN[p.d.getDay()]) : '';
+  html += `<article class="post" id="a-${a.id}" data-cat="${a.cat}" data-hb="${a.bg}" data-c="${a.fg}" style="--bg:${a.bg};--fg:${a.fg};--gs:${a.gs}" aria-label="${a.nome}">
+    <div class="giant" aria-hidden="true">${a.giant}</div>
+    <div class="art"><svg viewBox="0 0 360 290" role="img" aria-label="${a.alt}">${ART[a.id]}</svg></div>
+    <div class="cap">
+      ${p?`<div class="next"><b>${p.h}</b><span>próxima turma<br>${quando} · ${p.livres} ${p.livres>1?'lugares':'lugar'}</span></div>`:''}
+      <h2>${a.nome}</h2><p class="d">${a.desc}</p>
+      <div class="facts"><span>50 minutos</span><span>até ${a.lug} por turma</span><span>R$ ${a.preco} avulsa</span></div>
+      <button class="go" type="button" data-ag="${a.id}">Quero esta aula ${seta}</button>
+    </div>
+  </article>`;
+});
+html += `<section class="post end" id="fim" data-cat="" data-hb="${C.cream}" data-c="${C.ink}"><div class="in">
+  <h2>Quanto custa e onde fica</h2>
+  <div class="price"><span>Aula experimental (uma vez)</span><b>R$ 55</b></div>
+  <div class="price"><span>1 vez por semana</span><b>R$ 340/mês</b></div>
+  <div class="price"><span>2 vezes por semana</span><b>R$ 540/mês</b></div>
+  <div class="price"><span>3 vezes por semana</span><b>R$ 720/mês</b></div>
+  <h3>Antes da primeira aula</h3>
+  <p>Venha de roupa que estica e meia antiderrapante. Conte para a instrutora se tem dor, lesão ou cirurgia recente. Remarcação com 6 horas de antecedência.</p>
+  <h3>Onde</h3>
+  <p>Rua Exemplo da Mola, 120 · Perdizes, São Paulo (endereço fictício)<br>Segunda a sexta, 7h às 21h · sábado, 8h às 13h</p>
+  <div class="links"><button type="button" class="solid" data-ag="">Marcar aula experimental</button><a href="https://www.google.com/maps/search/?api=1&query=Perdizes+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a><a id="direto" target="_blank" rel="noopener" href="https://wa.me/?text=">WhatsApp</a></div>
+  <p class="foot">Mola Pilates é um estúdio fictício. Site de exemplo, personalizado com a sua marca. Ilustrações desenhadas para esta página. <a href="../">Ver outros estilos</a></p>
+</div></section>`;
+const $ = s => document.querySelector(s);
+$('#feed').innerHTML = html;
+$('#chips').innerHTML = CATS.map(c=>`<button class="chip" type="button" data-cat="${c.id}" aria-current="false">${c.nome}</button>`).join('');
+$('#direto').href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Mola! Vim pelo site e queria tirar uma dúvida.')}`;
+
+/* cabeçalho acompanha a cor da tela; categoria ativa */
+const top_ = $('#top'), posts=[...document.querySelectorAll('.post')];
+let atual;
+function sync(){
+  const lim = (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--mc-bar'))||0) + 60;
+  const p = [...posts].reverse().find(p=>p.getBoundingClientRect().top<=lim) || posts[0];
+  if(p===atual) return; atual=p;
+  top_.style.setProperty('--hb',p.dataset.hb); top_.style.setProperty('--c',p.dataset.c);
+  document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-current',c.dataset.cat===p.dataset.cat));
+}
+addEventListener('scroll',sync,{passive:true}); sync();
+$('#chips').addEventListener('click',e=>{ const c=e.target.closest('.chip'); if(c) document.querySelector(`.post[data-cat="${c.dataset.cat}"]`).scrollIntoView({behavior:'smooth'}); });
+
+/* folha: grade da aula */
+const st = {aula:AULAS[0], dia:null, h:null, tipo:'exp'};
+function msg(){
+  const d=st.dia, nome=$('#nome').value.trim();
+  return `Oi, Mola! Quero ${st.tipo==='exp'?'fazer a aula experimental (R$ 55)':`marcar uma aula avulsa (R$ ${st.aula.preco})`} de ${st.aula.nome} ${[0,6].includes(d.getDay())?'no':'na'} ${DN[d.getDay()]}, ${dm(d)}, às ${st.h}.${nome?` Meu nome é ${nome}.`:''}`;
+}
+function render(){
+  $('#mods').innerHTML = AULAS.map(a=>`<button type="button" data-m="${a.id}" aria-pressed="${a===st.aula}">${a.nome}</button>`).join('');
+  $('#grade').innerHTML = turmas(st.aula).map(t=>`<div class="day"><span>${rot(t.d)}<small>${dm(t.d)}</small></span><div class="hrs">${t.hs.map(s=>{
+    const on = st.dia && +st.dia===+t.d && st.h===s.h;
+    return `<button type="button" class="slot" data-d="${+t.d}" data-h="${s.h}" aria-pressed="${!!on}" ${s.livres?'':'disabled'} aria-label="${rot(t.d)} ${dm(t.d)}, ${s.h}, ${s.livres?s.livres+' lugares':'turma cheia'}">${s.h}<i>${Array.from({length:st.aula.lug},(_,i)=>`<u class="${i<s.livres?'':'o'}"></u>`).join('')}</i></button>`;}).join('')}</div></div>`).join('');
+  $('#tipo').innerHTML = [['exp','Experimental','R$ 55, primeira vez'],['avulsa','Avulsa',`R$ ${st.aula.preco}`]].map(([k,n,s])=>`<button type="button" data-t="${k}" aria-pressed="${st.tipo===k}"><b>${n}</b><span>${s}</span></button>`).join('');
+  upd();
+}
+function upd(){
+  const ok=!!st.h, b=$('#wa');
+  $('#msg').textContent = ok ? msg() : 'Toque num horário e a mensagem aparece aqui, pronta.';
+  b.href = ok ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg())}` : '#';
+  b.setAttribute('aria-disabled',!ok); b.textContent = ok?'Enviar no WhatsApp':'Escolha um horário';
+}
+$('#mods').addEventListener('click',e=>{const b=e.target.closest('[data-m]'); if(!b)return; st.aula=AULAS.find(a=>a.id===b.dataset.m); st.dia=st.h=null; const x=$('#mods').scrollLeft; render(); $('#mods').scrollLeft=x;});
+$('#grade').addEventListener('click',e=>{const b=e.target.closest('[data-h]'); if(!b||b.disabled)return; st.dia=new Date(+b.dataset.d); st.h=b.dataset.h; render();});
+$('#tipo').addEventListener('click',e=>{const b=e.target.closest('[data-t]'); if(!b)return; st.tipo=b.dataset.t; render();});
+$('#nome').addEventListener('input',upd);
+$('#wa').addEventListener('click',e=>{ if(!st.h){ e.preventDefault(); $('#body').scrollTo({top:0,behavior:'smooth'}); }});
+let antes;
+function abre(id){
+  if(id && id!==st.aula.id){ st.aula=AULAS.find(a=>a.id===id); st.dia=st.h=null; }
+  render(); antes=document.activeElement; $('#ov').classList.add('open'); $('#body').scrollTop=0;
+  setTimeout(()=>{ const s=$('#mods [aria-pressed="true"]'); $('#mods').scrollLeft=s.offsetLeft-$('#mods').offsetLeft-10; $('#close').focus({preventScroll:true}); },80);
+}
+const fecha=()=>{ $('#ov').classList.remove('open'); antes?.focus?.({preventScroll:true}); };
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ag]'); if(b) abre(b.dataset.ag);});
+$('#close').addEventListener('click',fecha);
+$('#ov').addEventListener('click',e=>{ if(e.target.id==='ov') fecha(); });
+addEventListener('keydown',e=>{ if(e.key==='Escape') fecha(); });
+render();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>
