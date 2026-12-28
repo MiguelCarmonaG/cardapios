@@ -5,7 +5,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 rx=%224%22 fill=%22%2317140f%22/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Chapa Fina · smash & fritas · Barra Funda</title>
-<meta name="description" content="Cardápio em feed da Chapa Fina, smash burger na Barra Funda. Role, escolha e peça pelo WhatsApp.">
+<meta name="description" content="Cardápio em feed da Chapa Fina, smash burger na Barra Funda. Na mesa, consulte e peça ao garçom; no delivery, peça pelo WhatsApp.">
 <meta name="theme-color" content="#14110e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
   --mustard:#f2b33d; --ketchup:#e2412b; --pickle:#8fb44a;
   --muted:rgba(241,233,218,.72);
   --col:440px; --colL:0px;
-  --top: 128px;
+  --top: 158px;
   --disp:'Bricolage Grotesque', 'Arial Narrow', sans-serif;
   --body:'Instrument Sans', system-ui, sans-serif;
   --mono:'JetBrains Mono', ui-monospace, monospace;
@@ -210,6 +210,7 @@ legend,.lbl{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacin
   .side .tip{margin-top:26px;font:500 13px/1.5 var(--mono);color:rgba(241,233,218,.5)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.modo{display:flex;justify-content:center;font:500 12.5px/1 var(--body);color:var(--paper);padding-top:4px}.modo a{color:inherit;text-decoration:none;opacity:.6;padding:6px 12px}.modo a+a{border-left:1px solid rgba(241,233,218,.3)}.modo a.on{opacity:1;font-weight:700}
 </style>
 </head>
 <body>
@@ -225,6 +226,7 @@ legend,.lbl{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacin
 @media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
 
 <header class="top" id="top">
+  <div class="modo" id="seletor"><a href="index.html">Na mesa</a><a href="index.html?modo=delivery">Delivery</a></div>
   <div class="bar">
     <a class="logo" href="#capa" aria-label="Chapa Fina, voltar ao início">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#f2b33d"/><ellipse cx="17" cy="19.5" rx="12.5" ry="4.2" fill="#14110e"/><path d="M6.5 15.2c1.8-5.6 19.2-5.6 21 0" fill="none" stroke="#14110e" stroke-width="2.6" stroke-linecap="round"/><path d="M8 24.5h18" stroke="#e2412b" stroke-width="2.4" stroke-linecap="round"/></svg>
@@ -244,7 +246,7 @@ legend,.lbl{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacin
     <img class="ph" src="https://images.unsplash.com/photo-1498654831517-895a5dfe4edc?auto=format&fit=crop&w=760&h=1340&q=70" alt="Hambúrguer no pão brioche com salada de repolho, no salão da casa" fetchpriority="high" width="760" height="1340">
     <p class="eyebrow">Barra Funda · São Paulo<br>smash na chapa desde 2019</p>
     <h1>Chapa<em>Fina.</em></h1>
-    <p class="lead">Blend prensado na hora em chapa de ferro, pão de batata e fritas cortadas aqui. Role, escolha e mande o pedido pelo WhatsApp.</p>
+    <p class="lead">Blend prensado na hora em chapa de ferro, pão de batata e fritas cortadas aqui. Role, escolha e mostre sua lista ao garçom.</p>
     <ul class="idxlist" id="idxlist"></ul>
     <p class="hint"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"/></svg> Role para ver o cardápio</p>
   </section>
@@ -279,14 +281,14 @@ legend,.lbl{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacin
   <div class="body">
     <div id="lines"></div>
     <fieldset>
-      <legend>Como você vai comer?</legend>
+      <legend>Como você vai receber?</legend>
       <div class="seg">
-        <label><input type="radio" name="modo" value="mesa" checked> Na mesa</label>
+        <label><input type="radio" name="modo" value="entrega" checked> Entrega</label>
         <label><input type="radio" name="modo" value="retirada"> Retirada</label>
       </div>
     </fieldset>
-    <div class="field" id="f-mesa"><label class="lbl" for="mesa">Número da mesa</label><input id="mesa" inputmode="numeric" maxlength="3" placeholder="ex.: 7"></div>
-    <div class="field" id="f-nome" hidden><label class="lbl" for="nome">Seu nome (pra chamar no balcão)</label><input id="nome" maxlength="40" placeholder="ex.: Ana"></div>
+    <div class="field" id="f-end"><label class="lbl" for="end">Endereço de entrega</label><input id="end" autocomplete="street-address" maxlength="120" placeholder="rua, número e bairro"></div>
+    <div class="field" id="f-nome"><label class="lbl" for="nome">Seu nome</label><input id="nome" maxlength="40" placeholder="ex.: Ana"></div>
     <div class="field"><label class="lbl" for="obs">Observação</label><textarea id="obs" maxlength="240" placeholder="ex.: sem cebola, ponto bem passado, lata de guaraná"></textarea></div>
     <div class="sum"><span>Total</span><span class="v" id="total">R$ 0,00</span></div>
     <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">
@@ -300,6 +302,9 @@ legend,.lbl{font:700 10.5px/1 var(--mono);text-transform:uppercase;letter-spacin
 
 <script>
 const WHATSAPP = ''; // personalizar: 55 + DDD + número
+// Na mesa (padrão, é o do QR): só consulta e lista para o garçom. WhatsApp só no delivery (?modo=delivery).
+const DELIVERY = new URLSearchParams(location.search).get('modo')==='delivery';
+document.querySelectorAll('#seletor a')[DELIVERY?1:0].className='on';
 
 const IMG = id => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=760&h=1340&q=70`;
 const CATS = [
@@ -375,7 +380,7 @@ ITENS.forEach((it, n) => {
     </div>`;
   const opts = it.opcoes ? `<div class="opts" role="group" aria-label="Sabor">${it.opcoes.map((o,k)=>`<button type="button" class="opt" aria-pressed="${k===0}" data-opt="${esc(o)}">${esc(o)}</button>`).join('')}</div>` : '';
   const cap = `<div class="cap">${kicker}<h2>${esc(it.nome)}</h2><p class="desc">${esc(it.desc)}</p>${opts}
-      <div class="buy"><span class="price"><sup>R$</sup>${it.preco}</span><button class="add" type="button" data-id="${it.id}"><span class="plus">+</span><span class="t">Pedir</span></button></div></div>`;
+      <div class="buy"><span class="price"><sup>R$</sup>${it.preco}</span><button class="add" type="button" data-id="${it.id}"><span class="plus">+</span><span class="t">${DELIVERY ? 'Pedir' : 'Anotar'}</span></button></div></div>`;
   if (it.tipo === 'lata') {
     html += `<article class="post type" id="p-${it.id}" data-id="${it.id}" data-cat="${it.cat}" aria-label="${esc(it.nome)}">
       <div class="big">Lata<small>gelada · cola · guaraná · limão</small></div>${canSvg}${cap}${rail}</article>`;
@@ -516,8 +521,8 @@ $('#feed').addEventListener('click', e => {
     const sabor = it.opcoes ? post.querySelector('.opt[aria-pressed="true"]').dataset.opt : null;
     adiciona(it.id, sabor);
     M.adds[it.id] = (M.adds[it.id] || 0) + 1; salvar();
-    add.classList.add('done'); add.querySelector('.t').textContent = 'Adicionado';
-    setTimeout(() => { add.classList.remove('done'); add.querySelector('.t').textContent = 'Pedir'; }, 1400);
+    add.classList.add('done'); add.querySelector('.t').textContent = DELIVERY ? 'Adicionado' : 'Anotado';
+    setTimeout(() => { add.classList.remove('done'); add.querySelector('.t').textContent = DELIVERY ? 'Pedir' : 'Anotar'; }, 1400);
     return;
   }
   if (e.target.closest('a,button,.cap')) return;
@@ -533,19 +538,20 @@ function adiciona(id, sabor){
   l ? l.qtd++ : sacola.push({key, id, sabor, qtd:1});
   pintaSacola();
   const b = $('#bagbtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
-  toast(`${byId[id].nome}${sabor ? ' (' + sabor + ')' : ''} na sacola`);
+  toast(`${byId[id].nome}${sabor ? ' (' + sabor + ')' : ''} na ${DELIVERY ? 'sacola' : 'lista'}`);
 }
 const qtdTotal = () => sacola.reduce((s,l) => s + l.qtd, 0);
 const valorTotal = () => sacola.reduce((s,l) => s + l.qtd * byId[l.id].preco, 0);
 function mensagem(){
   const modo = document.querySelector('input[name="modo"]:checked').value;
   const linhas = sacola.map(l => { const it = byId[l.id]; return `• ${l.qtd}x ${it.nome}${l.sabor ? ' (' + l.sabor + ')' : ''} — ${brl(l.qtd * it.preco)}`; });
-  const mesa = $('#mesa').value.trim(), nome = $('#nome').value.trim(), obs = $('#obs').value.trim();
-  const onde = modo === 'mesa' ? `Na mesa${mesa ? ' ' + mesa : ' (nº a confirmar)'}` : `Retirada no balcão${nome ? ' · nome: ' + nome : ''}`;
+  const end = $('#end').value.trim(), nome = $('#nome').value.trim(), obs = $('#obs').value.trim();
+  const onde = modo === 'entrega' ? `Entrega em ${end || '(endereço a confirmar)'}${nome ? ' · nome: ' + nome : ''}` : `Retirada no balcão${nome ? ' · nome: ' + nome : ''}`;
   return ['Olá, Chapa Fina! Quero fazer um pedido:', '', ...linhas, '', `Total: ${brl(valorTotal())}`, `Como: ${onde}`, obs ? `Obs.: ${obs}` : null, '', '(pedido feito pelo cardápio digital)']
     .filter(x => x !== null).join('\n');
 }
 function atualizaWa(){
+  if (!DELIVERY) return;
   const wa = $('#wa');
   wa.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensagem())}`;
   wa.setAttribute('aria-disabled', sacola.length ? 'false' : 'true');
@@ -556,7 +562,7 @@ function pintaSacola(){
   $('#bagbar').setAttribute('aria-hidden', q === 0);
   $('#bbgo').tabIndex = q ? 0 : -1;
   $('#bagn').textContent = q; $('#bagn').classList.toggle('show', q > 0);
-  $('#bagbtn').setAttribute('aria-label', `Abrir sacola (${q} ${q === 1 ? 'item' : 'itens'})`);
+  $('#bagbtn').setAttribute('aria-label', `Abrir ${DELIVERY ? 'sacola' : 'lista'} (${q} ${q === 1 ? 'item' : 'itens'})`);
   $('#bbq').textContent = q + (q === 1 ? ' item' : ' itens'); $('#bbt').textContent = brl(valorTotal());
   $('#total').textContent = brl(valorTotal());
   $('#lines').innerHTML = sacola.length ? sacola.map(l => {
@@ -564,7 +570,7 @@ function pintaSacola(){
     const thumb = it.foto ? `<img src="https://images.unsplash.com/photo-${it.foto}?auto=format&fit=crop&w=120&h=120&q=60" alt="" loading="lazy">` : `<span class="sw">LATA</span>`;
     return `<div class="line">${thumb}<div><b>${esc(it.nome)}${l.sabor ? ' · ' + esc(l.sabor) : ''}</b><small>${brl(it.preco)} un.</small></div>
       <div class="qty"><button type="button" data-k="${esc(l.key)}" data-d="-1" aria-label="Tirar um">−</button><span>${l.qtd}</span><button type="button" data-k="${esc(l.key)}" data-d="1" aria-label="Pôr mais um">+</button></div></div>`;
-  }).join('') : '<p class="empty">Sua sacola está vazia. Toque em <b>Pedir</b> em qualquer prato.</p>';
+  }).join('') : `<p class="empty">Sua ${DELIVERY ? 'sacola' : 'lista'} está vazia. Toque em <b>${DELIVERY ? 'Pedir' : 'Anotar'}</b> em qualquer prato.</p>`;
   atualizaWa();
 }
 $('#lines').addEventListener('click', e => {
@@ -574,10 +580,10 @@ $('#lines').addEventListener('click', e => {
   pintaSacola();
 });
 document.querySelectorAll('input[name="modo"]').forEach(r => r.addEventListener('change', () => {
-  const mesa = document.querySelector('input[name="modo"]:checked').value === 'mesa';
-  $('#f-mesa').hidden = !mesa; $('#f-nome').hidden = mesa; atualizaWa();
+  const entrega = document.querySelector('input[name="modo"]:checked').value === 'entrega';
+  $('#f-end').hidden = !entrega; $('#f-nome').hidden = false; atualizaWa();
 }));
-['#mesa','#nome','#obs'].forEach(s => $(s).addEventListener('input', atualizaWa));
+['#end','#nome','#obs'].forEach(s => $(s).addEventListener('input', atualizaWa));
 let focoAntes = null;
 function abre(){ focoAntes = document.activeElement; $('#sheet').classList.add('open'); $('#sheet').setAttribute('aria-hidden','false'); $('#scrim').classList.add('open'); setTimeout(()=>$('#close').focus(), 50); }
 function fecha(){ $('#sheet').classList.remove('open'); $('#sheet').setAttribute('aria-hidden','true'); $('#scrim').classList.remove('open'); focoAntes?.focus?.(); }
@@ -586,7 +592,7 @@ $('#close').addEventListener('click', fecha); $('#scrim').addEventListener('clic
 addEventListener('keydown', e => {
   if (e.key === 'Escape' && $('#sheet').classList.contains('open')) fecha();
 });
-$('#wa').addEventListener('click', () => {
+$('#wa')?.addEventListener('click', () => {
   if (!sacola.length) return;
   M.envios++; sacola.forEach(l => { M.wa[l.id] = (M.wa[l.id] || 0) + l.qtd; }); salvar();
 });
@@ -594,6 +600,14 @@ $('#wa').addEventListener('click', () => {
 let toastT;
 function toast(t){ const el = $('#toast'); el.textContent = t; el.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(()=>el.classList.remove('show'), 1600); }
 
+if (!DELIVERY) { // na mesa não existe envio: sai o formulário e o botão do WhatsApp
+  $('#sheet fieldset').remove(); ['#f-end','#f-nome','#wa'].forEach(s => $(s).remove()); $('#obs').closest('.field').remove();
+  $('#sheet .fine').textContent = 'Mostre esta tela ao garçom para fazer o pedido.';
+  $('#sheet-t').textContent = 'Minha lista'; $('#close').setAttribute('aria-label','Fechar lista');
+  $('#bagbar strong').textContent = 'Lista'; $('#bbgo').textContent = 'Ver lista';
+} else {
+  $('#capa .lead').textContent = 'Blend prensado na hora em chapa de ferro, pão de batata e fritas cortadas aqui. Role, escolha e mande o pedido pelo WhatsApp.';
+}
 pintaSacola();
 </script>
 <!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
