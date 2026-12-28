@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Ccircle cx=%228%22 cy=%228%22 r=%228%22 fill=%22%23a8391f%22/%3E%3Ccircle cx=%228%22 cy=%228%22 r=%224%22 fill=%22%23f6d3bd%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Alecrim · personal e nutricionista na Aclimação</title>
+<meta name="description" content="Treino e alimentação sem pressa, na Aclimação. Veja como é uma semana, os valores e escreva seu pedido de avaliação.">
+<meta name="theme-color" content="#f6d3bd">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--peach:#f6d3bd;--paper:#fcefe4;--wine:#43202c;--brick:#a8391f;--sage:#5d7052;--line:rgba(67,32,44,.22);--serif:'Young Serif',Georgia,serif;--sans:'Figtree',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--mc-bar,0px) + 12px);-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--paper);color:var(--wine);font-size:17px;line-height:1.55;overflow-x:hidden}
+svg{display:block;max-width:100%}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,8.5vw,46px);margin-bottom:12px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+.hero{background:var(--peach);border-radius:0 0 50% 50% / 0 0 46px 46px;padding:22px 0 40px}
+.nome{text-align:center;font:400 22px var(--serif)}
+.nome small{display:block;font:500 13.5px var(--sans)}
+.hgrid{display:grid;gap:6px}
+.hero h1{font-size:clamp(38px,10.6vw,66px);text-align:center;margin:20px 0 6px}
+.hero h1 em{font-style:normal;color:var(--brick)}
+.mesa{width:100%;max-width:520px;margin:0 auto}
+.hero p{text-align:center;max-width:36ch;margin:0 auto 18px}
+.btn{display:inline-block;background:var(--brick);color:#fff6ee;border-radius:12px;padding:15px 24px;font-weight:700;text-decoration:none;text-align:center}
+.c{text-align:center}
+section{padding:54px 0 0}
+.dias{display:flex;gap:2px;margin-top:20px}
+.dias button{flex:1;padding:10px 0 12px;border-radius:14px 14px 0 0;font-weight:600;background:var(--peach)}
+.dias button[aria-selected="true"]{background:var(--wine);color:var(--paper)}
+.pagina{background:var(--wine);color:var(--paper);border-radius:0 0 18px 18px;padding:22px 20px 24px;min-height:250px;display:grid;gap:18px;align-content:start}
+.pagina h3{font-size:19px;color:#f4ad8c;margin-bottom:5px}
+.pagina div+div{border-top:1px dashed rgba(252,239,228,.35);padding-top:16px}
+.menu{border:2px solid var(--wine);outline:1px solid var(--wine);outline-offset:4px;border-radius:4px;padding:24px 18px 8px;margin:24px 4px 0}
+.menu h3{font-size:22px;color:var(--brick);margin-bottom:4px}
+.item{display:block;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border:0}
+.lin{display:flex;align-items:baseline;gap:6px;font-weight:700}
+.lin i{flex:1;border-bottom:2px dotted var(--line);min-width:14px}
+.lin b{font:400 20px var(--serif);white-space:nowrap}
+.item small{display:block;font-size:15px;line-height:1.45}
+.item em{display:inline-block;font-style:normal;font-weight:700;font-size:14px;color:var(--brick);text-decoration:underline;text-underline-offset:3px;margin-top:4px}
+.dois{display:grid;gap:30px;margin-top:22px}
+.pessoa{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:start}
+.pessoa h3{font-size:22px}
+.pessoa small{display:block;color:var(--sage);font-weight:700;font-size:14px;margin:2px 0 6px}
+.bilhete{background:#fffaf4;border-radius:6px;padding:28px 22px;margin-top:22px;box-shadow:0 14px 34px rgba(67,32,44,.16);position:relative}
+.bilhete::before{content:"";position:absolute;top:-12px;left:50%;width:110px;height:26px;margin-left:-55px;background:rgba(93,112,82,.45);transform:rotate(-2deg)}
+.frase{font:400 23px/2.25 var(--serif)}
+.frase select,.frase input{font:600 18px var(--sans);color:var(--brick);border:0;border-bottom:2.5px solid var(--brick);background:#fdeade;padding:4px 6px;border-radius:6px 6px 0 0;max-width:100%}
+.frase input{width:9.5em}
+.j{display:inline-block;max-width:100%;white-space:nowrap}
+.j select{max-width:min(100%,calc(100vw - 104px))}
+.frase select.v,.frase input.v{background:#fff1a8}
+.prev{margin-top:20px;border-top:1px dashed var(--line);padding-top:14px;font-size:15px}
+.prev b{display:block;font-size:14px;color:var(--sage)}
+.wa{display:block;margin-top:14px}
+.wa[aria-disabled="true"]{background:#e4d5ca;color:#6b5560}
+.obs{font-size:14px;margin-top:10px}
+footer{margin-top:60px;background:var(--wine);color:var(--paper);padding:40px 0 110px;font-size:15px}
+footer h2{font-size:28px}
+footer ul{list-style:none;margin:14px 0}
+footer p{margin-bottom:12px}
+.tabs{position:fixed;z-index:20;left:50%;transform:translateX(-50%);bottom:12px;width:min(420px,100% - 24px);display:flex;background:#fffaf4;border:1.5px solid var(--wine);border-radius:18px;padding:5px;box-shadow:0 8px 24px rgba(67,32,44,.25)}
+.tabs a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:14.5px;padding:10px 0;border-radius:13px}
+.tabs a:last-child{background:var(--brick);color:#fff6ee}
+@media (min-width:900px){
+  .hgrid{grid-template-columns:1fr 1.05fr;align-items:center;gap:40px}
+  .hero h1,.hero p,.hero .c{text-align:left;margin-inline:0}
+  .mesa{max-width:560px}
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .duo .menu{margin-top:0}
+  .dois{grid-template-columns:1fr 1fr}
+  .bilhete{max-width:760px;margin-inline:auto;padding:40px 48px}
+  #marcar h2,#marcar>.wrap>p{text-align:center}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para personal trainers e nutricionistas</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<header class="hero">
+  <div class="wrap">
+    <p class="nome">Casa Alecrim<small>personal e nutricionista · Aclimação</small></p>
+    <div class="hgrid">
+      <div>
+        <h1>Cuidar do corpo <em>sem virar</em> a vida do avesso.</h1>
+        <p>Treino com hora marcada e um jeito de comer que cabe na sua cozinha. Tudo começa com uma conversa.</p>
+        <p class="c"><a class="btn" href="#marcar">Escrever meu pedido</a></p>
+      </div>
+      <svg class="mesa" viewBox="0 0 390 330" role="img" aria-label="Mesa vista de cima com tênis, prato, corda, garrafa e um ramo de alecrim">
+        <ellipse cx="195" cy="170" rx="186" ry="150" fill="#a8391f"/>
+        <path d="M40 92h310M18 140h354M12 190h366M30 240h330M62 284h266M70 42v256M130 24v292M190 20v300M250 24v292M310 40v262" stroke="#f6d3bd" stroke-width="3" opacity=".22"/>
+        <circle cx="180" cy="178" r="90" fill="#fcefe4"/><circle cx="180" cy="178" r="70" fill="none" stroke="#43202c" stroke-width="1.5" opacity=".35"/>
+        <path d="M130 170c4-38 44-52 72-38-6 34-40 52-72 38z" fill="#5d7052"/><path d="M134 168c20-8 40-18 60-32" stroke="#fcefe4" stroke-width="2" fill="none"/>
+        <circle cx="216" cy="190" r="30" fill="#f2a93b"/><circle cx="216" cy="190" r="12" fill="#fff1a8"/>
+        <circle cx="150" cy="212" r="17" fill="#d9482b"/><circle cx="178" cy="228" r="15" fill="#d9482b"/><circle cx="150" cy="212" r="4" fill="#5d7052"/><circle cx="178" cy="228" r="4" fill="#5d7052"/>
+        <path d="M288 118v128M304 118v128M296 110v146" stroke="#e8d9c9" stroke-width="5" stroke-linecap="round"/><path d="M280 112c0 30 32 30 32 0" fill="none" stroke="#e8d9c9" stroke-width="5"/>
+        <g transform="translate(78 92) rotate(-28)"><path d="M-50 4c0-30 22-34 40-28l26 16c20 8 40 8 40 24v10H-50z" fill="#fffaf4" stroke="#43202c" stroke-width="3"/><path d="M-50 26H56v8c0 6-6 9-12 9H-40c-6 0-10-4-10-9z" fill="#43202c"/><path d="M-6-18L-16-4M6-11L-4 3M18-5L9 9" stroke="#43202c" stroke-width="3"/><path d="M-50 8q26 2 32 18" fill="none" stroke="#5d7052" stroke-width="7"/></g>
+        <g transform="translate(305 70) rotate(32)"><rect x="-27" y="-30" width="54" height="112" rx="20" fill="#5d7052" stroke="#43202c" stroke-width="3"/><rect x="-16" y="-52" width="32" height="24" rx="6" fill="#43202c"/><rect x="-27" y="12" width="54" height="30" fill="#f6d3bd"/></g>
+        <path d="M70 248c-52-6-40-58-8-44s-6 74 58 82 98-28 134 4" fill="none" stroke="#f2a93b" stroke-width="7" stroke-linecap="round"/><path d="M60 238l22 14M248 286l22 10" stroke="#43202c" stroke-width="13" stroke-linecap="round"/>
+        <g transform="translate(330 250) rotate(38)" stroke="#2f4a2a" stroke-linecap="round"><path d="M0 50V-60" stroke-width="4"/><path d="M0-44l-17-17M0-44l17-17M0-26l-20-16M0-26l20-16M0-8l-20-15M0-8l20-15M0 10l-19-15M0 10l19-15M0 28l-16-13M0 28l16-13" stroke-width="6"/></g>
+      </svg>
+    </div>
+  </div>
+</header>
+<main>
+<section id="semana">
+  <div class="wrap">
+    <h2>Como é uma semana por aqui</h2>
+    <p>Um exemplo para quem faz treino e nutrição juntos. A sua é montada depois da avaliação.</p>
+    <div class="dias" role="tablist" aria-label="Dia da semana" id="tabs"></div>
+    <div class="pagina" role="tabpanel" id="pag" aria-live="polite"></div>
+  </div>
+</section>
+<section id="planos">
+  <div class="wrap duo">
+    <div>
+      <h2>Valores à mostra</h2>
+      <p>Toque em um item e ele já entra no seu pedido. Sem taxa de matrícula. Para pausar o mês, é só avisar com uma semana.</p>
+    </div>
+    <div class="menu" id="menu"></div>
+  </div>
+</section>
+<section id="quem">
+  <div class="wrap">
+    <h2>Quem abre a porta</h2>
+    <div class="dois">
+      <div class="pessoa">
+        <svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="46" fill="#5d7052"/><path d="M20 20c10 26 26 34 40 34" fill="none" stroke="#fcefe4" stroke-width="4"/><circle cx="56" cy="58" r="18" fill="#f2a93b"/><rect x="54" y="40" width="30" height="14" rx="3" fill="#f2a93b"/><circle cx="56" cy="58" r="6" fill="#43202c"/></svg>
+        <div><h3>Otávio Brandão</h3><small>Personal trainer · CREF 000000-F (exemplo)</small><p>Começa devagar, ensina o movimento antes de pôr carga e anota tudo no caderno. Gosta de quem chega dizendo que nunca gostou de academia.</p></div>
+      </div>
+      <div class="pessoa">
+        <svg viewBox="0 0 92 92" aria-hidden="true"><circle cx="46" cy="46" r="46" fill="#a8391f"/><path d="M46 30c22-12 32 10 26 28s-18 22-26 14c-8 8-20 4-26-14s4-40 26-28z" fill="#fcefe4"/><path d="M46 31q-2-12 8-18" stroke="#fcefe4" stroke-width="4" fill="none"/><path d="M52 20q12-10 22-2-10 12-22 2z" fill="#cfe0a8"/></svg>
+        <div><h3>Helena Prates</h3><small>Nutricionista · CRN 00000-F (exemplo)</small><p>Pergunta o que tem na sua feira antes de falar em cardápio. Monta o plano com o que você já come e troca aos poucos.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="marcar">
+  <div class="wrap">
+    <h2>Escreva seu pedido</h2>
+    <p>Complete a frase. Ela vai pronta para o nosso WhatsApp.</p>
+    <form class="bilhete" id="form" onsubmit="return false">
+      <p class="frase">Oi! Meu nome é <input id="f-nome" maxlength="30" placeholder="seu nome" aria-label="Seu nome" autocomplete="given-name"> e quero saber sobre <span class="j"><select id="f-plano" aria-label="Plano"></select>.</span> Posso fazer a avaliação <select id="f-dia" aria-label="Dia"></select>, às <select id="f-hora" aria-label="Horário"></select>. Hoje eu <span class="j"><select id="f-mom" aria-label="Seu momento"><option value="estou começando do zero">estou começando do zero</option><option value="estou voltando depois de um tempo">estou voltando depois de um tempo</option><option value="já treino e quero orientação">já treino e quero orientação</option></select>.</span></p>
+      <div class="prev" aria-live="polite"><b>Vai chegar assim</b><span id="f-msg"></span></div>
+      <a class="btn wa" id="f-btn" href="#" target="_blank" rel="noopener" aria-disabled="true">Escolha plano, dia e hora</a>
+      <p class="obs">Confirmamos por lá. A avaliação dura uma hora, custa R$ 140 e é descontada se você fechar um mês. Se sentir dor ou tiver alguma condição de saúde, converse antes com seu médico.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer id="fim">
+  <div class="wrap">
+    <h2>Casa Alecrim</h2>
+    <p>Rua Exemplo do Alecrim, 48 · Aclimação, São Paulo (endereço fictício)</p>
+    <ul><li>Segunda a sexta: 7h às 20h</li><li>Sábado: 8h às 12h</li><li>Domingo e feriados: fechado</li></ul>
+    <p><a id="waDireto" href="https://wa.me/?text=" target="_blank" rel="noopener">Perguntar pelo WhatsApp</a></p>
+    <p>Negócio, profissionais e registros fictícios; site de exemplo. Ilustrações feitas para esta página. <a href="../">Ver outros estilos</a></p>
+  </div>
+</footer>
+<nav class="tabs" aria-label="Seções"><a href="#semana">Semana</a><a href="#planos">Valores</a><a href="#quem">Quem</a><a href="#marcar">Pedir</a></nav>
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $=s=>document.querySelector(s);
+const SEMANA=[['Seg','Força: pernas e costas, 50 minutos na sala.','Almoço montado no domingo: arroz, feijão, frango desfiado e couve.'],
+ ['Ter','Sem treino marcado. Uma caminhada de 20 minutos se der vontade.','Lanche da tarde: iogurte, banana e aveia, para não chegar faminto no jantar.'],
+ ['Qua','Força: peito, ombros e abdome, com a carga anotada.','Jantar rápido: omelete com o que sobrou de legumes.'],
+ ['Qui','Mobilidade em casa, 15 minutos pelo roteiro do celular.','Feira do bairro: três frutas da época e uma folha diferente.'],
+ ['Sex','Força: corpo todo, mais leve. Hora de tirar dúvida de execução.','Pizza com a família cabe no plano. A gente combina o resto do dia.'],
+ ['Sáb','Livre. Parque, bicicleta, dança: o que você quiser.','Almoço fora sem culpa nem compensação no domingo.']];
+$('#tabs').innerHTML=SEMANA.map((d,i)=>`<button type="button" role="tab" aria-selected="false" data-i="${i}">${d[0]}</button>`).join('');
+function dia(i){document.querySelectorAll('#tabs button').forEach((b,n)=>b.setAttribute('aria-selected',n===i));$('#pag').innerHTML=`<div><h3>No treino</h3><p>${SEMANA[i][1]}</p></div><div><h3>No prato</h3><p>${SEMANA[i][2]}</p></div>`;}
+$('#tabs').onclick=e=>{const b=e.target.closest('[data-i]');if(b)dia(+b.dataset.i);}; dia(0);
+const PLANOS=[
+ ['Com o Otávio',[['p1','Treino 1x por semana',340,'/mês','Uma hora acompanhada e roteiro para o resto da semana.','o treino uma vez por semana'],['p2','Treino 2x por semana',580,'/mês','O ritmo que a maioria consegue manter.','o treino duas vezes por semana']]],
+ ['Com a Helena',[['n1','Primeira consulta',220,'','Uma hora de conversa, plano e retorno em 30 dias.','a consulta com a nutricionista'],['n2','Acompanhamento',290,'/mês','Retorno quinzenal e ajustes pelo que deu certo ou não.','o acompanhamento nutricional']]],
+ ['Com os dois',[['c','Casa completa',780,'/mês','Treino 2x por semana e acompanhamento nutricional.','o plano completo, treino e nutrição']]]];
+const ALL=PLANOS.flatMap(g=>g[1]);
+$('#menu').innerHTML=PLANOS.map(([t,l])=>`<h3>${t}</h3>`+l.map(p=>`<button type="button" class="item" data-pl="${p[0]}"><span class="lin">${p[1]}<i></i><b>R$ ${p[2]}${p[3]?`<small style="display:inline">${p[3]}</small>`:''}</b></span><small>${p[4]}</small><em>colocar no pedido</em></button>`).join('')).join('');
+$('#f-plano').innerHTML='<option value="">qual plano?</option>'+ALL.map(p=>`<option value="${p[0]}">${p[1].toLowerCase()} (R$ ${p[2]})</option>`).join('');
+const DN=['domingo','segunda','terça','quarta','quinta','sexta','sábado'], pad=n=>String(n).padStart(2,'0');
+const FER=['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25'];
+const dias=[];for(let i=1;dias.length<8;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);if(d.getDay()&&!FER.includes(`${pad(d.getMonth()+1)}-${pad(d.getDate())}`))dias.push(d);}
+$('#f-dia').innerHTML='<option value="">em que dia?</option>'+dias.map((d,i)=>`<option value="${i}">${d.getDay()===6?'no':'na'} ${DN[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}</option>`).join('');
+function horas(){const i=$('#f-dia').value,antes=$('#f-hora').value,l=i!==''&&dias[i].getDay()===6?['8h','9h','10h','11h']:['7h','8h','9h','12h','17h','18h','19h'];
+  $('#f-hora').innerHTML='<option value="">que horas?</option>'+l.map(h=>`<option>${h}</option>`).join('');$('#f-hora').value=l.includes(antes)?antes:'';}
+function upd(){
+  const p=ALL.find(x=>x[0]===$('#f-plano').value),di=$('#f-dia'),h=$('#f-hora').value,n=$('#f-nome').value.trim(),b=$('#f-btn');
+  ['#f-plano','#f-dia','#f-hora','#f-nome'].forEach(s=>$(s).classList.toggle('v',!$(s).value));
+  const ok=p&&di.value!==''&&h;
+  const msg=ok?`Oi, Casa Alecrim!${n?` Meu nome é ${n}.`:''} Quero saber sobre ${p[5]} (R$ ${p[2]}${p[3]}). Posso fazer a avaliação ${di.options[di.selectedIndex].text}, às ${h}. Hoje eu ${$('#f-mom').value}.`:'';
+  $('#f-msg').textContent=msg||'Complete os campos marcados em amarelo.';
+  b.setAttribute('aria-disabled',!ok);b.href=ok?`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`:'#';b.textContent=ok?'Enviar no WhatsApp':'Escolha plano, dia e hora';
+}
+horas();
+$('#form').addEventListener('input',e=>{if(e.target.id==='f-dia')horas();upd();});
+$('#f-btn').onclick=e=>{if($('#f-btn').getAttribute('aria-disabled')==='true'){e.preventDefault();const f=['#f-plano','#f-dia','#f-hora'].find(s=>!$(s).value);$(f).focus();}};
+$('#menu').onclick=e=>{const b=e.target.closest('[data-pl]');if(!b)return;$('#f-plano').value=b.dataset.pl;upd();$('#marcar').scrollIntoView();};
+$('#waDireto').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Casa Alecrim! Vim pelo site e queria tirar uma dúvida.')}`;
+upd();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>

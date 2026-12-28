@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect width=%2216%22 height=%2216%22 fill=%22%23e9ebec%22/%3E%3Cpath d=%22M8 0v9%22 stroke=%22%2315181b%22/%3E%3Ccircle cx=%228%22 cy=%2211%22 r=%223%22 fill=%22%23d9480f%22/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prumo · treinamento e nutrição individual no Itaim</title>
+<meta name="description" content="Atendimento individual de treino e nutrição no Itaim Bibi. Compare os planos e marque a avaliação direto na grade da semana.">
+<meta name="theme-color" content="#e9ebec">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e9ebec;--ink:#15181b;--mut:#4c5358;--line:#bfc4c8;--or:#b93a08;--f:'Jost','Century Gothic',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--mc-bar,0px);-webkit-text-size-adjust:100%}
+body{font-family:var(--f);font-weight:300;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:hidden}
+svg{display:block}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--or);outline-offset:3px}
+h1,h2,h3{font-weight:200;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(36px,9vw,56px);letter-spacing:-.02em;margin-bottom:18px}
+.palco{height:calc(100vh - var(--mc-bar,0px));height:calc(100svh - var(--mc-bar,0px));min-height:620px;max-height:1000px;display:flex;flex-direction:column;padding:20px 24px 26px;position:relative}
+.topo{display:flex;justify-content:space-between;align-items:center}
+.topo b{font-weight:400;font-size:17px;letter-spacing:.55em;text-transform:uppercase}
+.topo a{font-size:15px;font-weight:400;text-underline-offset:6px}
+.mobile{flex:1;min-height:0;width:100%}
+.mobile .h{transform-box:view-box;transform-origin:195px 20px;animation:bal 9s ease-in-out infinite}
+@keyframes bal{0%,100%{transform:rotate(-1.4deg)}50%{transform:rotate(1.4deg)}}
+.palco h1{font-size:clamp(40px,11.4vw,64px);letter-spacing:-.025em;margin-bottom:14px}
+.palco p{color:var(--mut);max-width:34ch}
+main section{padding:70px 24px 0;max-width:760px}
+.ciclo{display:flex;border:1px solid var(--ink);width:max-content;margin-bottom:26px}
+.ciclo button{padding:8px 18px;font-weight:400;font-size:15px}
+.ciclo button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--ink)}
+.cols button{text-align:left;padding:12px 8px 14px;border-top:3px solid transparent}
+.cols button[aria-pressed="true"]{border-color:var(--or);background:#fff}
+.cols span{display:block;font-weight:400;font-size:15px}
+.cols b{display:block;font-weight:200;font-size:clamp(28px,8vw,42px);line-height:1.15;white-space:nowrap}
+.cols small{display:block;font-size:13px;color:var(--mut)}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:15px}
+caption{text-align:left;position:absolute;left:-999em}
+tbody th{display:block;text-align:left;font-weight:400;padding:14px 8px 2px}
+tbody tr{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--line)}
+tbody th{grid-column:1/-1}
+td{padding:2px 8px 12px;color:var(--mut)}
+td.on{background:#fff;color:var(--ink)}
+.nota{font-size:14px;color:var(--mut);margin-top:12px}
+.grade{display:grid;grid-template-columns:38px repeat(6,minmax(0,1fr));gap:3px;margin-top:22px}
+.grade .d{text-align:center;font-weight:400;font-size:13px;line-height:1.25;padding-bottom:6px}
+.grade .d b{display:block;font-weight:200;font-size:23px}
+.grade .t{font-size:13px;color:var(--mut);align-self:center}
+.cel{height:40px;border:1px solid var(--line);background:#fff}
+.cel:hover:not(:disabled){border-color:var(--ink)}
+.cel:disabled{background:transparent;cursor:default;background-image:linear-gradient(to top right,transparent 48%,var(--line) 49%,var(--line) 51%,transparent 52%)}
+.cel[aria-pressed="true"]{background:var(--or);border-color:var(--or)}
+.leg{display:flex;gap:18px;font-size:14px;color:var(--mut);margin-top:12px}
+.leg i{display:inline-block;width:12px;height:12px;border:1px solid var(--line);background:#fff;margin-right:6px;vertical-align:-1px}
+.conf{margin-top:30px;border-top:1px solid var(--ink);padding-top:18px}
+.conf .quando{font-weight:200;font-size:clamp(26px,7vw,36px);line-height:1.2;min-height:2.4em}
+.conf label{display:block;font-size:14px;margin-top:8px}
+.conf input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--ink);padding:8px 0;font-size:18px;border-radius:0}
+.wa{display:block;text-align:center;margin-top:20px;background:var(--ink);color:var(--bg);padding:17px;text-decoration:none;font-weight:400}
+.wa[aria-disabled="true"]{background:var(--line);color:var(--ink)}
+.duo p{margin-bottom:16px}
+.duo h3{font-size:30px;margin:26px 0 4px}
+.duo small{display:block;font-size:14px;color:var(--mut);margin-bottom:8px}
+footer{margin-top:80px;padding:34px 24px 50px;border-top:1px solid var(--line);font-size:15px;color:var(--mut);max-width:760px}
+footer p{margin-bottom:12px}
+@media (min-width:980px){
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .palco{position:sticky;top:var(--mc-bar,0px);align-self:start;max-height:none;border-right:1px solid var(--line);padding:30px 48px 44px}
+  .palco h1{font-size:min(60px,4vw)}
+  main section,footer{padding-inline:clamp(32px,5vw,72px)}
+  main section:first-child{padding-top:80px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mobile .h{animation:none}}
+</style>
+</head>
+<body data-mc-self>
+<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para personal trainers e nutricionistas</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511987905699?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
+#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
+#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
+#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
+#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
+#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
+#mc-bar a.mc-q:hover{background:#000}
+#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
+#mc-bar .mc-s{display:none}
+@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
+
+<div class="layout">
+<header class="palco">
+  <div class="topo"><b>Prumo</b><a href="#avaliacao">Marcar avaliação</a></div>
+  <svg class="mobile" viewBox="0 0 390 440" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Móbile equilibrando uma anilha de um lado e um limão e uma folha do outro">
+    <g class="h">
+      <g stroke="#15181b" fill="none" stroke-width="1.3">
+        <path d="M195 -40V96"/><path d="M82 122Q195 70 300 96" stroke-width="2.4"/>
+        <path d="M82 122V232"/><path d="M300 96V188"/><path d="M244 208Q300 174 358 196" stroke-width="2.4"/>
+        <path d="M244 208V300"/><path d="M358 196V262"/>
+      </g>
+      <circle cx="195" cy="96" r="4" fill="#15181b"/>
+      <circle cx="82" cy="304" r="72" fill="#15181b"/><circle cx="82" cy="304" r="46" fill="none" stroke="#e9ebec" stroke-width="1.2"/><circle cx="82" cy="304" r="13" fill="#e9ebec"/>
+      <circle cx="244" cy="338" r="38" fill="#d9480f"/>
+      <path d="M358 262c34 30 34 92 0 128-34-36-34-98 0-128z" fill="none" stroke="#15181b" stroke-width="1.6"/><path d="M358 262v150M358 300l18-16M358 330l22-20M358 360l15-14M358 315l-18-16M358 345l-20-18" stroke="#15181b" stroke-width="1.1" fill="none"/>
+    </g>
+  </svg>
+  <h1>Treino e nutrição,<br>uma pessoa de cada vez.</h1>
+  <p>Atendimento individual no Itaim Bibi, com um personal e uma nutricionista que trabalham na mesma sala.</p>
+</header>
+<div>
+<main>
+  <section id="planos">
+    <h2>Três planos</h2>
+    <div class="ciclo" role="group" aria-label="Forma de contrato"><button type="button" data-c="m" aria-pressed="true">Mensal</button><button type="button" data-c="t" aria-pressed="false">Trimestral</button></div>
+    <div class="cols" id="cols" role="group" aria-label="Escolha o plano"></div>
+    <table><caption>O que cada plano inclui</caption><tbody id="tab"></tbody></table>
+    <p class="nota" id="nota"></p>
+  </section>
+  <section id="avaliacao">
+    <h2>Escolha um horário na semana</h2>
+    <p>A avaliação dura 75 minutos e custa R$ 220, abatidos do primeiro mês. Toque em um quadrado livre.</p>
+    <div class="grade" id="grade"></div>
+    <p class="leg"><span><i></i>livre</span><span><i style="background:linear-gradient(to top right,transparent 45%,var(--line) 46%,var(--line) 54%,transparent 55%)"></i>ocupado</span><span><i style="background:var(--or);border-color:var(--or)"></i>seu</span></p>
+    <div class="conf">
+      <p class="quando" id="quando" aria-live="polite">Nenhum horário escolhido.</p>
+      <label for="nome">Seu nome (opcional)</label><input id="nome" maxlength="40" autocomplete="given-name">
+      <a class="wa" id="btn" href="#" target="_blank" rel="noopener" aria-disabled="true">Escolha um horário</a>
+    </div>
+  </section>
+  <section class="duo">
+    <h2>Duas pessoas, um prontuário</h2>
+    <p>O que aparece no treino chega à consulta, e o contrário também. Você não precisa contar a mesma história duas vezes.</p>
+    <h3>Caio Meireles</h3><small>Personal trainer · CREF 000000-F (exemplo)</small>
+    <p>Treinamento de força e mobilidade. Sessões sem outro aluno no mesmo horário.</p>
+    <h3>Irene Valadares</h3><small>Nutricionista · CRN 00000-F (exemplo)</small>
+    <p>Nutrição clínica e esportiva. Plano revisto a cada retorno, a partir do que você conseguiu seguir.</p>
+  </section>
+</main>
+<footer>
+  <p>Prumo · Rua Exemplo do Prumo, 300, sala 4 · Itaim Bibi, São Paulo (endereço fictício)</p>
+  <p>Segunda a sexta, das 6h às 21h. Sábado, das 8h às 13h. Domingo e feriados, fechado.</p>
+  <p><a id="waDireto" href="https://wa.me/?text=" target="_blank" rel="noopener">Falar pelo WhatsApp</a></p>
+  <p>Negócio, profissionais e registros fictícios; site de exemplo. Nenhum plano promete resultado. <a href="../">Ver outros estilos</a></p>
+</footer>
+</div>
+</div>
+<script>
+const WHATSAPP = ''; // personalizar: 55 + DDD + número
+const $=s=>document.querySelector(s), pad=n=>String(n).padStart(2,'0');
+const PL=[{id:'t',nome:'Treino',m:920,t:830},{id:'n',nome:'Nutrição',m:380,t:340},{id:'c',nome:'Completo',m:1180,t:1060}];
+const LIN=[['Sessões individuais',['8 por mês','—','8 por mês']],['Consulta nutricional',['—','2 por mês','2 por mês']],['Plano alimentar',['—','incluso','incluso']],['Reavaliação física',['a cada 8 semanas','a cada 8 semanas','a cada 6 semanas']],['Contato entre encontros',['dias úteis','dias úteis','dias úteis e sábado']]];
+let plano='c',ciclo='m',sel=null;
+const DS=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'],DN=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+const FER=['01-01','04-21','05-01','09-07','10-12','11-02','11-15','11-20','12-25'];
+const dias=[];for(let i=1;dias.length<6;i++){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()+i);if(d.getDay())dias.push(d);}
+const HS=[7,8,9,11,13,17,18,19];
+const hash=s=>{let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0};
+const md=d=>`${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const livre=(d,h)=>!FER.includes(md(d))&&!(d.getDay()===6&&(h<8||h>12))&&hash(d.toDateString()+h)%100>=38;
+const texto=()=>{const d=dias[sel[0]];return `${DN[d.getDay()]}, ${pad(d.getDate())}/${pad(d.getMonth()+1)}, às ${sel[1]}h`;};
+$('#grade').innerHTML='<span></span>'+dias.map(d=>`<span class="d">${DS[d.getDay()]}<b>${pad(d.getDate())}</b></span>`).join('')+HS.map(h=>`<span class="t">${h}h</span>`+dias.map((d,i)=>{const l=livre(d,h);return `<button type="button" class="cel" data-d="${i}" data-h="${h}" aria-pressed="false" ${l?'':'disabled'} aria-label="${DN[d.getDay()]} ${pad(d.getDate())}, ${h}h${l?'':', ocupado'}"></button>`}).join('')).join('');
+function upd(){
+  const k=PL.findIndex(p=>p.id===plano),p=PL[k];
+  $('#cols').innerHTML=PL.map(x=>`<button type="button" data-p="${x.id}" aria-pressed="${x.id===plano}"><span>${x.nome}</span><b>${x[ciclo].toLocaleString('pt-BR')}</b><small>reais por mês</small></button>`).join('');
+  $('#tab').innerHTML=LIN.map(([n,v])=>`<tr><th scope="row">${n}</th>${v.map((c,i)=>`<td class="${i===k?'on':''}">${c}</td>`).join('')}</tr>`).join('');
+  $('#nota').textContent=ciclo==='t'?'No trimestral o valor é cobrado mês a mês, com compromisso de três meses.':'No mensal você renova, ou não, a cada 30 dias.';
+  const b=$('#btn');
+  $('#quando').textContent=sel?`${texto()[0].toUpperCase()+texto().slice(1)}. Plano ${p.nome}.`:'Nenhum horário escolhido.';
+  if(sel){const n=$('#nome').value.trim();const msg=`Olá, Prumo. Gostaria de marcar a avaliação na ${texto()}`.replace('na sábado','no sábado')+`. Tenho interesse no plano ${p.nome}, ${ciclo==='t'?'trimestral':'mensal'} (R$ ${p[ciclo].toLocaleString('pt-BR')} por mês).${n?` Meu nome é ${n}.`:''}`;
+    b.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;b.textContent='Enviar no WhatsApp';}
+  b.setAttribute('aria-disabled',!sel);
+}
+$('#cols').onclick=e=>{const b=e.target.closest('[data-p]');if(b){plano=b.dataset.p;upd();$(`[data-p="${plano}"]`).focus();}};
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{ciclo=b.dataset.c;document.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b));upd();});
+$('#grade').onclick=e=>{const c=e.target.closest('.cel');if(!c||c.disabled)return;sel=[+c.dataset.d,+c.dataset.h];document.querySelectorAll('.cel').forEach(x=>x.setAttribute('aria-pressed',x===c));upd();};
+$('#nome').oninput=upd;
+$('#btn').onclick=e=>{if(!sel){e.preventDefault();$('.cel:not(:disabled)')?.focus();}};
+$('#waDireto').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Olá, Prumo. Vim pelo site e queria tirar uma dúvida.')}`;
+upd();
+</script>
+<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+</body>
+</html>
