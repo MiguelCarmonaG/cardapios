@@ -158,18 +158,18 @@ footer{text-align:center;font-size:13px;line-height:1.6;opacity:.85;padding:26px
   <div class="tags" id="sht"></div><h4 id="shdl">Descrição e ingredientes</h4><p id="shd"></p>
   <div class="buy"><span class="pr big" id="shp"></span><div class="qty"><button id="qm" aria-label="Menos">−</button><span id="qv">1</span><button id="qp" aria-label="Mais">+</button></div></div>
   <button class="cta" id="add">Adicionar ao pedido</button>
-  <a class="cta wa" id="shwa" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Pedir pelo WhatsApp</a></div>
+  <a class="cta wa" id="shwa" href="#"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Pedir pelo WhatsApp</a><p class="obs demoav" role="status" hidden>Demonstração: na versão final, o pedido vai para o WhatsApp de vocês.</p></div>
 </div>
 <div class="sheet" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartt">
   <button class="x" data-close aria-label="Fechar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="grab"></div>
   <div class="shb"><h3 id="cartt">Seu pedido</h3><ul id="cartl"></ul>
   <div class="tot"><span>Total</span><b id="cartv"></b></div><p class="obs" id="cartobs"></p>
-  <a class="cta wa" id="cartwa" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Enviar pedido pelo WhatsApp</a>
+  <a class="cta wa" id="cartwa" href="#"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.2-3.6A8.5 8.5 0 1 1 8 19.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8c-1-.5-2-1.5-2.5-2.5l.8-1-1-2z"/></svg>Enviar pedido pelo WhatsApp</a><p class="obs demoav" role="status" hidden>Demonstração: na versão final, o pedido vai para o WhatsApp de vocês.</p>
   <button class="lnk" id="cartclr">Esvaziar pedido</button></div>
 </div>
 <script>
 (()=>{
-const WA="5511951508672",WATXT="Ol\u00e1! Vi o card\u00e1pio digital e gostaria de fazer um pedido",KEY='pedido-'+"lar-vegan-agua-branca";
+const WA='demo',WATXT="Ol\u00e1! Vi o card\u00e1pio digital e gostaria de fazer um pedido",KEY='previa-'+"lar-vegan-agua-branca";
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const fmt=v=>(Math.round(v*100)%100?v.toFixed(2).replace('.',','):String(Math.round(v)));
 const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -193,7 +193,7 @@ function open(s){openS&&openS.classList.remove('on');openS=s;s.classList.add('on
 function close(){if(!openS)return;openS.classList.remove('on');shade.classList.remove('on');document.body.classList.remove('lock');openS=null;
  const u=new URL(location);if(u.searchParams.has('item')){u.searchParams.delete('item');history.replaceState(null,'',u)}}
 shade.onclick=close;$$('[data-close]').forEach(b=>b.onclick=close);addEventListener('keydown',e=>{if(e.key==='Escape')close()});
-const waLink=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+const waLink=()=>'#';
 const base=WATXT.replace(/[.!:\s]+$/,'');
 function showItem(c){cur=c;qty=1;const d=c.dataset;
  $('#shimg').innerHTML=d.f?'<img src="'+d.f+'" alt="">':c.querySelector('.th').innerHTML.replace('class="ph"','class="ph big"').replace('</svg></div>','</svg><span>foto do prato em breve</span></div>');
@@ -226,6 +226,8 @@ function renderCart(){const l=$('#cartl');l.innerHTML='';const t=totals();
  $('#cartwa').hidden=!WA;if(WA)$('#cartwa').href=waLink(msg)}
 $('#bag').onclick=()=>{renderCart();open(cartS)};
 $('#cartclr').onclick=()=>{cart={};save();renderBag();close()};
+$$('#shwa,#cartwa').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const p=a.nextElementSibling;p.hidden=false;p.scrollIntoView({block:'nearest'})}));
+$$('.card,#bag').forEach(b=>b.addEventListener('click',()=>$$('.demoav').forEach(p=>p.hidden=true)));
 renderBag();
 const qs=new URLSearchParams(location.search),it=qs.get('item');
 // ?pedido=c0-0*2,c1-0 já abre a sacola montada (para demonstração)
