@@ -13,7 +13,7 @@
 <style>
 :root{--menta:#bfdccd;--menta2:#d8ebe1;--verde:#173f33;--verm:#b3362b;--papel:#fffdf7;--massa:#e6b264;--t:'Young Serif',Georgia,serif;--s:'Figtree',system-ui,sans-serif;--m:'Caveat',cursive}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:calc(var(--mc-bar,0px) + 60px);-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
 body{font-family:var(--s);background:var(--menta);color:var(--verde);font-size:17px;line-height:1.5;overflow-x:hidden}
 img,svg{display:block;max-width:100%}
 button,input{font:inherit;color:inherit}
@@ -29,7 +29,7 @@ h2{font-size:clamp(32px,8vw,48px);margin-bottom:8px}
 .nome{text-align:center;padding:2px 18px 0}
 .nome b{font-family:var(--t);font-weight:400;font-size:clamp(34px,9.4vw,56px);color:var(--verm);display:block;line-height:1.1}
 .nome span{font-size:14px;font-weight:600}
-.menu{position:sticky;top:var(--mc-bar,0px);z-index:20;background:var(--verde);color:var(--papel);margin-top:10px}
+.menu{position:sticky;top:0;z-index:20;background:var(--verde);color:var(--papel);margin-top:10px}
 .menu ul{list-style:none;display:flex;justify-content:center;gap:2px}
 .menu a{display:block;padding:12px 11px;text-decoration:none;font-weight:600;font-size:15px}
 
@@ -116,20 +116,11 @@ footer{background:var(--verde);color:var(--menta2);padding:30px 0 44px;font-size
   .cols{grid-template-columns:1fr 1fr}
   .visita{grid-template-columns:1fr 1fr;gap:56px}
 }
+@media (max-width:350px){.menu a{padding:12px 7px;font-size:14px}.abas button{padding:10px 10px 9px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body data-mc-self>
-<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para padarias e cafés</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511963034373?text=Oi%2C%20tenho%20uma%20padaria%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
-#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
-#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
-#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
-#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
-#mc-bar a.mc-q:hover{background:#000}
-#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
-#mc-bar .mc-s{display:none}
-@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
 
 <header>
   <div class="toldo"></div><div class="saia"></div>
@@ -210,13 +201,13 @@ footer{background:var(--verde);color:var(--menta2);padding:30px 0 44px;font-size
 </div></section>
 
 <section id="visite" class="claro"><div class="wrap visita">
-  <div><h2>Passa pra um café</h2><p>Rua Exemplo da Hortênsia, 42 · Penha, São Paulo<br>(endereço fictício)</p>
+  <div><h2>Passa pra um café</h2><p>Rua Exemplo da Hortênsia, 42 · Penha, São Paulo</p>
     <div class="links"><a href="https://www.google.com/maps/search/?api=1&query=Penha+S%C3%A3o+Paulo" target="_blank" rel="noopener">Como chegar</a><a id="duvida" href="https://wa.me/?text=" target="_blank" rel="noopener">Falar no WhatsApp</a></div></div>
   <div><table id="horario"></table></div>
 </div></section>
 </main>
 <footer><div class="wrap">
-  <p>Dona Hortênsia é uma padaria fictícia, criada como exemplo. Preços ilustrativos. Ilustrações desenhadas para este site.</p>
+  <p>Ilustrações desenhadas para este site.</p>
   <p><a href="../">Ver outros estilos</a></p>
 </div></footer>
 
@@ -324,6 +315,26 @@ const HOR = [['Domingo','7h às 13h'],['Segunda','6h às 19h30'],['Terça','6h �
 $('#horario').innerHTML = [1,2,3,4,5,6,0].map(i => `<tr class="${i===n.getDay()?'h':''}"><td>${HOR[i][0]}${i===n.getDay()?' (hoje)':''}</td><td>${HOR[i][1]}</td></tr>`).join('');
 $('#duvida').href = wa('Oi, Dona Hortênsia! Vim pelo site e queria tirar uma dúvida.');
 </script>
-<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+<!--cm-fab--><a id="cm-fab" href="https://wa.me/5511963034373?text=Oi%2C%20tenho%20uma%20padaria%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim</a><style>#cm-fab{all:initial;position:fixed;z-index:19;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));box-sizing:border-box;height:44px;padding:0 18px;border-radius:22px;background:#111214;color:#fff;font:600 15px/44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 6px 18px rgba(0,0,0,.22);transition:opacity .18s,visibility .18s}
+#cm-fab:hover{background:#26282c}#cm-fab:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #111214}#cm-fab.off{opacity:0;visibility:hidden;pointer-events:none}@media print{#cm-fab{display:none}}</style>
+<script>(function(){ // o botão procura um canto livre; sem canto livre (ou com janela aberta), some
+var f=document.getElementById('cm-fab'),cur=0,t,SEL='a,button,input,select,textarea,label,summary,[role=button],[role=tab],[onclick]';
+var S=[],feed=/y/.test(getComputedStyle(document.documentElement).scrollSnapType),i;
+if(feed)for(i=64;i<=456;i+=56)S.push(['right','top',i],['left','top',i]);[16,84,152].forEach(function(b){S.push(['left','bottom',b],['right','bottom',b])});
+function rect(i){var w=f.offsetWidth,h=44,W=document.documentElement.clientWidth,x=S[i][0]==='left'?16:W-16-w,y=S[i][1]==='top'?S[i][2]:innerHeight-S[i][2]-h;return{l:x,t:y,r:x+w,b:y+h}}
+function txt(el,q){for(var n=el.firstChild;n;n=n.nextSibling){if(n.nodeType!==3||!n.data.trim())continue;var g=document.createRange();g.selectNodeContents(n);var a=g.getClientRects();for(var i=0;i<a.length;i++)if(a[i].left<q.r&&a[i].right>q.l&&a[i].top<q.b&&a[i].bottom>q.t)return true}return false}
+function hit(i){var q=rect(i),m=8,res=0,x,y,e,p,c;if(q.t<56||q.b>innerHeight)return 2;for(y=0;y<5;y++)for(x=0;x<7;x++){
+e=document.elementsFromPoint(q.l-m+(q.r-q.l+2*m)*x/6,q.t-m+(q.b-q.t+2*m)*y/4).filter(function(n){return n!==f})[0];if(!e)continue;
+if(e.closest(SEL)||getComputedStyle(e).cursor==='pointer')return 2;
+for(p=e;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){c=getComputedStyle(p).position;if(c==='fixed'||(c==='sticky'&&p.offsetHeight<160))return 2}
+if(!res&&(e.tagName==='IMG'?0:txt(e,q)))res=1}return res}
+function put(i){cur=i;var a=S[i],y=a[2]+'px';f.style.left=a[0]==='left'?'16px':'auto';f.style.right=a[0]==='right'?'16px':'auto';f.style.top=a[1]==='top'?y:'auto';f.style.bottom=a[1]==='top'?'auto':'calc('+y+' + env(safe-area-inset-bottom))'}
+function place(){var ok=hit(cur)<(feed?1:2),n=ok?cur:S.length,best=-1,i,h;
+for(i=0;i<n;i++){h=hit(i);if(h===0){best=i;break}if(!ok&&h===1&&best<0&&!feed)best=i}
+if(ok&&best<0){f.classList.remove('off');return}if(best<0){f.classList.add('off');return}
+if(!f.classList.contains('off')){f.classList.add('off');setTimeout(function(){put(best);place()},200);return}put(best);f.classList.remove('off')}
+function soon(){clearTimeout(t);t=setTimeout(place,160)}
+f.classList.add('off');addEventListener('scroll',function(){if(!f.classList.contains('off')&&hit(cur)===2)f.classList.add('off');soon()},{passive:true,capture:true});
+['resize','click','input','keyup','load','transitionend'].forEach(function(n){addEventListener(n,soon,true)});setInterval(place,600);put(0);soon()})();</script><!--/cm-fab-->
 </body>
 </html>

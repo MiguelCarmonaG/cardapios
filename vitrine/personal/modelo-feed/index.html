@@ -13,13 +13,13 @@
 <style>
 :root{--ink:#16130f;--lime:#d4f53c;--red:#ff4b33;--blue:#2540e8;--pink:#ffb3c7;--cream:#fff4dc;--col:440px;--colL:0px;--top:106px;--f:'Bricolage Grotesque','Arial Narrow',sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-snap-type:y mandatory;scroll-padding-top:var(--mc-bar,0px);background:var(--ink);-webkit-text-size-adjust:100%}
+html{scroll-snap-type:y mandatory;background:var(--ink);-webkit-text-size-adjust:100%}
 body{font-family:var(--f);color:var(--ink);overflow-x:hidden}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:inherit}
 svg{display:block}
 :focus-visible{outline:3px solid currentColor;outline-offset:2px}
-.top{position:fixed;z-index:30;top:var(--mc-bar,0px);left:var(--colL);width:min(100%,var(--col));background:var(--ink);color:var(--cream)}
+.top{position:fixed;z-index:30;top:0;left:var(--colL);width:min(100%,var(--col));background:var(--ink);color:var(--cream)}
 .bar{display:flex;align-items:center;gap:10px;padding:10px 14px 4px}
 .logo{margin-right:auto;text-decoration:none;font:800 30px/1 var(--f);font-stretch:75%;letter-spacing:-.01em;display:flex;align-items:baseline;gap:8px}
 .logo small{font:500 12px var(--f);opacity:.75;letter-spacing:0;font-stretch:100%}
@@ -29,7 +29,7 @@ svg{display:block}
 .chip{flex:1 0 auto;border:1.5px solid rgba(255,244,220,.35);border-radius:99px;padding:7px 12px;font-weight:700;font-size:14px;white-space:nowrap}
 .chip[aria-current="true"]{background:var(--cream);color:var(--ink);border-color:var(--cream)}
 .feed{width:min(100%,var(--col));margin-left:var(--colL)}
-.post{height:calc(100vh - var(--mc-bar,0px));height:calc(100svh - var(--mc-bar,0px));min-height:590px;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding:var(--top) 0 0;overflow:hidden;background:var(--bg,var(--lime));color:var(--fg,var(--ink))}
+.post{height:100vh;height:100svh;min-height:590px;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding:var(--top) 0 0;overflow:hidden;background:var(--bg,var(--lime));color:var(--fg,var(--ink))}
 .art{flex:1;min-height:0;width:100%}
 .cap{padding:0 18px calc(18px + env(safe-area-inset-bottom))}
 .post h2{font:800 clamp(46px,13.4vw,60px)/.88 var(--f);font-stretch:75%;letter-spacing:-.015em;margin-bottom:8px;text-wrap:balance}
@@ -41,7 +41,7 @@ svg{display:block}
 .go:active{transform:scale(.98)}
 .cover h1{font:800 clamp(64px,20.5vw,92px)/.82 var(--f);font-stretch:75%;letter-spacing:-.025em;margin-bottom:10px}
 .hint{text-align:center;font-weight:700;font-size:13px;margin-top:10px}
-.end{height:auto;min-height:calc(100svh - var(--mc-bar,0px));scroll-snap-stop:normal;--bg:#16130f;--fg:#fff4dc;padding:calc(var(--top) + 22px) 18px 44px}
+.end{height:auto;min-height:100svh;scroll-snap-stop:normal;--bg:#16130f;--fg:#fff4dc;padding:calc(var(--top) + 22px) 18px 44px}
 .end h2{color:var(--lime)}
 .who{display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,244,220,.2)}
 .who i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font:800 30px var(--f);font-style:normal;color:var(--ink);background:var(--pink)}
@@ -57,7 +57,7 @@ svg{display:block}
 /* folha: um passo por tela */
 .scrim{position:fixed;inset:0;z-index:40;background:rgba(22,19,15,.6);opacity:0;pointer-events:none;transition:opacity .25s}
 .scrim.open{opacity:1;pointer-events:auto}
-.sheet{position:fixed;z-index:41;left:var(--colL);width:min(100%,var(--col));bottom:0;height:min(640px,calc(100svh - var(--mc-bar,0px) - 12px));display:flex;flex-direction:column;background:var(--cream);border-radius:26px 26px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
+.sheet{position:fixed;z-index:41;left:var(--colL);width:min(100%,var(--col));bottom:0;height:min(640px,calc(100svh - 12px));display:flex;flex-direction:column;background:var(--cream);border-radius:26px 26px 0 0;transform:translateY(105%);visibility:hidden;transition:transform .3s cubic-bezier(.2,.8,.2,1),visibility .3s}
 .sheet.open{transform:none;visibility:visible}
 .prog{display:flex;gap:4px;padding:12px 18px 0}
 .prog i{flex:1;height:5px;border-radius:9px;background:rgba(22,19,15,.15)}
@@ -93,7 +93,7 @@ input{width:100%;font:500 16px var(--f);padding:13px 14px;border:2px solid var(-
 @media (min-width:980px){
   :root{--colL:calc(50% - 480px)}
   html{background:var(--blue)}
-  .side{display:block;position:fixed;top:var(--mc-bar,0px);bottom:0;left:calc(50% + 10px);width:460px;padding:48px 0 30px 30px;color:var(--cream);overflow-y:auto}
+  .side{display:block;position:fixed;top:0;bottom:0;left:calc(50% + 10px);width:460px;padding:48px 0 30px 30px;color:var(--cream);overflow-y:auto}
   .side .wm{font:800 150px/.78 var(--f);font-stretch:75%;color:var(--lime)}
   .side p{font-size:19px;line-height:1.45;margin:20px 0;max-width:30ch}
   .side ul{list-style:none;border-top:2px solid rgba(255,244,220,.4)}
@@ -104,16 +104,6 @@ input{width:100%;font:500 16px var(--f);padding:13px 14px;border:2px solid var(-
 </style>
 </head>
 <body data-mc-self>
-<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para personal trainers e nutricionistas</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511963034373?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
-#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
-#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
-#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
-#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
-#mc-bar a.mc-q:hover{background:#000}
-#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
-#mc-bar .mc-s{display:none}
-@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
 
 <header class="top">
   <div class="bar">
@@ -183,7 +173,6 @@ function Agenda(o){
   function render(){
     if(st.prof&&st.prof!=='any'&&!fazTudo(prof(st.prof))){st.prof=null;}
     if(st.dia!==null&&st.prof&&st.sel.size){const ss=slots(dias[st.dia]);if(!ss.some(x=>x.livre)){st.dia=null;st.hora=null}else if(st.hora!==null&&!ss.find(x=>x.t===st.hora&&x.livre))st.hora=null;}
-    if(!st.sel.size)st.hora=null;
     if(E.serv) $(E.serv).innerHTML=S.filter(s=>!s.oculto).map(s=>tp('serv')(s,st.sel.has(s.id),{dur,brl})).join('');
     if(E.prof){const ops=[...P.map(p=>({...p,ok:fazTudo(p)})),{id:'any',nome:o.tantoFaz||'Tanto faz',sp:'quem estiver livre',ini:'·',ok:true}];
       $(E.prof).innerHTML=ops.map(p=>tp('prof')(p,st.prof===p.id,!p.ok)).join('');}
@@ -263,7 +252,7 @@ const SERV = [
 SERV.forEach(s=>s.min=60);
 const TODOS = SERV.map(s=>s.id);
 const PROF = [
-  {id:'studio',nome:'No studio',sp:'Rua Exemplo do Tranco, 120 (endereço fictício)',faz:TODOS,txt:'no studio'},
+  {id:'studio',nome:'No studio',sp:'Rua Exemplo do Tranco, 120',faz:TODOS,txt:'no studio'},
   {id:'predio',nome:'Na academia do meu prédio',sp:'Saúde, Vila Mariana e Jabaquara',faz:['p2','p3','du','av'],txt:'na academia do meu prédio'},
   {id:'video',nome:'Por vídeo',sp:'chamada com os dados que você enviar',faz:['on','nc','na'],txt:'por vídeo'},
 ];
@@ -275,11 +264,11 @@ const arrow = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" strok
 $('#feed').innerHTML = `<section class="post cover" id="capa" data-cat="">${ART.capa}<div class="cap"><h1>treino<br>e prato</h1><p class="desc">Personal e nutricionista na Saúde. Cada tela é um plano: achou o seu, marque a avaliação.</p><button class="go" type="button" data-ag="">Marcar avaliação ${arrow}</button><p class="hint">role para ver os planos ↓</p></div></section>`
 + SERV.map(s=>`<article class="post" data-cat="${s.cat}" id="c-${s.id}" style="--bg:${s.bg};--fg:${s.fg||K};--btn:${s.btn||K};--btnfg:${s.btnfg||C}">${ART[s.art]}<div class="cap"><h2>${s.titulo}</h2><p class="desc">${s.desc}</p><div class="price"><b>R$ ${s.preco}</b><span>${s.un}</span></div><button class="go" type="button" data-ag="${s.id}">${s.id==='av'?'Marcar avaliação':'Quero este plano'} ${arrow}</button></div></article>`).join('')
 + `<section class="post end" id="fim" data-cat=""><h2>Quem te atende</h2>
-<div class="who"><i aria-hidden="true">D</i><span><b>Davi Arantes</b><small>Personal trainer · força e mobilidade<br>CREF 000000-F · exemplo</small></span></div>
-<div class="who"><i aria-hidden="true" style="background:${L}">L</i><span><b>Lia Sampaio</b><small>Nutricionista · rotina e nutrição esportiva<br>CRN 00000-F · exemplo</small></span></div>
-<dl><dt>Onde</dt><dd>Rua Exemplo do Tranco, 120 · Saúde, São Paulo (endereço fictício)</dd><dt>Horário</dt><dd><ul class="hours" id="hours"></ul></dd></dl>
+<div class="who"><i aria-hidden="true">D</i><span><b>Davi Arantes</b><small>Personal trainer · força e mobilidade</small></span></div>
+<div class="who"><i aria-hidden="true" style="background:${L}">L</i><span><b>Lia Sampaio</b><small>Nutricionista · rotina e nutrição esportiva</small></span></div>
+<dl><dt>Onde</dt><dd>Rua Exemplo do Tranco, 120 · Saúde, São Paulo</dd><dt>Horário</dt><dd><ul class="hours" id="hours"></ul></dd></dl>
 <div class="links"><button type="button" data-ag="">Marcar avaliação</button><a id="waDireto" href="https://wa.me/?text=" target="_blank" rel="noopener">WhatsApp</a></div>
-<p class="foot">Ilustrações desenhadas para este site. Tranco, profissionais e registros são fictícios; site de exemplo. Os planos não garantem resultado: cada corpo responde de um jeito. <a href="../">Ver outros estilos</a></p></section>`;
+<p class="foot">Ilustrações desenhadas para este site. Os planos não garantem resultado: cada corpo responde de um jeito. <a href="../">Ver outros estilos</a></p></section>`;
 $('#chips').innerHTML = CATS.map(c=>`<button class="chip" type="button" data-cat="${c.id}" aria-current="false">${c.nome}</button>`).join('');
 $('#sidelist').innerHTML = SERV.map(s=>`<li><button type="button" data-ag="${s.id}"><span>${s.nome}</span><span>R$ ${s.preco}</span></button></li>`).join('');
 
@@ -326,6 +315,26 @@ chips.onclick=e=>{const c=e.target.closest('.chip');if(!c)return;const el=docume
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting&&!pulando)marca(en.target.dataset.cat);}),{rootMargin:'-45% 0px -45% 0px'});
 document.querySelectorAll('.post').forEach(p=>io.observe(p));
 </script>
-<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+<!--cm-fab--><a id="cm-fab" href="https://wa.me/5511963034373?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim</a><style>#cm-fab{all:initial;position:fixed;z-index:19;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));box-sizing:border-box;height:44px;padding:0 18px;border-radius:22px;background:#111214;color:#fff;font:600 15px/44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 6px 18px rgba(0,0,0,.22);transition:opacity .18s,visibility .18s}
+#cm-fab:hover{background:#26282c}#cm-fab:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #111214}#cm-fab.off{opacity:0;visibility:hidden;pointer-events:none}@media print{#cm-fab{display:none}}</style>
+<script>(function(){ // o botão procura um canto livre; sem canto livre (ou com janela aberta), some
+var f=document.getElementById('cm-fab'),cur=0,t,SEL='a,button,input,select,textarea,label,summary,[role=button],[role=tab],[onclick]';
+var S=[],feed=/y/.test(getComputedStyle(document.documentElement).scrollSnapType),i;
+if(feed)for(i=64;i<=456;i+=56)S.push(['right','top',i],['left','top',i]);[16,84,152].forEach(function(b){S.push(['left','bottom',b],['right','bottom',b])});
+function rect(i){var w=f.offsetWidth,h=44,W=document.documentElement.clientWidth,x=S[i][0]==='left'?16:W-16-w,y=S[i][1]==='top'?S[i][2]:innerHeight-S[i][2]-h;return{l:x,t:y,r:x+w,b:y+h}}
+function txt(el,q){for(var n=el.firstChild;n;n=n.nextSibling){if(n.nodeType!==3||!n.data.trim())continue;var g=document.createRange();g.selectNodeContents(n);var a=g.getClientRects();for(var i=0;i<a.length;i++)if(a[i].left<q.r&&a[i].right>q.l&&a[i].top<q.b&&a[i].bottom>q.t)return true}return false}
+function hit(i){var q=rect(i),m=8,res=0,x,y,e,p,c;if(q.t<56||q.b>innerHeight)return 2;for(y=0;y<5;y++)for(x=0;x<7;x++){
+e=document.elementsFromPoint(q.l-m+(q.r-q.l+2*m)*x/6,q.t-m+(q.b-q.t+2*m)*y/4).filter(function(n){return n!==f})[0];if(!e)continue;
+if(e.closest(SEL)||getComputedStyle(e).cursor==='pointer')return 2;
+for(p=e;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){c=getComputedStyle(p).position;if(c==='fixed'||(c==='sticky'&&p.offsetHeight<160))return 2}
+if(!res&&(e.tagName==='IMG'?0:txt(e,q)))res=1}return res}
+function put(i){cur=i;var a=S[i],y=a[2]+'px';f.style.left=a[0]==='left'?'16px':'auto';f.style.right=a[0]==='right'?'16px':'auto';f.style.top=a[1]==='top'?y:'auto';f.style.bottom=a[1]==='top'?'auto':'calc('+y+' + env(safe-area-inset-bottom))'}
+function place(){var ok=hit(cur)<(feed?1:2),n=ok?cur:S.length,best=-1,i,h;
+for(i=0;i<n;i++){h=hit(i);if(h===0){best=i;break}if(!ok&&h===1&&best<0&&!feed)best=i}
+if(ok&&best<0){f.classList.remove('off');return}if(best<0){f.classList.add('off');return}
+if(!f.classList.contains('off')){f.classList.add('off');setTimeout(function(){put(best);place()},200);return}put(best);f.classList.remove('off')}
+function soon(){clearTimeout(t);t=setTimeout(place,160)}
+f.classList.add('off');addEventListener('scroll',function(){if(!f.classList.contains('off')&&hit(cur)===2)f.classList.add('off');soon()},{passive:true,capture:true});
+['resize','click','input','keyup','load','transitionend'].forEach(function(n){addEventListener(n,soon,true)});setInterval(place,600);put(0);soon()})();</script><!--/cm-fab-->
 </body>
 </html>

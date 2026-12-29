@@ -20,7 +20,7 @@
   --r:14px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:84px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{font-family:var(--sans);background:var(--bg);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
@@ -150,7 +150,6 @@ section{padding:96px 0}
 .prof .bio{padding:28px 30px 30px}
 .prof .papel{font-size:.95rem;font-weight:600;color:var(--or-d)}
 .prof h3{font-size:1.7rem;font-weight:800;letter-spacing:-.03em;margin:2px 0 4px}
-.prof .reg{font-size:.92rem;color:var(--mut)}
 .prof p{margin-top:16px;color:#3c352d}
 .prof .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
 .prof .tags span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.9rem;font-weight:600;background:var(--bg)}
@@ -237,16 +236,6 @@ footer a:hover{color:#fff}
 <!--mc-estilo--><script>(function(){var E={"esportivo": {"f": "https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Mono:wght@400;700&display=swap", "c": "--bg:#eef1f4;--bg2:#e1e6ec;--card:#f8fafc;--ink:#0f1720;--ink2:#1f2a36;--mut:#4b5765;--line:#ccd4de;--or:#1d4ed8;--or-d:#1e40af;--or-l:#dbe4fb;--sans:\"Archivo\",system-ui,sans-serif;--mono:\"Space Mono\",ui-monospace,monospace;"}, "bemestar": {"f": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap", "c": "--bg:#f1f3ee;--bg2:#e4e8de;--card:#f9faf7;--ink:#1c2419;--ink2:#2c3628;--mut:#525c4b;--line:#d2d8c8;--or:#3f6b3a;--or-d:#31552d;--or-l:#dbe7d6;--sans:\"Plus Jakarta Sans\",system-ui,sans-serif;--mono:\"IBM Plex Mono\",ui-monospace,monospace;"}};var k=new URLSearchParams(location.search).get('estilo');var v=E[k];if(!v)return;var l=document.createElement('link');l.rel='stylesheet';l.href=v.f;document.head.appendChild(l);var st=document.createElement('style');st.textContent=':root{'+v.c+'}';document.head.appendChild(st);})();</script><!--/mc-estilo-->
 </head>
 <body>
-<!--mc-bar--><div id="mc-bar" role="note" aria-label="Aviso: este é um modelo"><span class="mc-t"><span class="mc-b">MODELO</span><span class="mc-l">Você está vendo um modelo de site para personal trainers e nutricionistas</span><span class="mc-s">Site de exemplo</span></span><a class="mc-q" href="https://wa.me/5511963034373?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim<span class="mc-l">, com a minha marca</span></a><a class="mc-v" href="../" target="_top">Ver estilos e preço</a></div><style>#mc-bar{position:fixed;top:0;left:0;right:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;gap:10px 14px;flex-wrap:wrap;padding:8px 12px;background:#ffd84d;color:#111;font:600 14px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:0;text-align:left;box-shadow:0 2px 0 rgba(0,0,0,.18)}
-#mc-bar *{box-sizing:border-box;margin:0;font:inherit;letter-spacing:inherit}
-#mc-bar .mc-b{background:#111;color:#ffd84d;font-weight:800;letter-spacing:.08em;padding:3px 8px;border-radius:4px;margin-right:6px}
-#mc-bar .mc-t{display:flex;align-items:center;flex-wrap:wrap}
-#mc-bar a{color:#111;text-decoration:underline;text-underline-offset:3px}
-#mc-bar a.mc-q{background:#111;color:#fff;text-decoration:none;font-weight:700;padding:8px 14px;border-radius:999px;white-space:nowrap}
-#mc-bar a.mc-q:hover{background:#000}
-#mc-bar a:focus-visible{outline:3px solid #111;outline-offset:2px}
-#mc-bar .mc-s{display:none}
-@media (max-width:640px){#mc-bar{font-size:13px;gap:8px;padding:7px 10px;justify-content:space-between;flex-wrap:nowrap}#mc-bar .mc-l{display:none}#mc-bar .mc-s{display:inline}#mc-bar a.mc-v{display:none}#mc-bar a.mc-q{padding:7px 12px}}</style><!--/mc-bar-->
 
 <header class="nav">
   <div class="wrap">
@@ -381,7 +370,6 @@ footer a:hover{color:#fff}
         <div class="bio">
           <span class="papel">Personal trainer</span>
           <h3>Rafael Lemos</h3>
-          <span class="reg">CREF 000000-G/SP</span>
           <p>Formado em Educação Física, com especialização em treinamento de força. Atende em condomínios da zona sul desde 2014 e gosta de treino simples, bem executado e progressivo — do aluno de 25 ao de 75 anos.</p>
           <div class="tags"><span>Força</span><span>Mobilidade</span><span>Coluna</span><span>60+</span></div>
         </div>
@@ -391,7 +379,6 @@ footer a:hover{color:#fff}
         <div class="bio">
           <span class="papel">Nutricionista</span>
           <h3>Beatriz Toledo</h3>
-          <span class="reg">CRN-3 00000</span>
           <p>Nutricionista com pós em nutrição esportiva e formação em nutrição comportamental. Monta planos com comida de mercado comum, pensando na marmita, no almoço fora e no fim de semana — sem lista de proibidos.</p>
           <div class="tags"><span>Esportiva</span><span>Gestantes</span><span>Comportamental</span></div>
         </div>
@@ -486,12 +473,12 @@ footer a:hover{color:#fff}
         </ul>
       </div>
       <div>
-        <h4>Registros</h4>
-        <ul><li>CREF 000000-G/SP</li><li>CRN-3 00000</li></ul>
+        <h4>Equipe</h4>
+        <ul><li>Rafael Lemos, personal trainer</li><li>Beatriz Toledo, nutricionista</li></ul>
       </div>
     </div>
     <div class="f-bottom">
-      <span>© <span id="ano"></span> Vértice. Marca, profissionais e registros fictícios, criados para demonstração.</span>
+      <span>© <span id="ano"></span> Vértice</span>
       <span>Fotos: <a href="https://unsplash.com/@silverkblack" target="_blank" rel="noopener">Vitaly Gariev</a> e <a href="https://unsplash.com/@annapelzer" target="_blank" rel="noopener">Anna Pelzer</a> / <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></span>
     </div>
   </div>
@@ -619,7 +606,7 @@ function mensagem(){
   const quando = `${d ? dFmt(d) : '-'}, às ${st.hora ? hFmt(st.hora) : '-'}`;
   let m = `Olá! ${nome ? 'Sou ' + nome + ' e v' : 'V'}im pelo site da Vértice. Quero agendar:\n`;
   m += `• Serviço: ${sv ? sv.nome : '-'}\n`;
-  m += `• Modalidade: ${st.mod ? MODS[st.mod] + (st.local ? ' – ' + st.local.toLowerCase() : '') : '-'}\n`;
+  m += `• Modalidade: ${st.mod ? MODS[st.mod] + (st.local ? ' – ' + st.local[0].toLowerCase() + st.local.slice(1) : '') : '-'}\n`;
   m += ehChamada() ? `• Chamada de alinhamento (20 min): ${quando}\n` : `• Dia: ${quando}\n`;
   if (st.obj.length) m += `• Objetivo: ${st.obj.join(', ').toLowerCase()}\n`;
   m += `Esse horário está disponível?`;
@@ -676,6 +663,26 @@ new IntersectionObserver(es => es.forEach(e => { vis.ft = e.isIntersecting; upd(
 
 render();
 </script>
-<!--mc-bar-js--><script>(function(){var b=document.getElementById('mc-bar');if(!b)return;function fix(){var h=b.offsetHeight;document.documentElement.style.setProperty('--mc-bar',h+'px');document.body.style.paddingTop=h+'px';document.documentElement.style.scrollPaddingTop=(h+70)+'px';document.querySelectorAll('body *').forEach(function(el){if(el===b||b.contains(el))return;var cs=getComputedStyle(el);if(cs.position!=='fixed'&&cs.position!=='sticky')return;var t=el.getAttribute('data-mc-top');if(t===null){if(cs.top==='auto')return;t=String(parseFloat(cs.top)||0);el.setAttribute('data-mc-top',t);}el.style.top=(parseFloat(t)+h)+'px';});}fix();addEventListener('load',fix);addEventListener('resize',fix);setTimeout(fix,600);})();</script><!--/mc-bar-js-->
+<!--cm-fab--><a id="cm-fab" href="https://wa.me/5511963034373?text=Oi%2C%20sou%20personal/nutri%20e%20vi%20o%20modelo%20de%20site%20na%20vitrine.%20Quero%20um%20assim%2C%20com%20a%20minha%20marca." target="_blank" rel="noopener">Quero um assim</a><style>#cm-fab{all:initial;position:fixed;z-index:19;left:16px;bottom:calc(16px + env(safe-area-inset-bottom));box-sizing:border-box;height:44px;padding:0 18px;border-radius:22px;background:#111214;color:#fff;font:600 15px/44px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;white-space:nowrap;cursor:pointer;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 6px 18px rgba(0,0,0,.22);transition:opacity .18s,visibility .18s}
+#cm-fab:hover{background:#26282c}#cm-fab:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #111214}#cm-fab.off{opacity:0;visibility:hidden;pointer-events:none}@media print{#cm-fab{display:none}}</style>
+<script>(function(){ // o botão procura um canto livre; sem canto livre (ou com janela aberta), some
+var f=document.getElementById('cm-fab'),cur=0,t,SEL='a,button,input,select,textarea,label,summary,[role=button],[role=tab],[onclick]';
+var S=[],feed=/y/.test(getComputedStyle(document.documentElement).scrollSnapType),i;
+if(feed)for(i=64;i<=456;i+=56)S.push(['right','top',i],['left','top',i]);[16,84,152].forEach(function(b){S.push(['left','bottom',b],['right','bottom',b])});
+function rect(i){var w=f.offsetWidth,h=44,W=document.documentElement.clientWidth,x=S[i][0]==='left'?16:W-16-w,y=S[i][1]==='top'?S[i][2]:innerHeight-S[i][2]-h;return{l:x,t:y,r:x+w,b:y+h}}
+function txt(el,q){for(var n=el.firstChild;n;n=n.nextSibling){if(n.nodeType!==3||!n.data.trim())continue;var g=document.createRange();g.selectNodeContents(n);var a=g.getClientRects();for(var i=0;i<a.length;i++)if(a[i].left<q.r&&a[i].right>q.l&&a[i].top<q.b&&a[i].bottom>q.t)return true}return false}
+function hit(i){var q=rect(i),m=8,res=0,x,y,e,p,c;if(q.t<56||q.b>innerHeight)return 2;for(y=0;y<5;y++)for(x=0;x<7;x++){
+e=document.elementsFromPoint(q.l-m+(q.r-q.l+2*m)*x/6,q.t-m+(q.b-q.t+2*m)*y/4).filter(function(n){return n!==f})[0];if(!e)continue;
+if(e.closest(SEL)||getComputedStyle(e).cursor==='pointer')return 2;
+for(p=e;p&&p!==document.body&&p!==document.documentElement;p=p.parentElement){c=getComputedStyle(p).position;if(c==='fixed'||(c==='sticky'&&p.offsetHeight<160))return 2}
+if(!res&&(e.tagName==='IMG'?0:txt(e,q)))res=1}return res}
+function put(i){cur=i;var a=S[i],y=a[2]+'px';f.style.left=a[0]==='left'?'16px':'auto';f.style.right=a[0]==='right'?'16px':'auto';f.style.top=a[1]==='top'?y:'auto';f.style.bottom=a[1]==='top'?'auto':'calc('+y+' + env(safe-area-inset-bottom))'}
+function place(){var ok=hit(cur)<(feed?1:2),n=ok?cur:S.length,best=-1,i,h;
+for(i=0;i<n;i++){h=hit(i);if(h===0){best=i;break}if(!ok&&h===1&&best<0&&!feed)best=i}
+if(ok&&best<0){f.classList.remove('off');return}if(best<0){f.classList.add('off');return}
+if(!f.classList.contains('off')){f.classList.add('off');setTimeout(function(){put(best);place()},200);return}put(best);f.classList.remove('off')}
+function soon(){clearTimeout(t);t=setTimeout(place,160)}
+f.classList.add('off');addEventListener('scroll',function(){if(!f.classList.contains('off')&&hit(cur)===2)f.classList.add('off');soon()},{passive:true,capture:true});
+['resize','click','input','keyup','load','transitionend'].forEach(function(n){addEventListener(n,soon,true)});setInterval(place,600);put(0);soon()})();</script><!--/cm-fab-->
 </body>
 </html>
